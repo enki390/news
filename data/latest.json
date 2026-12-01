@@ -1,521 +1,595 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T06:37:56.951047+09:00",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T12:56:07.974146+09:00",
   "total_count": 20,
   "news_items": [
     {
-      "id": "news-20261130-001",
-      "headline": "올해 1∼10월 서울 주택 인허가 44%·착공 28% 증가…전국 인허가는 12% 감소",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "비즈니스"
-      ],
-      "summary": {
-        "overview": "국토교통부가 발표한 10월 주택통계에 따르면 올해 1월부터 10월까지 서울의 주택 인허가 물량이 5만894가구로 지난해 같은 기간보다 44.3% 증가했습니다. 수도권 인허가는 1.4% 늘어난 반면 비수도권은 25.1% 줄어들면서 전국 전체 인허가 물량은 11.7% 감소한 21만7천878가구를 기록했습니다.\n\n실제 주택 공급으로 이어지는 착공 실적에서도 서울은 2만4천125가구가 본공사에 돌입해 전년 동기 대비 27.7% 늘어났습니다. 공동주택 분양 물량 역시 서울에서 41.4%, 전국에서 25.1% 늘어나 초기 공급 지표가 서울을 중심으로 상향 흐름을 보였습니다.\n\n반면 실제 입주 물량을 나타내는 준공 실적은 10월 누적 기준 전국에서 26.9%, 서울에서 15.2% 각각 줄었습니다. 한편 10월 말 기준 전국 미분양 주택은 전월보다 2.2% 늘어난 6만7천412가구로 집계되었으며, 주택 매매 거래는 전월 대비 9.6% 늘어났으나 전년 동월 대비로는 22.9% 감소했습니다."
-      },
-      "publishers": [
-        {
-          "name": "연합뉴스",
-          "title": "1∼10월 서울 주택 인허가 44% 증가…전국은 12% 감소",
-          "url": "https://www.yna.co.kr/view/AKR20261129043600003"
-        },
-        {
-          "name": "동아일보",
-          "title": "옷 덜사며 아껴도 식비-주거비 부담 증가… 소득 하위 10% 여윳돈 5년새 최대 감소",
-          "url": "https://www.donga.com/news/Economy/article/all/20261130/135111750/2"
-        },
-        {
-          "name": "연합인포맥스",
-          "title": "10월 서울 주택 착공 21%·분양 56% 감소…준공 22% 늘어",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82bmtNR0hxSzZVVmttTFFybDA5a1AxSGc5ZFhTcXVnX1c1WGc4VjNmYTFVZlB4ZEJJLXBXUmZzcXY3aDY3TXJLM09UNnFtUU5MOWNJZklmS0hZMHRhTndOdmtaYWNHUjFfa3V6czFHSFY?oc=5"
-        }
-      ],
-      "keywords": [
-        "주택 인허가",
-        "서울 주택 공급",
-        "착공 물량",
-        "미분양 주택",
-        "주택 매매 거래"
-      ],
-      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/11/29/AKR20261129043600003_01_i_P2.jpg"
-    },
-    {
-      "id": "news-20261130-002",
-      "headline": "증시 불안 대응 위해 20조 원 규모 증안펀드 조성 검토… 5대 금융그룹 출자 확대 논의",
-      "category": "경제",
+      "id": "news-20261201-001",
+      "headline": "이란 공격 재개 설득 나선 네타냐후, 트럼프·야당 모두에게 외면",
+      "category": "글로벌",
       "categories": [
         "경제",
         "글로벌",
         "비즈니스"
       ],
       "summary": {
-        "overview": "증시 불안감이 고조되면서 정부와 금융권이 증권시장안정펀드 규모를 코로나19 팬데믹 당시의 2배 수준인 20조 원대로 확대하는 방안을 논의 중입니다.\n\nKB·신한·하나·우리·NH농협 등 5대 금융그룹은 기존 약정액을 늘려 그룹별로 최대 2조 원까지 출자하는 안을 적극 검토하고 있습니다.\n\n이번 조치는 미국발 인공지능 및 반도체 업종의 충격으로 코스피가 큰 폭의 하락을 겪자 단기적인 투자심리를 안정시키기 위한 대응책으로 마련되었습니다.\n\n다만 정부 최고위층 일각에서는 증안펀드가 단기적 방어에는 유효할지 몰라도 장기적인 시장 안정을 이끌기에는 한계가 있다는 신중론도 함께 제기됩니다.\n\n아울러 금융사들이 펀드 출자 약정액을 대폭 늘릴 경우 시중 대출 여력이 줄어들거나 주주 배당이 감소할 수 있다는 우려도 나오고 있습니다."
+        "overview": "베냐민 네타냐후 이스라엘 총리가 차기 정부 구성 협상 과정에서 가디 아이젠코트 야샤르당 대표에게 이란 공격 재개 지지를 요청했으나 거절당했습니다. 네타냐후 총리는 도널드 트럼프 미국 대통령과의 3자 통화를 주선하고 이란 문제를 마무리 짓기 위한 총리직 연장을 제안했습니다. 하지만 아이젠코트 대표는 당장 이란을 공격할 이유가 없으며 미국 없이 단독으로 무력을 행사하는 것에도 반대했습니다.\n\n아이젠코트 대표는 리쿠드당이 제시한 협상안에 하마스 기습공격 관련 국가조사위원회 구성 포기, 극단주의 세력의 권력 핵심 유지 등 받아들일 수 없는 조건만 포함되어 있었다고 지적했습니다.\n\n트럼프 미국 대통령 역시 이스라엘의 이란 공격 재개 움직임에 선을 그었습니다. 트럼프 대통령은 인터뷰를 통해 이스라엘에 새 정부가 구성되기 전에는 이란을 공격해서는 안 된다는 입장을 명확히 밝혔습니다."
       },
       "publishers": [
         {
-          "name": "KBS 뉴스",
-          "title": "증시안정펀드 가동 채비…규모 확대도 논의",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PUzJaZzF2c1kzZ2g3Rm55T0pSTjZYeVMtMVZvdTh0clR6VHg4OHRRV3EtSkpFa29ha3lNQVo0X2pYY3d3UTJtc08tdTBwYmRWdEhzSC00YkliS3Z2VGMzbXFVRU82QQ?oc=5"
+          "name": "MBC 뉴스",
+          "title": "이란 안보수장 \"전쟁 재개시 미 데이터센터 타격‥최악 대공항 시작\"",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RTE5NcXpZWHh1X045eW42RU9IUVg4YTREYklfUTh2VWlUYl9WM2M4NlpIMzc4TVdWTzBpWnVDZkNOQ2NhYmhGSE9ZMGx4eFY0LVVlbUhGbkROVG1PSFJrN213bksyY0RWRllHSFZRZEo1cWZQ0gF0QVVfeXFMUEpFUGJLWlpudnZTdExuTEpYdDRUVWt5eGhkWlN3MmVrZ21QTzUwallISHRDLU5kNmpyUU9LR1hGLTJLM2dpX2txODJkNDh4MElzcmljLUdpTVk5by1aWVZKeU9hQ2RTckxSQTJhVDZxaEstWFY?oc=5"
         },
         {
-          "name": "동아일보",
-          "title": "증시안정펀드, 코로나때의 2배인 20조원대 조성 검토",
-          "url": "https://www.donga.com/news/Economy/article/all/20261130/135111748/2"
+          "name": "MBC 뉴스",
+          "title": "[이 시각 세계] 이란 안보수장 \"미 공격하면 데이터센터에 보복‥대공황 파국 올 것\"",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYSmpadURTQzJpdnhvX3hCQUxHZ1MtR053d1pIQ0tiR3RvNmJXOXZfWDc4TFVlTEZuNUkwc29JQzZIb284NlI2cmtHNUI2LU1wR1pfZDJlU0lfZmtnTzlPQjhTM2ZaYUoyOUFWNElHU3hSM0xQTkE0TnRR0gF6QVVfeXFMTk1oOU5hcXpJQkMxMDQxVEUxb2lYRDR2aGR4VGZ2V1k4MmJVSnY3UGJCQlZyWFRLaFF4OS0zd3FHSjFZcTVhaDFRU00xMS1zZzdlV2xaWW1jUG1JRTM0Tkx0S2R3NU1wa3ctN3RtNVcxSTl4dWdEVk9iUHc?oc=5"
+        },
+        {
+          "name": "경향신문",
+          "title": "이란 전쟁 매달리는 네타냐후…트럼프도, 아이젠코트도 외면",
+          "url": "https://www.khan.co.kr/article/202612010918001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "GS네오텍·LG전자, AI 데이터센터 액체냉각 사업 협력",
+          "url": "https://www.yna.co.kr/view/AKR20261201098300017"
         }
       ],
       "keywords": [
-        "증시안정펀드",
-        "5대 금융그룹",
-        "코스피",
-        "출자 약정액",
-        "증시 불안"
+        "네타냐후",
+        "이스라엘",
+        "이란",
+        "트럼프",
+        "아이젠코트"
       ],
-      "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/30/135112100.1.jpg"
+      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/01/AKR20261201098300017_01_i_P2.jpg"
     },
     {
-      "id": "news-20261130-003",
-      "headline": "스페인 조기 총선서 보수·극우 연합 과반 예상…50년 만에 극우 포함 정권 탄생 전망",
+      "id": "news-20261201-002",
+      "headline": "김정은 북한 국무위원장, 리설주 여사와 전용열차로 첫 중국 국빈방문길에 올라",
       "category": "글로벌",
       "categories": [
         "글로벌"
       ],
       "summary": {
-        "overview": "스페인에서 치러진 조기 총선 출구조사 결과, 보수 성향의 국민당(PP)과 극우 정당 복스(VOX) 연합이 하원 과반 의석을 확보할 것으로 예측됐습니다. 공영방송 RTVE 조사에 따르면 제1당에 오를 국민당(129∼134석)과 복스(44∼48석)의 예상 의석 합계는 전체 350석 중 과반 기준인 176석을 넘어섭니다. 예측이 현실화되면 1975년 프란시스코 프랑코 독재정권 종식 이후 반세기 만에 극우 세력이 포함된 연립정부가 들어서게 됩니다.\n\n반면 페드로 산체스 총리가 이끄는 중도좌파 집권 사회노동당(PSOE)은 119∼124석에 머물며 제2당으로 밀려날 전망입니다. 연정 파트너와 좌파 진영의 의석을 모두 더해도 과반에는 미치지 못합니다. 산체스 총리는 측근 부패 의혹과 참사 재발, 주택난으로 인한 반발 속에 조기 총선이라는 승부수를 던졌으나 8년 만에 정권을 넘겨줄 처지에 놓였습니다. 이번 총선은 높아진 정치적 관심 속에 투표 마감 2시간 전 이미 지난 총선 전체 투표율을 상회했습니다."
-      },
-      "publishers": [
-        {
-          "name": "연합뉴스",
-          "title": "\"스페인 총선, 보수·극우 연합 과반 가능성\"",
-          "url": "https://www.yna.co.kr/view/AKR20261130001551082"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "[속보] \"스페인 극우당 최대 48석\"…보수·극우 연합 과반 가능성",
-          "url": "https://www.yna.co.kr/view/AKR20261130001700082"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "[속보] \"스페인 총선 집권 사회당 최대 124석, 보수 국민당 최대 134석\"",
-          "url": "https://www.yna.co.kr/view/AKR20261130001500082"
-        }
-      ],
-      "keywords": [
-        "스페인 총선",
-        "국민당",
-        "복스",
-        "산체스 총리",
-        "정권 교체"
-      ],
-      "image_url": "https://img.yna.co.kr/photo/etc/af/2026/11/25/PAF20261125049201009_P2.jpg"
-    },
-    {
-      "id": "news-20261130-004",
-      "headline": "농림어업 취업자 9년 만에 최소…청년 지원책 속 20·30대 유입은 지속",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "비즈니스"
-      ],
-      "summary": {
-        "overview": "올해 농림어업 전체 취업자 수가 고령화와 은퇴 영향으로 9년 만에 가장 작은 규모로 줄어들었습니다. 국가데이터처 자료 분석 결과, 올해 1월부터 10월까지 평균 농림어업 취업자는 130만 1천 명으로 전년 동기 대비 9만 4천 명 감소했습니다. 60세 이상 고령층 취업자가 5만 5천 명 줄어드는 등 장년층과 고령층을 중심으로 감소 폭이 컸으며, 농림어가의 65세 이상 고령인구 비중은 51.0%에 달해 고령화 수준이 심각한 것으로 파악되었습니다.\n\n이러한 전반적인 감소세 속에서 20대와 30대 청년층 취업자는 유일하게 늘어났습니다. 20대 농림어업 취업자는 3만 5천 명으로 3년 연속 증가하며 6년 만에 가장 많은 인원을 기록했고, 30대 취업자 역시 3천 명 늘어난 4만 8천 명으로 집계되었습니다.\n\n정부는 영농 정착 지원금과 창업 자금, 교육 컨설팅 등을 지원하는 청년농 육성 정책이 20·30대 유입을 끌어내는 데 긍정적인 계기를 만든 것으로 판단하고 있습니다."
-      },
-      "publishers": [
-        {
-          "name": "연합뉴스",
-          "title": "농림어업 취업자 9년 만에 최소…20·30대만 늘었다",
-          "url": "https://www.yna.co.kr/view/AKR20261129019500002"
-        }
-      ],
-      "keywords": [
-        "농림어업 취업자",
-        "청년농",
-        "고령화",
-        "농림어업",
-        "영농정착 지원사업"
-      ],
-      "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/10/08/PYH2026100806270006100_P2.jpg"
-    },
-    {
-      "id": "news-20261130-005",
-      "headline": "금융감독원, 기업 실무자·감사인 대상 K-IFRS 제·개정 설명회 개최",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "비즈니스"
-      ],
-      "summary": {
-        "overview": "금융감독원이 오는 12월 7일과 14일 기업 회계실무자와 외부감사인을 대상으로 '2026년도 K-IFRS 제·개정 내용 설명회'를 진행합니다. 이번 설명회는 내년부터 본격적으로 적용되는 회계기준 개정 사항과 주요 실무 적용 사례를 안내하기 위해 마련되었습니다.\n\n현장에서는 외부감사인 선임 및 지정 제도, 최근 감사기준 개정 동향 등 기업 현장에 필요한 핵심 제도를 상세히 다룰 예정입니다. 참석을 희망하는 실무자는 한국상장회사협의회, 코스닥협회, 한국공인회계사회 공식 홈페이지를 통해 사전 신청할 수 있습니다."
-      },
-      "publishers": [
-        {
-          "name": "연합뉴스",
-          "title": "[게시판] 금감원, 내달 회계기준 제·개정 설명회",
-          "url": "https://www.yna.co.kr/view/AKR20261128054000002"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "[게시판] 국토부, 내달 7일 세종서 제7차 공항개발 종합계획 공청회",
-          "url": "https://www.yna.co.kr/view/AKR20261129028300003"
-        }
-      ],
-      "keywords": [
-        "금융감독원",
-        "K-IFRS",
-        "회계기준",
-        "외부감사인",
-        "설명회"
-      ],
-      "image_url": "https://img.yna.co.kr/photo/cms/2026/09/21/10/PCM20260921000110011_P2.jpg"
-    },
-    {
-      "id": "news-20261130-006",
-      "headline": "산업통상자원부, 주요 현안 및 WTO 판례 담은 '통상법무정책' 제12호 발간",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "비즈니스"
-      ],
-      "summary": {
-        "overview": "산업통상자원부가 국제통상 분야의 핵심 이슈와 동향을 분석한 전문 간행물 '통상법무정책' 제12호를 발간했습니다.\n\n이번 호에는 급변하는 통상 환경에 대응하기 위한 주요 현안 연구 논문 4편이 수록되었습니다. 세부적으로는 주요국의 철강 수입규제 양상과 핵심광물 공급망 재편 상황을 다루었습니다. 가공 단계 제품에 대한 하방제품 반덤핑 이슈와 포괄적·점진적 환태평양경제동반자협정(CPTPP) 관련 법적 검토 내용도 함께 담았습니다.\n\n세계무역기구(WTO)의 주요 통상 판례 2건에 대한 평석도 함께 수록하여 최근 국제 통상 분쟁의 법적 시사점을 제공합니다."
-      },
-      "publishers": [
-        {
-          "name": "연합뉴스",
-          "title": "[게시판] 산업부, 통상법무정책 제12호 발간",
-          "url": "https://www.yna.co.kr/view/AKR20261129028400003"
-        }
-      ],
-      "keywords": [
-        "산업통상자원부",
-        "통상법무정책",
-        "철강 수입규제",
-        "핵심광물 공급망",
-        "CPTPP"
-      ],
-      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/11/29/AKR20261129028400003_01_i_P2.jpg"
-    },
-    {
-      "id": "news-20261130-007",
-      "headline": "한경협, 기업 AI 사회공헌 키워드로 '리드(LEAD)' 제시…단순 기부 넘어 기술 해결형으로 진화",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "비즈니스",
-        "IT/과학"
-      ],
-      "summary": {
-        "overview": "한국경제인협회가 주요 기업의 인공지능(AI) 및 디지털 사회공헌 활동 핵심 키워드로 '리드(LEAD)'를 정리해 발표했습니다. 리드는 배움(Learning), 취업(Employment), 접근(Accessibility), 보호(Daily Care & Safety)의 앞 글자를 딴 개념으로, 기술을 활용해 사회문제를 다각도로 해결하려는 기업들의 움직임을 반영합니다.\n\n최근 국내 기업들은 일회성 자금 보급이나 장비 지원을 넘어 기술 교육부터 일자리 연계, 사후 관리에 이르는 전주기 지원 모델을 도입하고 있습니다. 현대모비스와 KT는 청소년과 어르신을 위한 AI 교육 프로그램을 운영 중이며, 삼성과 SK하이닉스는 AI 실무 교육을 거쳐 실제 취업으로 연결되는 아카데미를 가동하고 있습니다.\n\n취약계층의 정보 접근성을 높이고 사회적 안전망을 강화하는 데도 AI 기술을 투입합니다. 엔씨소프트와 카카오임팩트는 언어 및 이해 장애를 가진 이들을 위한 음성 변환과 맞춤형 텍스트 AI 서비스를 지원하며, SK텔레콤·한화비전·포스코DX·현대차그룹 등은 독거노인 안부 확인, 시설 안전 관제, 야생동물 사고 예방, 무인 소방 로봇 배치 등으로 현장 안전을 돕고 있습니다.\n\n한경협은 기업 현장의 AI 전환(AX) 흐름에 발맞춰 이러한 기술 기반 공익활동이 국민의 삶의 질 향상으로 이어지도록 사업 효과성 평가와 지원 체계 강화를 지속할 방침입니다."
-      },
-      "publishers": [
-        {
-          "name": "연합뉴스",
-          "title": "AI로 배움부터 취업·보호까지…기업 AI 사회공헌 키워드 '리드'",
-          "url": "https://www.yna.co.kr/view/AKR20261129027300003"
-        }
-      ],
-      "keywords": [
-        "한국경제인협회",
-        "AI 사회공헌",
-        "리드(LEAD)",
-        "기술 복지",
-        "전주기 지원"
-      ],
-      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/11/29/AKR20261129027300003_01_i_P2.jpg"
-    },
-    {
-      "id": "news-20261130-008",
-      "headline": "한국 통상 노하우 아세안과 공유…'제1차 아세안 공무원 통상아카데미' 개최",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "비즈니스",
-        "글로벌"
-      ],
-      "summary": {
-        "overview": "산업통상자원부가 한·아세안센터, 한국무역협회와 공동으로 11월 30일부터 닷새 동안 서울에서 '제1차 아세안 공무원 통상아카데미'를 진행합니다. 이번 행사는 지난해 제22차 한·아세안 경제장관회의에서 한국이 제안한 신규 경제협력사업의 일환으로 마련되었습니다. 아세안 11개 회원국과 아세안 사무국 소속 통상 공무원 24명이 참가해 실무 중심의 역량 강화 프로그램을 이수합니다.\n\n국내 통상 전문가들은 한국의 통상정책 발전 경험과 자유무역협정(FTA) 활용 지원제도를 전달합니다. 이와 함께 디지털 통상 협정, 경제안보, 글로벌 공급망, 탄소중립 등 최신 통상 의제를 다루는 강연을 펼칩니다.\n\n참가국 공무원들이 자국의 통상 현안과 대응 계획을 발표하고 전문가 자문을 받는 '통상정책 클리닉'도 함께 열립니다. 정부는 이번 아카데미를 발판 삼아 아세안 통상 담당자와의 정책 네트워크를 넓히고 새로운 협력 과제를 발굴할 계획입니다."
-      },
-      "publishers": [
-        {
-          "name": "연합뉴스",
-          "title": "한국 통상 경험 아세안과 공유…제1차 통상아카데미 닷새간 열려",
-          "url": "https://www.yna.co.kr/view/AKR20261129028700003"
-        }
-      ],
-      "keywords": [
-        "산업통상자원부",
-        "아세안 통상아카데미",
-        "한·아세안 경제협력",
-        "통상정책",
-        "한국무역협회"
-      ],
-      "image_url": "https://img.yna.co.kr/photo/cms/2026/01/06/16/PCM20260106000116990_P2.jpg"
-    },
-    {
-      "id": "news-20261130-009",
-      "headline": "수출 1조달러 이후의 무역·통상 전략 모색…'2026 KITA 국제 콘퍼런스' 개최",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "비즈니스"
-      ],
-      "summary": {
-        "overview": "한국무역협회가 30일 서울 코엑스에서 '수출 1조달러를 넘어: 한국 산업·통상의 다음 전략'을 주제로 '2026 KITA 국제 콘퍼런스'를 개최했다. 이번 행사는 수출 1조달러 달성 이후 한국 산업과 통상이 나아갈 청사진을 모색하기 위해 마련됐으며, 국내외 학계 전문가와 기업인, 대학생 등이 참석해 머리를 맞댔다.\n\n기조연설을 맡은 리처드 볼드윈 국제경영개발원 교수는 수출 1조달러 이후 한국 무역이 나아가야 할 새로운 패러다임을 제안했다. 이어 로버트 스테이거 세계무역기구(WTO) 수석 이코노미스트가 특별강연을 통해 글로벌 무역 질서의 재편 흐름과 다자무역의 미래 전망을 제시했다.\n\n박정성 산업통상자원부 통상교섭본부장은 축사를 통해 단순 과잉생산 수출과 혁신 수출을 명확히 가릴 수 있는 새로운 통상질서의 필요성을 피력했다. 산업부는 이번 행사에서 제기된 전문가들의 제언과 현장 목소리를 수렴해 향후 무역·통상 정책 수립에 적극 반영할 방침이다."
-      },
-      "publishers": [
-        {
-          "name": "연합뉴스",
-          "title": "한국무역협회 국제 콘퍼런스…수출 1조달러 이후 전략 논의",
-          "url": "https://www.yna.co.kr/view/AKR20261129029200003"
-        }
-      ],
-      "keywords": [
-        "한국무역협회",
-        "수출 1조달러",
-        "KITA 국제 콘퍼런스",
-        "통상정책",
-        "산업통상자원부"
-      ],
-      "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111919900005100_P2.jpg"
-    },
-    {
-      "id": "news-20261130-010",
-      "headline": "국내 테마형 ETF 10개 중 4개 편입 종목 겹쳐…분산투자 착시 우려",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "비즈니스"
-      ],
-      "summary": {
-        "overview": "국내 상장지수펀드(ETF) 시장이 빠른 속도로 성장하고 있지만, 산업과 테마형 ETF 상품 다수가 서로 유사한 종목 구성으로 운용되는 것으로 드러났습니다. 조사 대상인 192개 주요 테마형 ETF 가운데 78개는 편입 자산 비중이 70% 이상 겹치는 구조를 보였습니다.\n\n특히 중소형 자산운용사가 아이디어를 낸 독창적 테마 상품이 시장에서 호응을 얻으면 대형 운용사들이 이를 그대로 본뜬 유사 상품을 잇달아 내놓는 양상이 반복되고 있습니다. 대형사들의 이러한 복제 상품 출시는 시장 전반의 상품 혁신 동력을 떨어뜨린다는 지적을 받습니다.\n\n투자자 관점에서도 문제가 적지 않습니다. 각기 다른 테마의 ETF에 자금을 나누어 담아도 실제로는 특정 종목에 편중되어 있어 분산투자 효과를 거두기 어렵고 위험 노출도가 높아질 수 있습니다."
+        "overview": "김정은 북한 국무위원장이 리설주 여사와 함께 전용열차를 타고 첫 중국 국빈방문길에 나섰습니다.\n\n조선중앙통신은 김 위원장이 지난달 30일 저녁 평양에서 출발했다고 1일 공식 발표했습니다. 김 위원장이 중국을 국빈 자격으로 방문하는 것은 이번이 처음입니다.\n\n관심을 모았던 딸 김주애 양은 이번 동행 명단이나 출발 현장에서 모습을 보이지 않았습니다. 김 위원장은 이번 방중 기간 시진핑 중국 국가주석과 정상회담을 열고 양국 관계 강화 및 외교적 협력 방안을 논의할 계획입니다."
       },
       "publishers": [
         {
           "name": "매일경제",
-          "title": "“ETF 분산투자했는데 계좌 녹았네요”…열에 넷은 ‘붕어빵’이었다",
-          "url": "https://www.mk.co.kr/news/stock/12221247"
-        }
-      ],
-      "keywords": [
-        "ETF",
-        "분산투자",
-        "자산운용사",
-        "테마형 ETF",
-        "복제 상품"
-      ],
-      "image_url": "https://pimg.mk.co.kr/news/cms/202611/30/news-p.v1.20261129.74b66bf81f6442f4ac2f0d27da8c45e5_R.png"
-    },
-    {
-      "id": "news-20261130-011",
-      "headline": "대신증권, 내년 증시 '상고하저' 전망…반도체·IT 및 고배당주 투자 조언",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "비즈니스"
-      ],
-      "summary": {
-        "overview": "대신증권이 내년 증시 흐름을 상반기에 상승하고 하반기에 약세를 보이는 '상고하저'로 전망했습니다. 미국 경기의 지속적인 확장 흐름과 기업들의 실적 개선이 증시 상승세를 뒷받침할 것으로 분석했습니다.\n\n주목할 업종으로는 반도체, IT, 헬스케어, 산업재를 제시했습니다. 증시 변동성이 커질 것으로 예상되는 3분기에는 고배당주를 중심으로 대응해 리스크를 줄이는 전략을 권장했습니다.\n\n이와 함께 로봇과 비트코인 등 새로운 성장 테마도 투자 유망 분야로 꼽으며 시장 상황에 맞는 유연한 자산 배분을 조언했습니다."
-      },
-      "publishers": [
-        {
-          "name": "매일경제",
-          "title": "“구조대는 옵니다” 낙관한 대신증권…내년 증시 ‘상고하저’라는데",
-          "url": "https://www.mk.co.kr/news/stock/12221246"
-        }
-      ],
-      "keywords": [
-        "대신증권",
-        "증시전망",
-        "상고하저",
-        "반도체",
-        "고배당주"
-      ],
-      "image_url": "https://pimg.mk.co.kr/news/cms/202611/30/news-p.v1.20261129.09f5a2696f2e41298ef5147ecb2e7dbd_R.png"
-    },
-    {
-      "id": "news-20261130-012",
-      "headline": "5만전자·8만닉스 잡은 김영민 대표, ETF 대세 속 액티브 투자의 반성과 교훈",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "비즈니스"
-      ],
-      "summary": {
-        "overview": "국내 펀드 시장이 상장지수펀드(ETF) 중심으로 빠르게 변화하면서 액티브 투자의 역할에 대한 고민이 깊어지고 있습니다.\n\n김영민 토러스자산운용 대표는 과거 삼성전자 5만 원대, SK하이닉스 8만 원대 등 저평가 국면에서 과감한 매수 전략으로 뛰어난 성과를 거둔 베테랑 투자자입니다.\n\n그는 시장 과열에 취해 방심했던 순간들을 솔직히 되돌아보며 철저한 자기반성과 냉정한 시장 분석의 필요성을 피력했습니다.\n\n지수 추종형 상품이 대세로 자리 잡은 환경 속에서도, 기업의 가치를 정밀하게 발굴해 초과 수익을 내는 액티브 투자의 본질적인 가치를 조명합니다."
-      },
-      "publishers": [
-        {
-          "name": "매일경제",
-          "title": "5만전자·8만닉스때 잡은 64세 초고수…“고점에 취해있었다” 반성문",
-          "url": "https://www.mk.co.kr/news/stock/12221245"
-        }
-      ],
-      "keywords": [
-        "김영민",
-        "토러스자산운용",
-        "ETF",
-        "액티브펀드",
-        "주식투자"
-      ],
-      "image_url": "https://pimg.mk.co.kr/news/cms/202611/30/news-p.v1.20261123.39e93eaeeaec4a9297ac0493dbc98b18_R.jpg"
-    },
-    {
-      "id": "news-20261130-013",
-      "headline": "조희대 대법원장 탄핵 논의…전국법관대표회의 개최",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "글로벌"
-      ],
-      "summary": {
-        "overview": "조희대 대법원장에 대한 탄핵 추진 논란 속에서 각급 법원 대표 법관들이 참석하는 전국법관대표회의가 열립니다. 법관대표들은 이번 회의를 통해 최근 불거진 현안과 사법부 독립성, 대법원장 탄핵 관련 안건을 다룰 예정입니다.\n\n전국법관대표회의는 전국 법원의 대표들이 모여 사법행정 및 사법제도 개선을 논의하는 법정 기구입니다. 이번 회의에서는 대법원장 탄핵 요구에 대한 내부 의견 수렴과 함께 사법부 신뢰 회복을 위한 대응 방안이 집중적으로 논의될 전망입니다.\n\n사법부 내부에서 대법원장 탄핵에 관한 공식 논의가 이루어지는 만큼, 회의 결과에 따라 사법부 내부 분위기와 향후 정국에 상당한 파장이 예상됩니다. 법관들이 제출할 안건과 최종 의결 내용에 대해 법원 안팎의 관심이 집중되고 있습니다."
-      },
-      "publishers": [
-        {
-          "name": "KBS 뉴스",
-          "title": "‘조희대 탄핵’에 모이는 법관들…오늘 법관대표회의",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PT2pqcXlRaXRoM2JndnYzMTNaV0VDZndLZHp5UFpDWUFoYUdYUDg3dVBqek1FMmFXcU56SngxY0FMMzRrUm5xRkJBWTdoM1hPam9LY2xnUmxkTTcxU3BkQzFWYy10UQ?oc=5"
-        }
-      ],
-      "keywords": [
-        "조희대",
-        "탄핵",
-        "법관대표회의",
-        "사법부",
-        "대법원장"
-      ],
-      "image_url": "https://picsum.photos/seed/news-20261130-013/600/400"
-    },
-    {
-      "id": "news-20261130-014",
-      "headline": "美 SAT 운영기관 칼리지 보드 해킹…AI 도구 악용해 개인정보 노출",
-      "category": "글로벌",
-      "categories": [
-        "글로벌",
-        "비즈니스",
-        "IT/과학"
-      ],
-      "summary": {
-        "overview": "미국 대학입학시험(SAT)과 AP 시험 등을 관리하는 비영리기관 칼리지 보드가 해킹 공격을 받아 일부 사용자 계정의 개인정보가 노출됐습니다. 기관 측은 해커들이 신규 계정 생성과 학자금 지원 신청 시스템에 접근한 정황을 확인하고 관련 서비스를 일시 중단했다고 밝혔습니다. 초기 조사 결과 수백만 개 계정 가운데 일부의 이름과 이메일 주소 등 기본 정보가 노출됐으나, 시험 성적이나 문제 저장소에 대한 접근 흔적은 발견되지 않았습니다.\n\n이번 해킹에는 중국어 기반의 오픈소스 AI 도구인 '아르텍스(ARTEX)'가 사용된 것으로 추정됩니다. 아르텍스는 중국 AI 모델 딥시크와 결합해 여러 정부 기관과 산업 시설을 공격하는 데 악용되고 있는 도구입니다. 최근 미국에서는 암호화폐 거래소를 비롯해 연방수사국(FBI), 중앙정보국(CIA) 등 주요 기관을 겨냥한 AI 활용 해킹 공격이 잇따르고 있습니다."
-      },
-      "publishers": [
-        {
-          "name": "연합뉴스",
-          "title": "美SAT 시행기관, 해킹에 일부 개인정보 노출…AI 이용 공격 정황",
-          "url": "https://www.yna.co.kr/view/AKR20261130002300071"
+          "title": "딸 주애는 안보이네…김정은, 리설주와 전용열차 타고 中 국빈방문",
+          "url": "https://www.mk.co.kr/news/politics/12222297"
         },
         {
-          "name": "동아일보",
-          "title": "인터넷우체국 8일간 해킹, 최소 11만명 정보유출",
-          "url": "https://www.donga.com/news/Society/article/all/20261130/135111925/2"
-        }
-      ],
-      "keywords": [
-        "칼리지보드",
-        "SAT",
-        "해킹",
-        "인공지능",
-        "아르텍스"
-      ],
-      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130002300071_01_i_P2.jpg"
-    },
-    {
-      "id": "news-20261130-015",
-      "headline": "후티 반군, 사우디 제다 항·에너지 시설 등 5곳 정밀 타격 주장",
-      "category": "글로벌",
-      "categories": [
-        "글로벌"
-      ],
-      "summary": {
-        "overview": "예멘의 친이란 후티 반군이 사우디아라비아의 최대 무역항인 제다 항과 주요 가스 플랜트 등 5개 거점을 표적 타격했다고 밝혔습니다. 후티 군사 대변인은 사우디 동부의 알우스마니야 및 샤드캄 가스 플랜트를 정확히 공격해 화재를 일으켰으며, 수도 리야드의 통신대대와 남부 지역 레이더 기지까지 정밀 타격했다고 주장했습니다.\n\n이번 공격은 사우디 주도 연합군이 예멘 서부 호데이다주의 라스이사 항구를 공습한 데 대한 반격 차원에서 이뤄졌습니다. 후티 측은 사우디의 침략과 봉쇄가 중단될 때까지 본토 깊숙한 곳을 겨냥한 보복 작전을 더욱 가속하겠다며 강경한 태도를 보였습니다.\n\n한편 사우디 정부는 후티 반군의 실제 공격 여부와 피격에 따른 피해 상황에 대해 아직 공식 입장을 내놓지 않고 있습니다."
-      },
-      "publishers": [
-        {
-          "name": "연합뉴스",
-          "title": "후티 반군 \"사우디 제2 도시 제다 등 5곳 정밀 타격\"",
-          "url": "https://www.yna.co.kr/view/AKR20261130001900079"
+          "name": "매일경제",
+          "title": "김정은 전용열차 中 진입…오늘 오후 베이징 도착할 듯",
+          "url": "https://www.mk.co.kr/news/politics/12222231"
         },
         {
-          "name": "KBS 뉴스",
-          "title": "후티 반군 “사우디 제2 도시 제다 등 5곳 정밀 타격”",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NLXBLZDYxQldld2FCbnlSU2NWQjg2c01iNlBTQl9NQmFGWmpXZDRRaW9QUU1neDJfQjR0emFpRnlvMFJoYWJ0WjU3bTQ3SUNSenpSYU9fVHd0Sms?oc=5"
+          "name": "경향신문",
+          "title": "김정은 방문 앞둔 북 대사관, 경제성과 홍보 주력…“통제는 1일 오후부터”",
+          "url": "https://www.khan.co.kr/article/202612011133011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world"
+        },
+        {
+          "name": "경향신문",
+          "title": "중 관영매체, 김정은 방문 관련 ‘남북관계’ 단절 언급…“북·중 전략적 소통 한반도 평화안정 기여”",
+          "url": "https://www.khan.co.kr/article/202612011036001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world"
+        },
+        {
+          "name": "경향신문",
+          "title": "중 국경 넘어선 김정은 탑승 열차, 베이징 향해 이동",
+          "url": "https://www.khan.co.kr/article/202612010929001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world"
         }
       ],
       "keywords": [
-        "후티 반군",
-        "사우디아라비아",
-        "제다 항",
-        "가스 플랜트",
-        "예멘 사태"
+        "김정은",
+        "중국 국빈방문",
+        "리설주",
+        "전용열차",
+        "북중관계"
       ],
-      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130001900079_01_i_P2.jpg"
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.470d2a4ca8234688930f6532b67bbcfd_R.jpeg"
     },
     {
-      "id": "news-20261130-016",
-      "headline": "중립국 스위스, 국민투표 거쳐 무기 수출 규제 완화 결정",
+      "id": "news-20261201-003",
+      "headline": "AI 관련주 반등에 뉴욕증시 상승 출발…국제유가도 오름세",
       "category": "글로벌",
       "categories": [
         "글로벌",
         "경제"
       ],
       "summary": {
-        "overview": "스위스가 국민투표를 통해 자국의 무기 수출 규제를 완화하는 안건을 가결했습니다. 오랜 기간 엄격한 중립성을 바탕으로 무기 수출을 통제해 온 스위스에서 이번 결정은 안보 및 방위 산업 정책의 큰 전환을 의미합니다.\n\n이번 규제 완화에 따라 스위스산 무기를 수입한 제3국이 해당 무기를 다른 국가로 재수출할 때 적용받던 제약이 대폭 줄어들게 됩니다. 그동안 우크라이나 지원 등을 둘러싸고 유럽 국가들 사이에서 스위스의 엄격한 재수출 금지 방침이 걸림돌로 작용한다는 지적이 계속되었습니다.\n\n이번 표결 결과는 스위스 방위산업체의 수출 환경을 개선하는 발판이 될 것으로 보입니다. 이와 함께 전통적 중립국 지위의 해석과 적용 범위를 둘러싼 국제 사회의 논의도 새로운 국면을 맞이하게 되었습니다."
+        "overview": "뉴욕증시가 인공지능(AI) 기술주들의 반등세에 힘입어 상승세로 거래를 시작했습니다. 최근 조정을 받던 주요 AI 관련 종목들에 매수세가 다시 유입되면서 시장 전반의 투자 심리가 회복되는 모습을 보이고 있습니다.\n\n기술주 중심의 강세와 더불어 국제유가 역시 오름세를 나타내며 원자재 시장의 움직임도 함께 활발해졌습니다. 시장에서는 AI 산업의 성장 가능성이 재확인되면서 주가 반등을 이끌어낸 주요 배경이라고 평가합니다.\n\n에너지 가격 상승과 기술주 반등이 동시에 맞물린 가운데, 향후 금융시장이 이러한 상승 모멘텀을 계속 유지해 나갈 수 있을지 장중 거래 흐름이 주요 분수령이 될 전망입니다."
       },
       "publishers": [
         {
           "name": "KBS 뉴스",
-          "title": "중립국 스위스 무기수출 규제 완화…국민투표 통과",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WTTFWZUM0ZVlrUkVQTkowaDNIYWt1X2FhMkg2SURuRS1qd2lGREpSbDVpWVhtY0NtT1ZfZ2prZ2NMY2p2Zk1JUjFCSlZsbmRFV3lGV3JkQ3FKRFE?oc=5"
+          "title": "뉴욕증시, AI 관련주 반등에 상승 출발…국제유가 상승",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PX2k5LUQ1TXBOMjVQVjVueXpDSFNBcDV1blk2OE1ZMXJ5SWZpS0NkSTdWTDhqWGlIenlnLUhEeEdjblFKakxtcWMzTmVQek5hYU1TMWptdk9GT2s?oc=5"
+        },
+        {
+          "name": "KBS 뉴스",
+          "title": "국제유가, 중동 원유 수출 지속에 하락…WTI 0.82%↓",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qck40V1Y1b001Z0JIN3RFR28zbFdVNk5nVVVxWlFTRXMxVVJlWGpmZHZwMG5PeHk4dFdjcnFJWWVsazBkekJDbHZQQUV4NDRnUzdPSWZjbGhBemc?oc=5"
         },
         {
           "name": "MBC 뉴스",
-          "title": "중립국 스위스 무기수출 규제 완화‥국민투표 통과",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96aVNWcHB0V05ORFRGUGRaMkp0ZUR3WFRJWW1aUXNJcU1lYVRrc2Z2aVlNdVkwd2luSExuSWd4YV9vNjcwTFlHQmlyMlhXeHFUNnp0TWtQY2RBZGhBRTFVcXpWLTZ0aXBIZHRvbWdXbjNiWmh40gF0QVVfeXFMT09Mbko3WjA0SXd4X0NhaHcyTmZ0N0E2Z0NzbHZYZzQzTmp4cDBERFhFbHhfT3JFbEpzXzJpYmZSbk91NkJ2TjhjR0ZzME5xOUFaeC1MczJYRXI5OTFZblREdkp4eVRyQnN0ZGJkSnBmdnNpZUU?oc=5"
+          "title": "11월 국제유가 20% 안팎 급락‥5개월 만에 월간 하락",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwREQ5LVVUNlBOXzJaNjBlb2YtRnlHMG03T1JqdmpoaFVKRGZ5UDBVZHlfYmU2eWdia2pnM2plbHA1NFFqc2o4d3JkM1pRY2syb1d5dW81ZEV4bWNvUENlNU55M2lyMlpkSUlqemloQ0RsWERV0gF0QVVfeXFMTUFpREhmZ2xhYXljWGlydW5XUlduSE1mUUVfNHNFT0hNbGVPS2cyN1NGR0dzdncyZ2hDam1KNjBJSkt4dXhZcmtkbmJRYnhrT09CLW04NnQ3N0FsUUNPUE03cUNaSW9NLWlXSG1hRFhEYTNaV2I?oc=5"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "뉴욕증시, AI주 반등세 이어져",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KRll4Y1Q0WjN0OTBfeHQzM3JDVWZ0VnNnNy1WcFRuSUlFTTJyOEI5WHZ2bmxKQWVkb2FiNk5XRXlEYjBQdVpvVnlIQ29ESk1jWUtrOGlhU1Eyc1ZQNDEzcHJDU2FLMFZOR1NDOXcxXzVSQUtwX2tLcnFR0gF6QVVfeXFMT1FycHRyTC1zYzU2ZFRqczg1LUhSWG4zNElMbjFjRExaVzR6U1BYUThESGhHaVZWU0RiTU8wanlQQ29GeWhFODRDS2NHOGRyY2NmNUktVW1STFFLcXRCRnFpdXFNckxFNVVEek5fMmFlVzNtVUJsYUt4c0E?oc=5"
+        },
+        {
+          "name": "YTN",
+          "title": "국제유가, 중동 원유 수출 지속에 하락...WTI 0.82%↓",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44RUpCMzhRaDExU2VNc1Z6LS03TlZEbkQwcmRhNEFrdjRDcEh0emlIZkhDaTJFOUV6UlBxY3d0bHZ0SEZuQlctYXJlRjVqMmtoNWE3ZFp1ejV5NEo4Y3c?oc=5"
         }
       ],
       "keywords": [
-        "스위스",
-        "무기수출",
-        "규제완화",
-        "국민투표",
-        "중립국"
+        "뉴욕증시",
+        "AI 관련주",
+        "국제유가",
+        "기술주 반등",
+        "금융시장"
       ],
-      "image_url": "https://picsum.photos/seed/news-20261130-016/600/400"
+      "image_url": "https://picsum.photos/seed/news-20261201-003/600/400"
     },
     {
-      "id": "news-20261130-017",
-      "headline": "네타냐후·아이젠코트, 이스라엘 연정 총리 윤번제 협상 결렬",
+      "id": "news-20261201-004",
+      "headline": "이창동 감독 ‘가능한 사랑’, 美 고담 어워즈 2관왕 달성하며 아카데미 레이스 청신호",
+      "category": "글로벌",
+      "categories": [
+        "경제",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "이창동 감독의 영화 ‘가능한 사랑’이 미국 독립영화 시상식인 고담 어워즈에서 오리지널 각본상과 국제장편영화상을 받아 2관왕에 올랐습니다.\n\n이번 수상으로 영화는 향후 열릴 미국 아카데미(오스카) 시상식 주요 부문 후보 지명과 수상 경쟁에서 한층 유리한 위치를 점하게 되었습니다. 다만 기대를 모았던 배우 전도연의 주연연기상 수상은 아쉽게 불발되었습니다."
+      },
+      "publishers": [
+        {
+          "name": "매일경제",
+          "title": "이창동 ‘가능한 사랑’, 美 고담 어워즈 2관왕…오스카 레이스 청신호",
+          "url": "https://www.mk.co.kr/news/culture/12222625"
+        },
+        {
+          "name": "매일경제",
+          "title": "[속보] 전도연, 美 고담 어워즈 주연연기상 불발…‘가능한 사랑’ 2관왕",
+          "url": "https://www.mk.co.kr/news/culture/12222622"
+        },
+        {
+          "name": "KBS 뉴스",
+          "title": "‘가능한 사랑’ 이창동 감독·오정미 작가, 美고담어워즈 각본상",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FVm5oM2RQUkdVSnhERXV3bUZyWURPV000RnZnbnRjSnU2TkFDUnotcGdnS2ZrQW5PUDZxZ1RvYV80SVJKWF9INktJSzlGWmQ1R0dHOC1YZ2FoZmQtc3ItSnB3NDFPQQ?oc=5"
+        },
+        {
+          "name": "YTN star",
+          "title": "이창동 ‘가능한 사랑’, 고담 어워즈 2관왕…오스카 레이스 박차",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZSVo1c2FlN3haWFhxYTNrMTVIcm80Z3hta2paZENWcDNqc1FGM3EzUEQ4U0pPYktHTzdNQVdaVTFaY1luWFlZSjAwLUdYUEZvd0pQOTVrdTVQVHpMd0lJ?oc=5"
+        }
+      ],
+      "keywords": [
+        "이창동",
+        "가능한 사랑",
+        "고담 어워즈",
+        "아카데미 레이스",
+        "2관왕"
+      ],
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.7a94695c3c8845568983c3a46dead2f5_R.jpeg"
+    },
+    {
+      "id": "news-20261201-005",
+      "headline": "NH투자증권 외부 해킹으로 임직원 및 고객 5천102명 정보 유출",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스",
+        "IT/과학"
+      ],
+      "summary": {
+        "overview": "NH투자증권이 외부 해킹 공격을 받아 임직원과 협력사 직원, 고객 등 총 5천102명의 정보가 유출되는 사고가 발생했습니다. 유출 항목은 임직원 및 협력사 직원 5천42명의 성명과 사번, 부서명 등 내부 업무 정보와 고객 60여 명의 성명 및 내부관리용 고객관리번호입니다.\n\n회사 측은 주민등록번호, 계좌번호, 연락처 등 주요 개인정보 유출이나 핵심 업무 시스템 침해는 없었으며, 현재까지 금전적 피해나 2차 피해 사례도 확인되지 않았다고 설명했습니다. 이번 해킹 공격에 인공지능(AI) 기술이 활용되었는지 여부는 아직 확인되지 않은 상태입니다.\n\nNH투자증권은 사고 인지 직후 외부 접근을 차단하고 관계기관에 신고를 완료했습니다. 피해 대상자에 대한 개별 안내와 외부 연계 시스템 보안 점검을 추진 중이며, 보안 강화 조치에 따라 일부 서비스 조회가 일시적으로 제한될 수 있다고 덧붙였습니다. 최근 미래에셋증권, 삼성증권, 한국거래소 등 금융투자업계 전반에서 해킹으로 인한 개인정보 유출 사고가 잇따르고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "NH투자증권 해킹에 고객·임직원 등 5천102명 정보 유출",
+          "url": "https://www.yna.co.kr/view/AKR20261201098800008"
+        },
+        {
+          "name": "매일경제",
+          "title": "[속보] NH투자증권도 해킹 피해…5102명 정보 유출",
+          "url": "https://www.mk.co.kr/news/stock/12222617"
+        }
+      ],
+      "keywords": [
+        "NH투자증권",
+        "해킹 피해",
+        "정보 유출",
+        "금융보안"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/cms/2025/07/31/14/PCM20250731000114990_P2.jpg"
+    },
+    {
+      "id": "news-20261201-006",
+      "headline": "2029년부터 자산 5천억원 이상 상장사로 연결내부회계관리제도 확대",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "오는 2029년부터 연결내부회계관리제도 적용 대상이 자산총액 5천억원 이상 상장사로 확대됩니다. 이어 2030년부터는 그 밖의 모든 상장사에도 제도 운영 의무가 부과됩니다.\n\n연결내부회계관리제도가 적용되면 국내외 종속회사도 지배회사와 일관된 내부회계관리체계를 구축하고 운영해야 합니다. 금융감독원은 제도 적용을 앞둔 기업들이 충분한 준비 기간을 확보해 내부통제체계를 정비할 것을 당부했습니다.\n\n올해부터는 모든 대상 회사가 자금 부정을 방지하기 위해 수행한 통제 활동과 실태점검 결과를 운영실태보고서에 반드시 기재해야 합니다. 금융감독원은 보고서 내용 누락 여부와 공시 적정성을 점검할 방침입니다.\n\n신규 상장사는 상장 시점부터 자산 규모와 관계없이 운영 의무가 발생하며, 직전 사업연도 말 자산총액이 1천억원 이상이면 외부감사인의 감사를 받아야 합니다. 상장폐지 이후에도 일정한 자산 규모나 종업원 수를 유지하는 경우 운영 의무가 유지됩니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "2029년 연결내부회계관리 확대…자산 5천억원 이상 상장사 대상",
+          "url": "https://www.yna.co.kr/view/AKR20261201060600002"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "기업 37% \"내년 투자 확대\"…300인 이상 기업 35% 채용 확대",
+          "url": "https://www.yna.co.kr/view/AKR20261201082700003"
+        }
+      ],
+      "keywords": [
+        "연결내부회계관리제도",
+        "금융감독원",
+        "상장사",
+        "내부통제",
+        "자금부정방지"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/cms/2026/09/21/10/PCM20260921000110011_P2.jpg"
+    },
+    {
+      "id": "news-20261201-007",
+      "headline": "강릉 산불 진화에 헬기 16대 투입…주민 530여 명 긴급 대피",
+      "category": "경제",
+      "categories": [
+        "경제"
+      ],
+      "summary": {
+        "overview": "강원도 강릉에서 대형 산불이 발생해 산림 당국의 진화 작업이 이어지고 있습니다. 당국은 불길을 잡기 위해 진화 헬기 16대를 현장에 급파하고 인력을 집중 투입하고 있습니다.\n\n강한 바람을 타고 산불이 확산하면서 인근 주민 530여 명이 긴급 대피했습니다. 대피한 주민들은 지자체가 마련한 임시 주거 시설과 안전 지대에 머물고 있습니다. 소방 당국과 지자체는 인명 피해를 최소화하기 위해 주택가로의 불길 확산을 막는 데 총력을 기울이고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "KBS 뉴스",
+          "title": "[속보] ‘강릉 산불’ 헬기 16대 투입…530여 명 대피한 것으로 집계",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NUVpfUzhVWk9jOWZPUkE3VGxxZ3MtTWk2R2IwQ1c2NHRWeDRqS1ZLekZzTUNoMzNYMGdqTlFBbjloM1BnTTFUZ3hUZFBBSDhPNGo1VnZCYkF4VkZOQjAtNk8ydmtqQQ?oc=5"
+        },
+        {
+          "name": "KBS 뉴스",
+          "title": "강원 강릉 ‘산불 1단계’…진화율 83%",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6aW1ZRDlKREpIWHpBYnNVbEtHZVFuTVdKQnE1RDlQV1pMZkxEQlg1ankyX2tYU2VoR1BmZUZkSkJCUlQ4R3dIVEl0NnczcEJqLTducnNsRE5QNmg4aDQtVjhfNGZZQQ?oc=5"
+        },
+        {
+          "name": "KBS 뉴스",
+          "title": "[속보] 강원도 강릉시 야산에서 산불…‘긴급 대피’ 명령",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pU1UxQWpSU2c4MGpRWU85Q0JFQ2VMMDNHcnNNTTB1dzZBOHdJT3hkTGxabUhQSnBLc0ZPR0poQTM5ZFBzVmRvTkItMUJOZWZVYV9pS3pEcWs4MG1RaGtWZU5FM1hzWi1QelJ6dUlR?oc=5"
+        }
+      ],
+      "keywords": [
+        "강릉 산불",
+        "진화 헬기",
+        "주민 대피"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261201-007/600/400"
+    },
+    {
+      "id": "news-20261201-008",
+      "headline": "김정은 방중에 외신 주목…G20 앞두고 북미 대화 가교 될까",
       "category": "글로벌",
       "categories": [
         "글로벌"
       ],
       "summary": {
-        "overview": "이스라엘의 베냐민 네타냐후 총리와 가디 아이젠코트 전 군 참모총장이 연립정부 구성을 위한 총리 윤번제 담판을 벌였으나 끝내 합의에 이르지 못했습니다.\n\n양측은 연립정부 참여 조건과 권력 분할 방식을 두고 협상을 진행했지만 깊은 이견을 보였습니다. 특히 총리직을 일정 기간씩 나누어 맡는 윤번제 도입 여부가 핵심 쟁점으로 떠올랐으나 타협점을 찾지 못했습니다.\n\n이번 협상 결렬로 이스라엘 내부의 정치적 불확실성이 지속되고 있습니다. 안보 위기 상황 속에서도 연정 구성을 둘러싼 정파 간 주도권 싸움이 이어지면서 국정 운영에도 상당한 부담이 될 것으로 보입니다."
+        "overview": "김정은 북한 국무위원장의 중국 국빈 방문을 두고 주요 외신들은 교착 상태에 빠진 북미 대화가 재개되는 계기가 될 수 있는지 집중 조명하고 있습니다. 뉴욕타임스(NYT)와 가디언 등 서방 매체들은 과거 2018년과 2019년 북미 정상회담 당시에도 김 위원장이 시진핑 중국 국가주석과 먼저 만난 뒤 대화에 나섰던 선례를 짚었습니다.\n\n외교 전문가들은 G20 정상회의를 앞둔 시점인 만큼, 중국이 북한과의 밀착을 통해 대미 협상력을 끌어올리려는 구상으로 해석합니다. 러-우 전쟁 파병으로 대외 입지를 넓힌 북한 역시 전쟁 종식 이후를 대비해 최대 교역국인 중국과의 관계를 다질 필요성이 커진 상황입니다.\n\n아시아태평양경제협력체(APEC) 정상회의에서 논의된 한반도 관련 메시지가 김 위원장에게 전달될 가능성도 나옵니다. 외신은 오는 G20 정상회의에서 시 주석이 트럼프 대통령과 만나 한반도 문제를 논의하며 대화 재개의 발판을 마련할 수 있을지 관망하고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "김정은 방중에 외신도 \"트럼프 회담 사전 만남되나\" 주목",
+          "url": "https://www.yna.co.kr/view/AKR20261201082800009"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "미 언론도 김정은 방중 주목‥\"김정은 위상 강화\"",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81amtUX1lUT3VpdVQ2cHBidTJNV0JoMEtHV3RmY0hnVW9RVTBjV1JrdWZuVGdmRmZ4ckRwNjROZ1BQVjVOOUFqVzZQclFka3M2YUwxQ3l6NWo1djZtOXhLVEtsUndIeVpPSjN3aWU0a29PeXBk0gF0QVVfeXFMTTZhN19CcEdlU1hkZmhFeU8zMjRCS1o5SUIyR1pXR3FJb2JMSGZHM3RVTktQQUhzMU5sQld0WEZIa19yOXVYaEJtZHNrVUdvZ0c4TmhHa19yTzlRQ2hzXzZZT2hCQkZjdEd5M1pQRy01bmQzM2U?oc=5"
+        },
+        {
+          "name": "YTN",
+          "title": "김정은, 첫 국빈 방중...시진핑 영접 나올 가능성은?",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xLWR1MG5yS1BYN2JZTkxaVHlORzV3UWtpYnVOOWJFRVkwemdHTW0xV0diVUNoUkVRWmNrcER6TGlNalBpV0ZPYWM2bTgtc0Nmc3hnZWN5M0ZJa2xCRFE?oc=5"
+        }
+      ],
+      "keywords": [
+        "김정은 방중",
+        "시진핑",
+        "북미대화",
+        "트럼프",
+        "G20"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120101220004201_P2.jpg"
+    },
+    {
+      "id": "news-20261201-009",
+      "headline": "트럼프, 가자지구 평화계획 추진…이르면 1월 국제안정화군 배치",
+      "category": "글로벌",
+      "categories": [
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "트럼프 미국 대통령 당선인이 가자지구의 평화 정착을 위한 구체적인 구상에 속도를 내고 있습니다. 이르면 내년 1월 중으로 가자지구 현지에 '국제안정화군'을 전격 배치하는 방안을 추진하고 있습니다.\n\n이번 조치는 중동 지역의 군사적 긴장을 완화하고 현지 치안을 확보하기 위한 핵심 전략으로 풀이됩니다. 다국적군 성격의 안정화군을 통해 가자지구 내 교전을 정지시키고 인도적 지원을 조속히 확대하겠다는 구상입니다.\n\n다만 국제안정화군의 파병 주체와 구체적인 활동 범위, 당사국 간 이해관계 조정 등 넘어야 할 산도 많습니다. 차기 행정부 출범과 동시에 중동 외교 성과를 내겠다는 트럼프 측의 강한 의지가 반영된 만큼 향후 각국의 대응이 주요 변수로 작용할 전망입니다."
+      },
+      "publishers": [
+        {
+          "name": "KBS 뉴스",
+          "title": "트럼프, 가자지구 평화계획 속도전…이르면 1월 ‘국제안정화군’ 배치",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRVzBZZTd2Qmo3YmFDNVkyMHlTX1p4MzJvT3ctdERodl9KUDFMUEFzVEhhQ0JDZVBpUXBxQ0tTYXBySmwyOHBkMGJaYkE4U0F6eVl2N2JJX0llQ1M0SUxVV2hYSWdVUQ?oc=5"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "트럼프, 가자 평화계획 이행 촉구‥국제안정화군 이르면 1월 배치",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yQXlKRTZLcXRlaEl0Nkp2d3UwY183RHlwaVZrUldrUzVuRng2SDc3WndlU01UendwdE5YeFB1YzRoVWRzT0RDUkk5alhXcG44X3l4VnZBLVRNT3NUTi1vaF9xaUZhcTI4ZmlRNU5mWUsxN3N50gF0QVVfeXFMT083RXM4eVdNWU9qNHU2dnpsOXJHeW05STF5X2FHWmF6UVV3eWVRSUY5cXl5dXZSODFEYlFLajZqbTR1c1k3M1Q0SjFmUVJ3dmFYUW5qQXVSZTVuMjZJTTFuZnZmTXFPUnNRNzd5MnNrVUplMXE?oc=5"
+        },
+        {
+          "name": "YTN",
+          "title": "트럼프, 가자 평화계획 속도전...국제안정화군 이르면 1월 배치",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52dzdENlZsNjBUQlByRkJNbW9ScEpxS0cxTk9sbGt2UjZqdGhUN0ttYUtOdEN1ZWJkdTJxelp4Z09fbTRoWU9OdExTSWFRcEFrSkV5ck9oQllfSkZnSnc?oc=5"
+        }
+      ],
+      "keywords": [
+        "트럼프",
+        "가자지구",
+        "국제안정화군",
+        "중동평화",
+        "미국외교"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261201-009/600/400"
+    },
+    {
+      "id": "news-20261201-010",
+      "headline": "10월 온라인쇼핑 거래액 24.7조원 기록…장보기와 수입 전기차가 증가 견인",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "국가데이터처가 발표한 '10월 온라인쇼핑 동향'에 따르면 10월 온라인쇼핑 거래액은 24조 6천745억 원으로 작년 같은 기간보다 6.7% 늘어났습니다. 이는 역대 10월 실적 가운데 가장 큰 규모이며, 월별 전체 거래액 기준으로도 다섯 번째로 많은 액수입니다.\n\n소비자들의 온라인 장보기 흐름이 이어지면서 음·식료품 거래액이 13.7%, 농축수산물이 13.2% 증가하는 등 두 자릿수 성장세를 나타냈습니다. 테슬라 등 수입 전기차의 구매 증가와 온라인 중고차 거래 활성화에 힘입어 자동차 및 자동차용품 분야 거래액은 42.2% 급증했습니다.\n\n전체 거래액 중에서는 음식서비스가 15.4%로 가장 높은 비중을 차지했고, 음·식료품과 여행 및 교통서비스가 뒤를 이었습니다. 모바일쇼핑 거래액은 19조 4천859억 원으로 8.2% 증가했으며, 모바일이 차지하는 비중은 79.0%로 집계됐습니다. 특히 음식서비스는 전체 거래의 98.9%가 모바일에서 이뤄졌습니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "10월 온라인쇼핑 거래액 24.7조원…장보기·수입 전기차 강세",
+          "url": "https://www.yna.co.kr/view/AKR20261201071800002"
+        }
+      ],
+      "keywords": [
+        "온라인쇼핑",
+        "모바일쇼핑",
+        "온라인장보기",
+        "전기차",
+        "국가데이터처"
+      ],
+      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/01/AKR20261201071800002_01_i_P2.jpg"
+    },
+    {
+      "id": "news-20261201-011",
+      "headline": "군인·다자녀 청약통장 불법 거래해 수도권 아파트 당첨받은 118명 경찰 검거",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "IT/과학"
+      ],
+      "summary": {
+        "overview": "수도권 아파트 분양권을 부정하게 받기 위해 군인이나 다자녀 가구 등 청약 가점이 높은 명의를 사들인 일당과 거래 참여자들이 경찰에 무더기로 붙잡혔습니다. 경찰은 청약통장 매매 및 불법 전매에 관여한 모집책과 자금을 댄 브로커, 명의 대여자 등 총 118명을 검거했습니다.\n\n이들은 가점이 높아 당첨 확률이 높은 청약통장 명의를 금전 대가를 주고 구매한 뒤 수도권 주요 아파트 청약에 대리 신청해 당첨을 받았습니다. 이후 해당 분양권을 즉시 타인에게 재판매하는 방식으로 불법 차익을 챙긴 것으로 조사됐습니다.\n\n경찰은 부정하게 당첨된 아파트 분양권에 대해 국토교통부 등 관계 기관에 취소 조치를 통보하고, 유사한 청약통장 불법 거래 행위에 대한 수사를 이어가고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "매일경제",
+          "title": "군인·다자녀 청약통장 사들여 수도권 아파트 당첨...경찰, 거래참여한 118명 검거",
+          "url": "https://www.mk.co.kr/news/society/12222629"
+        }
+      ],
+      "keywords": [
+        "청약통장",
+        "부정청약",
+        "아파트 분양권",
+        "경찰 검거",
+        "불법 전매"
+      ],
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.d9cb98365c0d4043820568fca0f61e4e_R.png"
+    },
+    {
+      "id": "news-20261201-012",
+      "headline": "윤석열 대통령, 고금리 충격 완화 대책 지시 및 내년도 예산안 적기 처리 당부",
+      "category": "경제",
+      "categories": [
+        "경제"
+      ],
+      "summary": {
+        "overview": "이명박 대통령은 지속되는 고금리 기조가 민생 경제에 미칠 파장을 최소화하기 위한 다각적인 대책 마련을 정부 부처에 주문했습니다.\n\n금리 상승에 따른 가계와 기업의 이자 부담 증가가 경기 침체로 이어지지 않도록 실효성 있는 지원책을 선제적으로 강구하라는 지시입니다.\n\n이와 함께 국회에 제출된 내년도 예산안의 적기 처리가 무엇보다 중요하다고 강조했습니다.\n\n정부 정책이 제때 현장에서 작동하려면 법정 기한 내 예산안 심의와 의결이 반드시 이루어져야 한다는 뜻을 분명히 밝혔습니다."
+      },
+      "publishers": [
+        {
+          "name": "KBS 뉴스",
+          "title": "이 대통령 “고금리 파장 최소화 대책 강구…예산안 적기 처리도 중요”",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzN01taFJoeVlaa1c2cXdfZ0tTYmpOS2ZnaUEydkhORmRFeGdYM1RIaWp2QlhJb21rMXF1ZUNZNHJJRk5rSGhSNkZFZ2N5QnpsVk83dUw0ckZTMmc?oc=5"
+        },
+        {
+          "name": "YTN",
+          "title": "이 대통령 \"고금리 부정적 파장 최소화...생활비 부담 경감 노력\"",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5anRDOFh5ajNNNE10VE9RVGwtbE1HYThmTG5uaEtnbzB0ZDl5ZGgtdzI0VlY4enUwcEI3RGQ5Z3BkblgtUVhTbUd5TGhEQ0pGUlpPeU9hLVJqNFZlRWc?oc=5"
+        }
+      ],
+      "keywords": [
+        "고금리",
+        "예산안",
+        "민생 대책",
+        "적기 처리",
+        "경제 정책"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261201-012/600/400"
+    },
+    {
+      "id": "news-20261201-013",
+      "headline": "김정은, '움직이는 요새' 전용열차 태양호 타고 방중…베이징 향해 출발",
+      "category": "글로벌",
+      "categories": [
+        "경제",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "김정은 북한 국무위원장이 시진핑 중국 국가주석의 초청을 받아 전용열차 '태양호'를 타고 방중길에 올랐습니다.\n\n지난달 30일 평양을 출발한 태양호는 단둥과 선양을 거쳐 베이징으로 이동 중이며, 내부에는 집무실과 회의실, 침실, 위성통신 장비 등을 두루 갖추고 있습니다.\n\n이 열차는 철저한 방탄·방폭 설비와 박격포 등 무장까지 갖춰 '움직이는 요새'로 불립니다.\n\n경호 차량 동반 운행과 육중한 장비, 철도 여건 등으로 인해 이동 속도는 북한 구간 시속 40~45km, 중국 구간 시속 80km 안팎입니다.\n\n해외 방문 시 전용열차를 이용하는 것은 김일성 주석 때부터 내려오는 최고지도자 일가의 오래된 전통으로, 김 위원장은 과거 베트남과 러시아 순방 때도 장거리 열차 이동을 선택했습니다."
       },
       "publishers": [
         {
           "name": "MBC 뉴스",
-          "title": "네타냐후·아이젠코트, '총리 윤번제' 연정 담판‥\"합의 불발\"",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54ZEM1TFYxNXNVdEQ0ZjlPTFR0YzJpb1RRQ3hzcFlGb0MyaXRsQzFmUzZvSms2cHFZd2hZa0hmSzZ4UjJEWWpHVl9Ia2lUdEp5QlRudndUTFYxdFFkMjVxcENjVENCQ25sTXB5aGRhUnN6MkR10gF0QVVfeXFMTUIwY2hsWl92ekdtbDhoN01IWW1PY3l6TXJNN3pqN2lleXJ3WU9XXzZJd1NKZjhabERnWFUwdGFrZXBhZTRfMG9GNWxmVEVpY3prcjJUcHVMZDFFNzJBa3lZakhMeW1OSWdYSUxRUEhMc25LN2Q?oc=5"
+          "title": "'움직이는 요새' 태양호 타고 방중‥이동 경로는?",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rT3czUHdaQV91aHJIaGR4SDFOVmg5cTFUU1hKQ29sODIxVkxjVVZUWGtQR1NfRE9qMW50UERzREYwLXFjWDRyd3dPNjJZMzMzT1o1SE5GSk0ycjhfT1ExemctWGtZMDhZcjNqOTZDcHczMDJCWk5TSVlR0gF6QVVfeXFMUHBpMGJfQlJjX1RMM3BQT2NYN0tQSnhQZ3psbnQtT1FCb252WXZfQTFpX1ROaUdMY3hVOTg0enVfYlVUZ21DVk9HUVB6UTZMOW9QTW5UUWZFWmppV3RZNTBFd0hGaExMT2lJd2FPa0R3N1NwTW5nVERpZ2c?oc=5"
         },
         {
-          "name": "YTN",
-          "title": "OPEC+ 내부 균열에 내년 산유량 합의 불발...이라크 증산 요구에 난항",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyNzRTUVNsTjR1THZYRkw0UHhQX3NHUm9vbTNScXVERkd3a2tCWTduamx2SE5mQXpSUFFGQVVaX0lPTm9jbW53LUJGSU1TZV8teS1xb0o2cThPeTNKVmc?oc=5"
+          "name": "경향신문",
+          "title": "김정은의 ‘움직이는 요새’ 태양호, 베이징으로…방탄 설비에 박격포까지",
+          "url": "https://www.khan.co.kr/article/202612011230001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world"
         }
       ],
       "keywords": [
-        "네타냐후",
-        "아이젠코트",
-        "총리 윤번제",
-        "이스라엘 연정",
-        "협상 결렬"
+        "김정은",
+        "태양호",
+        "전용열차",
+        "중국 방문",
+        "방탄열차"
       ],
-      "image_url": "https://picsum.photos/seed/news-20261130-017/600/400"
+      "image_url": "https://picsum.photos/seed/news-20261201-013/600/400"
     },
     {
-      "id": "news-20261130-018",
-      "headline": "도널드 트럼프, 'AI' 대신 'SI' 용어 사용 제안하며 미 증권거래위 통해 기업 압박",
+      "id": "news-20261201-014",
+      "headline": "11월 수출 1,216억 달러로 역대 최대 기록…반도체가 전체 수출 절반 차지",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스",
+        "IT/과학"
+      ],
+      "summary": {
+        "overview": "지난 11월 대한민국 수출액이 1,216억 달러를 기록하며 역대 최대 실적을 달성했습니다.\n\n이번 성과의 핵심 배경에는 반도체 산업의 강력한 실적 호조가 자리 잡고 있습니다. 반도체 단일 품목이 전체 수출액의 절반을 차지할 만큼 압도적인 비중을 보였습니다.\n\n글로벌 첨단 산업 및 IT 수요 회복이 반도체 출하량 상승으로 이어지며 전체 수출 규모를 크게 키웠습니다. 이번 기록은 반도체 호황이 국내 수출 성장을 견인하는 핵심 동력임을 보여줍니다."
+      },
+      "publishers": [
+        {
+          "name": "MBC 뉴스",
+          "title": "11월 수출 1216억 달러 '역대 최대'‥반도체, 수출의 절반 차지",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0R1d6VlE2aURtT0I3TXBfWDdPRVRxbW8tSlFIWWc5SU1iMXJCSmtrcVRvMWlnNTZzSGF3cDNscnMxTlcyNlJtWUNQaDl3d3hQX0pPNmhLa3B4TE13YUtCSFZ3MzZJSUlmZVBKajk4cmZEeEhI0gF0QVVfeXFMTVJmdWdIOGhqdHhrWWdfM2lCRUx5LTdHcVNkLS1PV3duZWtLQ0QtVVEtLXRsZGtSRkNIVndfNVM0Z1kxX2lSYWZ1RzktMTIwdTNrSUprdUJmOVRWcElwOXdzZUJqNFdFZEdUVnFSN0ZvNU1Ub0Q?oc=5"
+        }
+      ],
+      "keywords": [
+        "11월 수출",
+        "역대 최대",
+        "반도체",
+        "수출 실적"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261201-014/600/400"
+    },
+    {
+      "id": "news-20261201-015",
+      "headline": "AI 거품 경고 속 물가 안정 최우선시한 한국은행의 통화정책 행보",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "외신 블룸버그가 한국은행의 최근 통화정책 행보를 두고 인공지능(AI) 거품 경고가 이어지는 가운데 물가 안정을 최우선에 둔 결단을 내렸다고 분석했습니다. 이는 기술 시장의 변동성이 확대되는 상황에서도 한은이 통화정책의 중심축을 물가 관리에 굳건히 두고 있음을 보여주는 대목입니다.\n\n글로벌 시장에서는 AI 분야의 과열 우려가 금융 시장의 불확실성을 높이는 위험 요인으로 떠올랐습니다. 그러나 한국은행은 이러한 외부 변수보다 국내 물가 상승 압력을 선제적으로 통제하는 것이 통화당국의 핵심 과제라고 판단했습니다.\n\n이번 방침은 단기적인 시장 변동에 흔들리지 않고 경제 체질을 안정시키려는 강한 의지를 담고 있습니다. 통화당국은 향후에도 물가 안정 목표를 달성하기 위해 신중하고 명확한 정책 기조를 이어갈 계획입니다."
+      },
+      "publishers": [
+        {
+          "name": "YTN",
+          "title": "블룸버그 \"한은, AI 거품 경고 속 물가 우선 '대담한 베팅'\"",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KR09TaWRQUzhSdzZXaEM0bDBsRURhbml0RDBGakxBajRxdmpOU2tRM0NmMHBiOEZlV0gzRUtoZ0hmelJJMVA0bW9jUWZyX25XRENETlFuUEd6eDRlOXc?oc=5"
+        }
+      ],
+      "keywords": [
+        "한국은행",
+        "블룸버그",
+        "통화정책",
+        "물가안정",
+        "AI거품론"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261201-015/600/400"
+    },
+    {
+      "id": "news-20261201-016",
+      "headline": "김정은 체면 세워주기 나선 중국, 맞춤형 외교 행사 준비 정황",
+      "category": "글로벌",
+      "categories": [
+        "경제",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "중국 당국이 북한 김정은 국무위원장의 위상을 높여주기 위한 맞춤형 외교 행사를 준비하는 정황이 포착되었습니다. 양국의 오랜 우호 관계를 대외적으로 과시하고 북한 지도자의 체면을 세워주려는 중국 측의 의도가 담겨 있습니다.\n\n동아시아 정세가 빠르게 변화하는 상황에서 중국은 북한과의 전략적 연대를 더욱 다지고 있습니다. 이번 행사는 양국 간 굳건한 협력 의지를 안팎에 보여주는 주요 계기가 될 수 있습니다.\n\n외교 전문가들은 해당 행사가 단순한 친선 도모를 넘어 동북아 구도 전체에 영향을 미칠 수 있다고 파악합니다. 중국이 제공하는 외교적 실리와 북한의 체제 안정 욕구가 서로 맞물리는 지점입니다.\n\n북한은 중국의 지원 사격을 바탕으로 대외 발언권을 늘리려는 움직임을 이어갈 수 있습니다. 양국의 밀착 행보가 향후 한반도 정세에 어떤 변수로 작용할지 면밀한 관찰이 필요합니다."
+      },
+      "publishers": [
+        {
+          "name": "YTN",
+          "title": "김정은 체면 살려주기...중국이 준비하는 행사 [자막뉴스]",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJaTBVOTRaWWI4d0JSZGVwSGxkTldoSncxeEFVZEstRkNTbjlBREdEUEFqNGtBekFxb3cyUUo0SjA3dzZlTE56bXMxQUh0OGlaeDJhWHoxa0Z6R1dtSEE?oc=5"
+        },
+        {
+          "name": "YTN",
+          "title": "트럼프 손짓 외면한 김정은 중국행...미, 시진핑 중재 역할 주목",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Hc29qTVFkVklYNUk3aVhSbHlCam1nWkhIdzVNNGJJelo1Vm93V2kwRFNreHFTS0JrTE0xOF9Ya3BCOXd6SHlxYVZYRzNOSVJ4Q0VKWlprSDhhN3MtbHc?oc=5"
+        }
+      ],
+      "keywords": [
+        "김정은",
+        "중국",
+        "북중관계",
+        "외교행사",
+        "동북아정세"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261201-016/600/400"
+    },
+    {
+      "id": "news-20261201-017",
+      "headline": "애플, 에이즈 퇴치 기부 '프로덕트 레드' 신제품 3년 만에 공개",
+      "category": "IT/과학",
+      "categories": [
+        "글로벌",
+        "IT/과학",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "애플이 에이즈 퇴치 단체 '(RED)'와의 제휴 20주년을 맞아 3년 만에 '프로덕트 레드' 신제품을 선보였습니다. 세계 에이즈의 날을 앞두고 발표한 이번 신제품은 애플워치 시리즈 12, 에어팟 맥스 2, 홈팟 미니 2의 빨간색 모델입니다.\n\n애플은 지난 2006년부터 레드 제품 판매 수익금의 일부를 글로벌 펀드에 기부하며 에이즈 예방과 치료 사업을 지원해 왔습니다. 2023년 애플워치 시리즈 9 출시 이후 한동안 악세서리류만 판매하다가 이번에 기기 본품 라인업을 다시 확장했습니다.\n\n지난 20년간 애플이 전달한 누적 기부금은 2억 5천만 달러를 넘습니다. 이를 통해 2억 2천500만 명이 HIV 검사를 받았고, 청소년 예방 서비스 제공과 산모·태아 간 수직 감염 방지 사업에 쓰였습니다.\n\n레드 신제품의 기능과 가격은 기존 기기 모델과 같습니다. 다만 국내에 정식 출시되지 않은 홈팟 미니 2는 이번 레드 버전도 한국 시장에는 판매하지 않습니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "애플, 3년 만에 에이즈 퇴치에 수익 기부 '레드' 신제품 공개",
+          "url": "https://www.yna.co.kr/view/AKR20261201089300091"
+        },
+        {
+          "name": "지디넷코리아",
+          "title": "돌아온 애플 '프로덕트 레드' 5종…기대 모았던 아이폰18 프로는 빠졌다",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIQ24tcnZ6WUJpa0s3NmVJQzNTd0hiY1pKaFZaTWFjUjBzS0xRbXFmUFhYRXJxZUZlZkhTSzhWQkZvc21uY25pT1FYY1RJSmZXOHduNld3?oc=5"
+        }
+      ],
+      "keywords": [
+        "애플",
+        "프로덕트 레드",
+        "에이즈 퇴치",
+        "애플워치",
+        "글로벌 펀드"
+      ],
+      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/01/AKR20261201089300091_01_i_P2.jpg"
+    },
+    {
+      "id": "news-20261201-018",
+      "headline": "엔비디아, AI 칩 수출 위치 추적 강화…준법감시인·안보부사장 신설",
       "category": "글로벌",
       "categories": [
         "글로벌",
@@ -523,78 +597,92 @@
         "IT/과학"
       ],
       "summary": {
-        "overview": "도널드 트럼프 전 미국 대통령이 인공지능을 가리키는 'AI'라는 용어 대신 'SI'를 사용해야 한다고 주장하며 미 증권거래위원회(SEC)를 통해 기업들을 압박하고 나섰습니다.\n\n기술 기업과 주요 상장사들이 공시 문서나 경영 보고서에서 기존 용어를 변경하도록 유도해 정책적 주도권을 확보하려는 취지로 풀이됩니다.\n\n증권거래위의 감독 권한을 활용해 기업 경영 활동에 영향을 미치려는 이러한 시도는 기술 시장 전반의 프레임을 재편하려는 의도를 담고 있습니다.\n\n시장 관계자들은 규제 기관을 통한 용어 강제가 기업들에게 불필요한 행정 부담과 혼란을 야기할 수 있다고 지적합니다.\n\n미 증권거래위원회의 실제 규제 적용 여부와 주요 기업들의 대응 방식에 따라 기술 시장 전반에 상당한 파장이 예상됩니다."
+        "overview": "글로벌 반도체 기업 엔비디아가 자사 제품의 유통 경로를 철저히 관리하기 위해 칩 수출 위치 추적 체계를 대폭 강화합니다.\n\n이와 함께 수출 통제 규정을 엄격히 준수하고 안보 리스크에 대응하고자 준법감시인과 안보부사장 직책을 신설하기로 결정했습니다.\n\n이번 조치는 첨단 AI 반도체가 미 정부의 제재 대상국으로 우회 유출되는 것을 차단하고 통제 역량을 높이기 위한 전략으로 해석됩니다."
       },
       "publishers": [
         {
-          "name": "MBC 뉴스",
-          "title": "'AI' 대신 'SI' 쓰자는 트럼프, 미 증권거래위 통해 기업 압박",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96QWFOVnBIRWRxLUVkb1lLYTJvVzlEY0hEZUxmdFU0ajRzaFFaUkZFRmdQSkIyRklzMll3QmxwM2xESmd4My1SVmduQmJTRVBuaFdKTEFBVXcyQ3B0RlpxVXlGWDlqRmpqRFItZzBEdXI1RzFv0gF0QVVfeXFMUG93eGdaemxfeDhrenB3UGJpbEZMcjltTm9fRFBQY3BVX1M1Q2lKbnJDeDV3c3dMUXFlbGhnSFhJcUN0NzhQRTRYY2hxc1lFVkpPYVZ0VnpOcW1OZGhEdDQtNmJTM3VfZ1V6dlRZSDFxV2FLb3g?oc=5"
+          "name": "YTN",
+          "title": "엔비디아, 칩수출 위치추적 강화...준법감시인·안보부사장 신설",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oRFJyOVM5c2hJSVZmd1ZJYTZveDFWdkxhdEtLRWcyNTFZc0xMdko4SFhOQ0ZMX0tYWXZaZzdKZTVrWDE3MERmdGZ5NjlyUDM5dmZVdE0zYXFJQlJlT0E?oc=5"
+        },
+        {
+          "name": "KBS 뉴스",
+          "title": "젠슨 황 청문회 앞둔 엔비디아, 칩 수출 위치추적 강화 방안 내놔",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51NzZPOWZUaVdRRjB5dmNaMzJKWUxhcTRqMkE4aEh1YkpTdUgzN3NpZEpfcVlibEtBT0dkaEZNdXB1WU1GS0VPZHhRTkQ0R0FscFNoTnMyNmpTV1E?oc=5"
         }
       ],
       "keywords": [
-        "트럼프",
-        "AI",
-        "SI",
-        "미 증권거래위원회",
-        "기업 규제"
+        "엔비디아",
+        "칩 수출",
+        "위치추적",
+        "준법감시인",
+        "안보부사장"
       ],
-      "image_url": "https://picsum.photos/seed/news-20261130-018/600/400"
+      "image_url": "https://picsum.photos/seed/news-20261201-018/600/400"
     },
     {
-      "id": "news-20261130-019",
-      "headline": "성평등가족부, 성평등 고용 우수 기업·기관 11곳 정부포상…국토연구원 총리표창",
+      "id": "news-20261201-019",
+      "headline": "삼성전자·SK하이닉스 연말 배당 44조 원 풀린다…증시 재투자와 환율 영향 감지",
       "category": "경제",
       "categories": [
-        "경제",
-        "비즈니스"
-      ],
-      "summary": {
-        "overview": "성평등가족부가 성평등한 고용환경을 마련한 11개 기업과 기관을 선정해 정부포상을 수여합니다. 고용노동부로부터 적극적 고용개선조치를 비롯한 고용평등 업무를 이관받은 이후 성평등부가 자체 주관한 첫 포상 행사입니다.\n\n국무총리 표창을 받은 국토연구원은 블라인드 채용을 바탕으로 최근 4년간 여성 신규 채용 비율을 60% 이상 유지했습니다. 아울러 여성 관리자 비중을 2021년 10.8%에서 지난해 31.03%로 크게 늘린 성과를 인정받았습니다.\n\n한국과학기술연구원과 한국자산관리공사, 에이치엠엠(HMM) 등 10개 기업·기관에는 성평등부 장관 표창을 전달합니다. 정부는 내년부터 성평등 우수기업 포상을 확대하고, 2027년 고용평등공시제를 차질 없이 도입해 기업이 자율적으로 성별 격차를 점검·개선하도록 유도할 방침입니다."
-      },
-      "publishers": [
-        {
-          "name": "연합뉴스",
-          "title": "성평등고용 우수기업·기관 11곳 정부포상…국토연구원 총리표창",
-          "url": "https://www.yna.co.kr/view/AKR20261127157000530"
-        }
-      ],
-      "keywords": [
-        "성평등가족부",
-        "성평등고용",
-        "국토연구원",
-        "정부포상",
-        "고용평등공시제"
-      ],
-      "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/10/13/PYH2026101313870001300_P2.jpg"
-    },
-    {
-      "id": "news-20261130-020",
-      "headline": "거창한 시스템보다 현장 불편 해소가 우선… 아티웰스, 엑셀 활용 제조 AI 솔루션으로 업무 혁신",
-      "category": "비즈니스",
-      "categories": [
-        "경제",
         "비즈니스",
-        "IT/과학"
+        "경제"
       ],
       "summary": {
-        "overview": "이선구 아티웰스 대표는 50세에 금융업을 떠나 IT 분야에 도전하며 제조업 현장에 특화된 AI 솔루션을 선보였습니다. 수십 년 동안 엑셀에 의존해 온 기존 제조업체의 업무 형태를 분석하여 작업자들이 느끼는 실질적인 불편부터 해소하고 있습니다.\n\n이 대표는 성공적인 인공지능 전환(AX)을 다 이루려면 거창한 통합 시스템을 새로 구축하기보다 당장 필요한 업무 영역에 AI를 맞춤 적용해야 한다고 강조합니다. 아티웰스는 기존 엑셀 데이터와 연동하는 AI 솔루션을 통해 수작업으로 진행되던 데이터 정리와 분석 작업을 자동화했습니다.\n\n현장에 꼭 필요한 기술을 도입한 덕분에 무의미한 반복 업무가 대폭 줄어들었고, 직원들의 야근 현상도 크게 감소했습니다. 현장 중심의 실용적인 AI 도입이 기업 생산성 제고와 근무 환경 개선을 동시에 이끌어내고 있습니다."
+        "overview": "삼성전자와 SK하이닉스가 연말까지 총 44조 원이 넘는 대규모 현금배당을 집행합니다. 기업별로는 삼성전자가 약 30조 원, SK하이닉스가 약 14조 원을 배당하며, 이 중 외국인 투자자 몫으로 할당된 금액만 22조 3,000억 원 규모에 달합니다.\n\n시장에 풀리는 막대한 배당 자금이 증시 저가 매수 대기자금으로 다시 들어올지, 아니면 해외로 유출될지에 따라 증시 및 외환 시장의 흐름이 달라질 수 있습니다. 특히 외국인 배당금의 역외 송금이 집중될 경우 단기적으로 원/달러 환율 상승 압력을 가할 가능성이 큽니다.\n\n증권가에서는 배당금의 국내 증시 재투자 수준이 코스피 하단을 지지하는 중요한 변수가 될 것으로 봅니다. 거대한 자금 이동이 국내 주가 반등의 발판이 될지, 환율 변동성을 키우는 요인이 될지 시장의 계산이 분주해지고 있습니다."
       },
       "publishers": [
         {
           "name": "매일경제",
-          "title": "20년 업무엑셀 못없애는 기업…필요한 곳에만 AI쓰니 야근 사라졌다",
-          "url": "https://www.mk.co.kr/news/society/12221249"
+          "title": "코스피 저가 매수 대기자금 수십 조?…삼전닉스 배당금 44조 향방에 ‘촉각’",
+          "url": "https://www.mk.co.kr/news/stock/12222525"
+        },
+        {
+          "name": "매일경제",
+          "title": "‘개미 5900억 순매수’ 코스피 장중 5300선 돌파…“오늘도 달릴 수 있을까”",
+          "url": "https://www.mk.co.kr/news/stock/12222415"
         }
       ],
       "keywords": [
-        "아티웰스",
-        "이선구",
-        "AI전환",
-        "제조AI솔루션",
-        "업무자동화"
+        "삼성전자",
+        "SK하이닉스",
+        "배당금",
+        "코스피",
+        "환율"
       ],
-      "image_url": "https://pimg.mk.co.kr/news/cms/202611/30/news-p.v1.20261117.ccf45b9329b94f8ca1b58b647c5a5504_R.jpg"
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.268d15590a9c47c28864c08d5cb1e658_R.jpg"
+    },
+    {
+      "id": "news-20261201-020",
+      "headline": "GS건설·현대건설·현대엔지니어링, 건설로봇 상용화와 생태계 구축 추진",
+      "category": "비즈니스",
+      "categories": [
+        "비즈니스",
+        "IT/과학"
+      ],
+      "summary": {
+        "overview": "GS건설과 현대건설, 현대엔지니어링 3사가 건설로봇 상용화와 현장 적용 확대를 위해 손을 잡았습니다. 이들 기업은 건설로봇의 공동 기술검증과 현장 실증을 추진하고, 도입·운영 모델 발굴과 함께 관련 인증 및 안전 기준 등 제도 개선에 협력하기로 합의했습니다.\n\n각 사가 보유한 연구시설과 실제 건설현장을 연계해 공종 및 작업환경별 로봇 운영 데이터를 확보할 계획입니다. 아울러 로봇 제조사, 임대업체, 전문시공업업체와의 협업을 확대해 현장에 투입할 로봇 종류를 늘리고 효율적인 운영 방식을 마련하기로 했습니다.\n\nGS건설은 지난 9월 용인 기술연구소에 사전검증센터(PoC센터)를 구축해 콘크리트 바닥 평탄화 로봇, 마감자재 운반로봇, 바닥 연마 및 에폭시 도장 로봇 등의 성능 검증을 마쳤습니다. 앞으로 자율주행 지게차 등으로 검증 대상을 확대해 현장 적용을 한층 구체화할 방침입니다."
+      },
+      "publishers": [
+        {
+          "name": "동아일보",
+          "title": "현대건설·GS건설 건설로봇 상용화 위해 기술 협력",
+          "url": "https://www.donga.com/news/Economy/article/all/20261201/135121287/1"
+        },
+        {
+          "name": "매일경제",
+          "title": "“로봇으로 건설 현장 바꾼다”…현대건설, GS건설·현대엔지니어링과 업무협약",
+          "url": "https://www.mk.co.kr/news/realestate/12222598"
+        }
+      ],
+      "keywords": [
+        "건설로봇",
+        "GS건설",
+        "현대건설",
+        "현대엔지니어링",
+        "기술검증"
+      ],
+      "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/01/135121285.1.jpg"
     }
   ]
 }
