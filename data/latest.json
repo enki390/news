@@ -1,496 +1,572 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T06:35:45.351689+09:00",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T06:22:37.540331+09:00",
   "total_count": 20,
   "news_items": [
     {
-      "id": "news-20261205-001",
-      "headline": "미국 소비자심리지수 10개월 만에 최고치 기록… 높은 생활비 부담은 여전",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "글로벌"
-      ],
-      "summary": {
-        "overview": "미국의 소비자심리지수가 10개월 만에 가장 높은 수준을 기록했습니다. 물가 상승세 둔화 흐름과 함께 경기 전망에 대한 낙관적 인식이 반영되며 소비 심리가 반등한 것으로 분석됩니다.\n\n하지만 소비자들이 실제로 느끼는 생활비 부담과 물가 수준에 대한 불만은 지속되고 있습니다. 주거비와 생필품 가격을 중심으로 체감 물가가 여전히 높아 가계 부담이 쉽사리 줄어들지 않는 상황입니다.\n\n향후 인플레이션 향방과 고용 시장 변화가 미국 소비 지출 흐름을 좌우할 것으로 보입니다. 시장에서는 이번 심리 개선이 실질적인 경제 활력으로 이어질지 다각도로 살펴보고 있습니다."
-      },
-      "publishers": [
-        {
-          "name": "MBC 뉴스",
-          "title": "미 소비자심리 10개월 만에 최고‥\"생활비 불만은 지속\"",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yOVppdTZKbkNKYm9mYzJtbzZPRUxxNTc2VVBUa1lmTVFYOEpwX2hjRW5OUUNKdDVyV0E1U1V1T2NXMG1rNmpOcEdhNE9iUl9TRHZvdHpMNzBmYUNzZ1dvd3VFUzNzdjdsT1JjcFZFS3BRQ1J20gF0QVVfeXFMT3V5OXFFenpmY2cwTmJQUkpwWTRhNWJNNzUxYnVHeHhFRGd3RG9lTDFBRXk3MWFFZFktV3NMdTRYRnlpSmVrdHhZeXExeWhVNlpLOVRCckJVeU0wMjNCd1E5aGdxZkZ3TjF6SkRpdnlZN0V1Uks?oc=5"
-        },
-        {
-          "name": "YTN",
-          "title": "미 소비자 심리 10개월 만에 최고...\"생활비는 불만\"",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlRUJ1N1laMWlXLUpjMDNHa0V0RWh2SWt2SWZ0WHRBRGFUcHhCVDI4bkctN09kYTJiZkdEcHY1TDJSS3pRcGdGY2w5Z3pzank0MXZyeE5yMXBaTmZlUE5tdlJNWlk3MGlZQ3dJRVBMNGl1bm4xOFE?oc=5"
-        },
-        {
-          "name": "YTN",
-          "title": "미 소비자 심리 10개월 만에 최고...\"생활비는 불만\"",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WRnFvRlBfbVh1Y2NBSnhNeS04MnFsdW1rdnpZR2hMRmhveHdOcEhOajE2elQyMFNjdVl0VVlETEJDbFJLanYyeWEzYVk3aVlJSlluRjBaU3dYVUd0Mml6QVF6ZGJvMXp3d3lHZ0YzbDlkNWNsNHc?oc=5"
-        }
-      ],
-      "keywords": [
-        "미국 경제",
-        "소비자심리지수",
-        "생활비 부담",
-        "인플레이션",
-        "체감 물가"
-      ],
-      "image_url": "https://picsum.photos/seed/news-20261205-001/600/400"
-    },
-    {
-      "id": "news-20261205-002",
-      "headline": "파키스탄 총리, 미·이란 갈등 중재 위한 '이슬라마바드 회담' 제안",
+      "id": "news-20261206-001",
+      "headline": "영국 MI6 국장, 인공지능 악용 위험 경고…광범위한 사이버 혼란 대비 촉구",
       "category": "글로벌",
       "categories": [
         "경제",
-        "글로벌"
+        "글로벌",
+        "비즈니스",
+        "IT/과학"
       ],
       "summary": {
-        "overview": "파키스탄 총리가 미국과 이란 간의 갈등을 완화하기 위해 자국 수도 이슬라마바드에서 양자 회담을 개최하자고 공식 제안했습니다.\n\n미국과 이란의 대립이 이어지는 가운데 파키스탄이 직접 중재에 나서며 외교적 해결책을 모색하려는 취지로 풀이됩니다.\n\n이번 제안에 대해 미국과 이란 측이 어떠한 반응을 보일지, 나아가 실제 회담 성사로 이어질 수 있을지에 외교가의 관심이 쏠리고 있습니다."
+        "overview": "영국 해외정보국(MI6) 수장이 인공지능(AI) 기술의 악용 가능성과 이에 따른 사이버 안보 위협을 공식 경고했습니다. AI 기술이 빠르게 진화하면서 이를 악용한 공격 위험이 현실화하고 있다는 분석입니다.\n\n정보당국은 향후 광범위한 사이버 혼란이 발생할 수 있다고 지적하며 선제적인 대비책 마련을 촉구했습니다. 적대 국가나 비국가 주체들이 AI를 활용해 교란 작전을 펼칠 수 있다는 점에 우려를 표했습니다.\n\n이에 따라 국제 사회와 안보 기관들이 협력해 AI 기술 오남용을 막고 방어 체계를 조속히 구축해야 한다고 강조했습니다."
       },
       "publishers": [
-        {
-          "name": "MBC 뉴스",
-          "title": "파키스탄 총리, 미·이란에 '이슬라마바드 회담' 제안",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrelFZc2NNLUNUSElGMS1GdDZBTlk2MzEzdWt1bDNrZkcwbXFRYndYeGxMLXJCQzBFNEZ5TnVIdmtQaVZWbElXdU5VM1MtZUt3RUVpN2sydGpEdzBZMGRjTXRLeW9fNVhLS3hkQkhtN0tCRkdD0gF0QVVfeXFMTTc2dWI3REZqYzRTV1FCckJBVFZTSXd0bWtpV3BpdUhhV2ZVT3hOc191dkhFTElMYUc3TVYtOVJfTUNTVGJvYVE5OENqaGk5dGh4TDRCbmRmOE40U3gtbko5VzBucEliVFFjZ0g0S3NPWDctTnc?oc=5"
-        },
         {
           "name": "KBS 뉴스",
-          "title": "중재국 파키스탄 총리, 미국·이란에 ‘이슬라마바드 회담’ 제안",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fOWF0OFpPOUZwRWRXcmhSNjhHYnJfZDJ2T0VOdUNoNVJ1NmtiY3JObjVBY1Zycl92ZHQ0Sjd3ODZmNFRHcGgtS2xsbzdNTjVHbnQ5UWh5U3FHZGc?oc=5"
-        }
-      ],
-      "keywords": [
-        "파키스탄",
-        "미국",
-        "이란",
-        "이슬라마바드 회담",
-        "중동 정세"
-      ],
-      "image_url": "https://picsum.photos/seed/news-20261205-002/600/400"
-    },
-    {
-      "id": "news-20261205-003",
-      "headline": "트럼프, 연준 금리 결정 앞두고 금리 인하 거듭 압박…\"사고방식 바꿔야\"",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "글로벌"
-      ],
-      "summary": {
-        "overview": "도널드 트럼프 미국 대통령이 연방준비제도(Fed)의 올해 마지막 기준금리 결정을 앞두고 강도 높은 금리 인하를 촉구했습니다.\n\n트럼프 대통령은 애리조나주 피닉스에서 열린 TSMC 공장 착공식 연설을 통해 금리를 낮추면 미국 경제가 폭발적인 성장을 이룰 수 있다고 주장했습니다. 강한 경제 성장세 속에서도 인플레이션을 우려해 금리를 올리려는 연준의 정책 기조를 강하게 비판했습니다.\n\n미국의 지원을 받는 다른 국가들보다도 미국의 금리가 높다는 점을 지적하며 연준의 전향적인 사고방식 전환을 압박했습니다.\n\n하지만 시장에서는 연준이 인플레이션 대응을 위해 이번 연방공개시장위원회(FOMC) 회의에서 기준금리를 0.25%포인트 인상할 것이라는 예측이 우세한 상황입니다."
-      },
-      "publishers": [
+          "title": "영국 MI6 국장 “AI 악용될 위험 실재…광범위한 사이버 혼란 대비해야”",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MOXY0azRFdHBWZ2JtR3QzREJHQWtOeVVEdFY3WjI5OGpfUlNRc1h6MS1ORGJxTzhLYVRDM3BaZHh5NDRZX1pfQTB0ZmY1Nk9jSlVaY3luVXVfaU0?oc=5"
+        },
         {
-          "name": "연합뉴스",
-          "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
-          "url": "https://www.yna.co.kr/view/AKR20261205007500071"
+          "name": "MBC 뉴스",
+          "title": "MI6 국장 \"AI 악용될 위험 실재‥광범위한 사이버 혼란 온다\"",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFd3VYTDFoSVBHSVVvbi1mTTJUcllIZWRSek5CcHotcktYXzBzTndkOC1leXhhVWY5UFRBTGh6b0NpQTlSUHF1RTJJSVFsYlZEaTZrLTlES2RGUGZ2aWJRTkRPM2FIaVBvczc3bDRfdEFfeUlP0gF0QVVfeXFMUFN3dFBIYjJ4LWNyLUw1ZFZiU3JfcTRrN1ZGU1RPT25mNlVLMHRfTTFKeXRTWVN0bGZ0bm1PbUR5bW54Q2FHUG5Uek5aOEZQdkxOUVpUcV9CcmtuT0RxdzRTMlhnc0NUUk5NSm9pbl8zbHREV3U?oc=5"
         }
       ],
       "keywords": [
-        "트럼프",
-        "연준",
-        "기준금리",
-        "FOMC",
-        "미국 경제"
+        "영국 MI6",
+        "인공지능",
+        "사이버 안보",
+        "AI 악용",
+        "사이버 혼란"
       ],
-      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/05/AKR20261205007500071_01_i_P2.jpg"
+      "image_url": "https://picsum.photos/seed/news-20261206-001/600/400"
     },
     {
-      "id": "news-20261205-004",
-      "headline": "전국 주유소 기름값 29주 연속 하락…국제유가는 상승 전환",
+      "id": "news-20261206-002",
+      "headline": "65세 정년연장 추진 속 노동시장 양극화 우려… 영세 사업장 80%는 정년제 없어",
       "category": "경제",
       "categories": [
         "경제",
         "비즈니스"
       ],
       "summary": {
-        "overview": "전국 주유소 기름값이 29주 연속 내림세를 이어갔습니다. 한국석유공사 유가정보시스템 오피넷에 따르면 12월 첫째 주 전국 주유소 휘발유 평균 판매가격은 지난주보다 리터당 0.6원 내린 1,853.4원을 기록했습니다. 서울 지역 휘발유 평균 가격은 1,898.1원으로 3주 연속 1,800원대를 유지했으며, 대구는 1,825.9원으로 전국에서 가장 낮은 가격을 형성했습니다. 경유 평균 판매가격도 전주 대비 0.4원 내린 리터당 1,840.7원으로 집계됐습니다.\n\n반면 이번 주 국제유가는 중동 지역의 지정학적 불안으로 상승세로 돌아섰습니다. 미국과 이란 간 종전 전망을 둘러싼 불확실성과 사우디 석유 시설을 겨냥한 후티의 지속적인 공격으로 석유 공급 차질 우려가 커진 영향입니다. 두바이유는 배럴당 1.8달러 오른 87.8달러를 기록했고, 국제 휘발유와 경유 가격도 각각 상승했습니다.\n\n국제유가 변동이 보통 2~3주의 시차를 두고 국내 시장에 반영되는 만큼, 향후 국내 주유소 가격의 하락세가 둔화하거나 상승으로 돌아설 가능성이 있습니다. 정부는 국제유가 변동이 국내 물가에 미치는 영향을 최소화하고자 석유 최고가격제를 유지 중입니다. 이에 따라 12차 석유 최고가격을 이전과 동일한 리터당 휘발유 1,784원, 경유 1,773원으로 지정해 적용하고 있습니다."
+        "overview": "법정 정년을 65세로 단계적 연장하는 법안이 발의됐으나, 정년연장 혜택이 대기업과 공공부문에 집중되면서 노동시장 양극화가 심화할 것이라는 지적이 나옵니다. 고용노동부 조사 결과 300인 이상 사업장은 95.1%가 정년제를 운영하는 반면, 30인 미만 영세 사업장은 20.8%만 정년 규정을 두고 있어 5곳 중 4곳은 제도 혜택에서 소외된 구조입니다.\n\n노동조합 유무에 따른 편차도 뚜렷해 노조가 있는 사업장의 정년제 도입률은 95.8%에 달했지만 노조가 없는 사업장은 19.7%에 그쳤습니다. 과거 60세 정년 의무화 추진 때도 대기업과 공공부문 중심의 고용 안정 효과에 그쳤으며, 정년제 사각지대에 놓인 중소·영세 사업장 노동자들은 조기 퇴직 후 저임금 일자리로 내몰리며 고용 및 임금 격차가 더 벌어지는 부작용을 겪었습니다.\n\n당정이 청년 일자리 대책 협의에 빠르게 나선 것과 달리, 노동시장 이중구조 해소를 위한 논의는 법안 발의 이후에도 후속 과제로 미뤄진 상태입니다. 노동부는 향후 국회 법안 심사 과정에서 청년 고용 보호와 양극화 완화를 위한 부처 차원의 대안을 제시하며 입법 조율에 나설 방침입니다."
       },
       "publishers": [
         {
           "name": "연합뉴스",
-          "title": "주유소 기름값 29주째 하락…서울 3주 연속 평균 1천800원대",
-          "url": "https://www.yna.co.kr/view/AKR20261204143000003"
+          "title": "정년연장 혜택도 양극화 우려…30인미만 사업장 79% 정년제 없어",
+          "url": "https://www.yna.co.kr/view/AKR20261204138700530"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "정년연장 2029년에 구직하는 30세 61만명…3년 늦추면 12만명↓",
+          "url": "https://www.yna.co.kr/view/AKR20261204146600003"
         }
       ],
       "keywords": [
-        "기름값",
-        "휘발유",
-        "국제유가",
-        "오피넷",
-        "석유최고가격제"
+        "정년연장",
+        "노동시장 양극화",
+        "영세 사업장",
+        "정년제",
+        "노동시장 이중구조"
       ],
-      "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/10/16/PYH2026101608690001300_P2.jpg"
+      "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120209460001300_P2.jpg"
     },
     {
-      "id": "news-20261205-005",
-      "headline": "친기업 우파 리스나르 칸 시장 급부상… 프랑스 금융시장 안도감에 국채 가격 상승",
+      "id": "news-20261206-003",
+      "headline": "트럼프 연계 기업들, 민주당 주도 美 의회 조사 대비 '행정특권' 방어막 검토",
+      "category": "글로벌",
+      "categories": [
+        "경제",
+        "글로벌",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "도널드 트럼프 미국 행정부와 밀접한 관계를 맺어온 주요 기업들이 내년 민주당 주도의 연방의회 조사에 대비해 '행정특권(executive privilege)'을 방어 수단으로 활용하는 방안을 모색하고 있습니다. 워싱턴포스트 등 외신에 따르면 일론 머스크 테슬라 최고경영자(CEO)나 트럼프 일가 연계 방산업체 등이 의회의 유착 및 이해충돌 조사 대상에 오를 가능성이 커지자, 행정부와의 접촉 내용을 비공개로 유지하기 위한 이례적인 법적 대응을 검토하는 상황입니다.\n\n행정특권은 본래 대통령과 참모 간의 민감한 대화를 의회나 법원에 공개하지 않을 권한입니다. 하지만 미 법무부가 지난 8월 대통령에게 비공개 조언을 제공한 민간 인사까지 적용 범위를 확대할 수 있다는 해석을 내놓으면서 기업 경영진도 활용 대상에 포함되었습니다. 트럼프 대통령 역시 행정명령을 통해 연방정부 계약업체들에 행정특권 대상 정보를 의회에 제공하지 말라고 지시하며 불응 시 계약 해지까지 경고했습니다.\n\n반면 민주당과 법률 전문가들은 민간 영역으로의 행정특권 확대가 법적 근거가 없다며 강하게 반발하고 있습니다. 기업들은 의회의 자료 제출 요구와 행정부의 비공개 지시 사이에서 진퇴양난에 빠졌으며, 행정특권 카드가 조사를 완전히 막지는 못하더라도 절차를 복잡하게 만들어 조사를 지연시키는 수단으로 쓰일 수 있다는 분석이 나옵니다."
+      },
+      "publishers": [
+        {
+          "name": "KBS 뉴스",
+          "title": "“‘트럼프와 밀접 관계’ 기업들, 의회 조사에 ‘행정특권’ 방패막이 검토”",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pYzZ3QWluMXJMYjNIY1hRODJNR25ucGczTzU0bUxUQ05fWVc3UmN5ZlRXUTJkRjFYN3BEX25XOTZTMnBveDV5TXQyMjFNWUdNbk4wOU5DRmdUWm5yMmhiMVpKdU9UdmtrSUU0YXB3?oc=5"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "트럼프 연계 기업들, 美의회 조사에 '행정특권' 방패막이 검토",
+          "url": "https://www.yna.co.kr/view/AKR20261206001700071"
+        }
+      ],
+      "keywords": [
+        "행정특권",
+        "트럼프",
+        "미국 의회",
+        "민주당 조사",
+        "이해충돌"
+      ],
+      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/06/AKR20261206001700071_01_i_P2.jpg"
+    },
+    {
+      "id": "news-20261206-004",
+      "headline": "미군, 2009년 '포트후드 총기 난사' 범인 니달 하산 총살형 집행…81년 만에 처음",
+      "category": "글로벌",
+      "categories": [
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "2009년 미국 텍사스주 포트후드 육군기지에서 총기를 난사해 13명을 살해한 전직 미군 정신과 군의관 니달 하산에 대한 총살형이 집행됐습니다. 미군 내 사형 집행은 1961년 이후 65년 만이며, 총살형 방식은 제2차 세계대전 기간이었던 1945년 이후 81년 만에 이뤄졌습니다.\n\n하산은 아프가니스탄 파병을 앞두고 검진을 기다리던 비무장 장병과 민간인을 향해 총기를 난사해 총 13명을 숨지게 하고 30여 명에게 중상을 입혔습니다. 범행 당시 사전에 실탄 400여 발을 준비하고 재장전 훈련을 마치는 등 계획적으로 범행을 저질렀으며, 2013년 재판에서 사형 선고를 받았습니다.\n\n도널드 트럼프 대통령의 승인에 따라 형이 집행됐으며, 하산 측이 집행 당일까지 제출한 형 집행 유예 청구는 연방대법원에서 기각됐습니다. 트럼프 대통령은 이번 사형 집행이 희생자들을 위한 정의의 실현이라고 강조한 반면, 하산의 변호인은 적법 절차 보호가 미흡했다며 집행 방식을 비판했습니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "미군, '군기지 난사' 니달 하산 총살형…2차대전 이후 처음(종합2보)",
+          "url": "https://www.yna.co.kr/view/AKR20261206002252091"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "미군, '군기지 난사' 니달 하산 총살형…2차 세계대전 이후 처음(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261206002251091"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "미군, '군기지 난사범' 니달 하산 총살형집행…81년만에 처음",
+          "url": "https://www.yna.co.kr/view/AKR20261206002200091"
+        }
+      ],
+      "keywords": [
+        "니달 하산",
+        "포트후드 총기난사",
+        "미군 사형 집행",
+        "총살형",
+        "트럼프 대통령"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/ap/2026/12/06/PAP20261206066901009_P2.jpg"
+    },
+    {
+      "id": "news-20261206-005",
+      "headline": "내년 한국 경제성장률 2.9%~4.2% 엇갈린 전망…반도체 호황 내수 파급 시각차",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "한국은행이 내년 한국 경제성장률 전망치를 4.1%로 대폭 상향 조정한 가운데 글로벌 투자은행들의 전망치는 2.9%에서 4.2%까지 크게 엇갈리고 있습니다. 씨티와 JP모건은 반도체 수요 지속과 기업 이익의 내수 확산을 기대하며 4%대 높은 성장을 내다본 반면, 노무라와 바클리는 고용 부진과 긴축 금융 환경 여파를 이유로 2~3%대의 신중한 입장을 유지했습니다.\n\n기관별 전망이 갈리는 핵심 원인은 반도체 호황이 가계 소비와 설비투자 등 내수로 전파되는 효과에 대한 시각 차이입니다. 신중론 측은 기술 제조업 외 다른 산업으로의 고용 및 임금 파급 효과가 미미하다고 판단한 반면, 낙관론 측은 IT 산업 중심의 기업 이익이 재정지출과 가계소비 증가로 이어질 것으로 내다봤습니다.\n\n성장률과 물가에 대한 시각차는 향후 통화정책 경로 전망에도 그대로 반영되고 있습니다. 노무라는 내년 말까지 현 3.25% 기준금리 동결을 예상한 반면, JP모건과 모건스탠리는 내수 회복에 따른 물가 상승 압력으로 기준금리가 3.75%까지 두 차례 인상될 것으로 예측했습니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
+          "url": "https://www.yna.co.kr/view/AKR20261205040600002"
+        }
+      ],
+      "keywords": [
+        "경제성장률",
+        "한국은행",
+        "글로벌 투자은행",
+        "반도체 호황",
+        "기준금리"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/cms/2020/11/27/43/PCM20201127000043990_P2.jpg"
+    },
+    {
+      "id": "news-20261206-006",
+      "headline": "러시아 북극항로 운영사, 인도와 500만 톤 운송 합의…한국과도 협상 진행",
       "category": "글로벌",
       "categories": [
         "경제",
         "글로벌"
       ],
       "summary": {
-        "overview": "프랑스 차기 대선 구도에서 친기업 우파 성향의 다비드 리스나르 칸 시장이 유력 주자로 떠오르며 금융시장이 안도하고 있습니다. 극좌 성향 장뤼크 멜랑숑 후보의 집권에 따른 재정 불안을 우려하던 투자자들이 반응하면서 프랑스 국채 가격이 상승했습니다.\n\n'칸의 밀레이'라는 별명을 얻은 리스나르 시장은 과감한 규제 완화와 정부 지출 축소 등 친시장 정책 기조를 바탕으로 지지세를 확대하고 있습니다. 좌파 후보들의 세력이 주춤함에 따라 시장 내 불확실성이 해소되면서 투자 심리가 한층 개선되는 흐름입니다.\n\n금융 전문가들은 리스나르 시장의 선전이 향후 프랑스 대선 향방은 물론 국가 신용도와 국채 금리 안정에도 지속적인 영향을 미칠 것으로 분석합니다."
+        "overview": "러시아의 북극항로 전담 운영사가 인도와 연간 500만 톤 규모의 화물 운송 협약을 체결했습니다.\n\n해당 운영사는 북극해 경로를 활용한 물류망 확대를 추진하며 한국 측과도 화물 운송 협력을 위한 협상을 진행 중이라고 밝혔습니다.\n\n북극항로는 기존 수에즈 운하를 거치는 항로보다 운항 거리와 소요 시간을 줄일 수 있는 대안으로 꼽힙니다.\n\n러시아는 서방 제재에 대응해 아시아 주요국과의 물류 및 에너지 수송 협력을 강화하고 있습니다.\n\n이번 인도와의 합의와 한국과의 접촉은 아시아 시장을 중심으로 북극해 거점 물류 노선을 확보하려는 전략으로 해석됩니다."
       },
       "publishers": [
         {
-          "name": "매일경제",
-          "title": "좌파 후보 밀리니 국채 가격이 올랐다…프랑스 대선판 뒤흔든 칸시장",
-          "url": "https://www.mk.co.kr/news/world/12226721"
-        },
-        {
-          "name": "YTN",
-          "title": "라가르드, 세계경제포럼 의장 선임...프랑스 대선 출마설 여전",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10UEI4NDM5c1ZwaUJFVlN6b2Z5dkZoUC12eVJ6aEJwaHBhLVN2RnVJbGQta0tha2ZvSnJTZWh5dGI5c1JmWlJ5ZXExeUZfOGdtTVpWM1c3dXlSbGlkZGc?oc=5"
+          "name": "KBS 뉴스",
+          "title": "러 북극항로 운영사 “인도와 500만t 운송 합의…한국과도 협상 중”",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxc3JPY1ZGYlVvTnNVR3A1cVdJcHB6U3NGMFBaU3BWOUZTMGt0d1BVSFd0dWp6eTA4V0Vid25TdzE3dkhHOFdJQmxRYi1qdFRmS0ZkMUxSZXM5ZEJfVzZYd0IwZjBBaGZ1eC1KWk9B?oc=5"
         }
       ],
       "keywords": [
-        "프랑스 대선",
-        "다비드 리스나르",
-        "프랑스 국채",
-        "금융시장",
-        "멜랑숑"
+        "러시아",
+        "북극항로",
+        "인도",
+        "한국",
+        "화물운송"
       ],
-      "image_url": "https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20261204.0c01edd71d4f4c9b8fece80cc89f9d32_R.png"
+      "image_url": "https://picsum.photos/seed/news-20261206-006/600/400"
     },
     {
-      "id": "news-20261205-006",
-      "headline": "서울 시내버스 통상임금 판결…버스회사·서울시 6,500억 원 재정 부담 비상",
-      "category": "경제",
+      "id": "news-20261206-007",
+      "headline": "백악관, 엔비디아 젠슨 황 CEO 의회 증언 앞두고 발언 지침 제공",
+      "category": "글로벌",
       "categories": [
-        "경제",
-        "비즈니스"
+        "글로벌",
+        "비즈니스",
+        "IT/과학"
       ],
       "summary": {
-        "overview": "서울 시내버스 기사들이 버스회사를 상대로 낸 통상임금 청구 소송에서 법원이 기사들의 손을 일부 들어줬습니다. 법원은 통상임금 산정 기준을 월 209시간으로 인정하고 2024년까지의 미지급분을 소급해 지급하라고 판결했습니다. 반면 기사 측이 요구했던 주휴수당 관련 청구는 기각했습니다.\n\n이번 판결에 따라 버스기사 1명당 평균 2,776만 원 수준의 금액을 추가 지급해야 할 것으로 추산됩니다. 결과적으로 서울시와 62개 버스회사가 감당해야 할 전체 재정 부담 규모는 약 6,500억 원에 달할 전망입니다.\n\n현재 다수의 버스회사가 유사한 소송에 얽혀 있어 이번 판결이 진행 중인 법적 분쟁과 향후 노사 협상에 중요한 기준이 될 것으로 보입니다. 서울시와 버스 업계는 막대한 재정 부담에 대응하기 위해 구체적인 후속 조치 검토에 들어갔습니다."
+        "overview": "미국 백악관이 국가 안보 논란과 관련해 미 하원 비공개 증언에 나선 젠슨 황 엔비디아 최고경영자(CEO) 측에 발언 수위를 조절하라는 지침을 전한 것으로 밝혀졌습니다. 백악관 법률고문실은 증언 전 황 CEO 변호인단과 이메일과 전화로 접촉하며 의회 답변 방식을 논의했습니다.\n\n숀 헤이스 백악관 부법률고문은 이메일을 통해 도널드 트럼프 대통령이 대화 내용 공개를 막기 위한 행정특권을 행사하지는 않을 것이라고 안내했습니다. 다만 정보 공개가 미국 외교정책이나 국가안보에 미칠 파장을 신중하게 고려해 발언해 달라고 당부했습니다. 아울러 행정부가 직접 답변하기에 적절한 질문이 있다면 백악관으로 넘겨달라고 요청했습니다.\n\n황 CEO는 의회 출석에 앞서 트럼프 대통령과 소통한 사실은 인정했으나 청문회 자체를 논의하지는 않았다고 증언했습니다. 또한 행정부 인사들과 주고받은 메시지 보관 여부를 묻는 의원들의 질의에는 메시지를 평소 저장하지 않아 삭제 여부가 기억나지 않는다고 답변했습니다. 이번에 공개된 연락 기록은 엔비디아를 둘러싼 안보 논란 속에서 백악관과 황 CEO 측의 긴밀한 교류 정황을 보여주고 있습니다."
       },
       "publishers": [
         {
-          "name": "매일경제",
-          "title": "“버스기사 1명당 2776만원 줘야”…서울시·버스회사 6500억 부담예고",
-          "url": "https://www.mk.co.kr/news/society/12226716"
+          "name": "연합뉴스",
+          "title": "백악관, 젠슨황 의회 출석 전 '지침' 제공…\"발언 신중히\"",
+          "url": "https://www.yna.co.kr/view/AKR20261206002400071"
         },
         {
-          "name": "동아일보",
-          "title": "버스기사, 통상임금訴 일부 승소… 법원 “1인 2776만원 더 줘야”",
-          "url": "https://www.donga.com/news/Society/article/all/20261204/135146896/2"
+          "name": "MBC 뉴스",
+          "title": "백악관, 젠슨 황 의회 출석 전 '지침' 제공‥\"발언 신중히\"",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmUU45Ty1mUU9uQ05hQmFVZUZGVENCRHFLNDB2OGZ2N2wzTllDTkZLaDIyckdrbFlKZFdkNjBkVDgyaHQyTnBRTkl4M2NEbjVjT0JEZ2NfZlB2Z0RNSFRwdWpCSVRMRWROaW0zWXhBaV9CbktX0gF0QVVfeXFMTmc4Q01ianVLQkx0Njd2TGxyd1V0SmxzX0NXZDhaWkdPVU5IV1RSbnhGU2lKMDBVZDN3TUVmTXFoTF9qN196OXRQTTctY1lsLWg3dmtXakU5TXRIRW9Nb1FnQ2ZMVFJ5d1ZwQVlRS2F2Vm5LZHE?oc=5"
         }
       ],
       "keywords": [
-        "통상임금",
-        "서울시내버스",
-        "재정부담",
-        "소급적용",
-        "노사협상"
+        "젠슨 황",
+        "엔비디아",
+        "백악관",
+        "의회 증언",
+        "트럼프"
       ],
-      "image_url": "https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20261204.ded7655cf16e45a09eabc848d2943da5_R.png"
+      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/06/AKR20261206002400071_01_i_P2.jpg"
     },
     {
-      "id": "news-20261205-007",
-      "headline": "고금리에 얼어붙은 미국 주택시장…버핏의 버크셔는 건설사 '레나' 대규모 추가 매수",
-      "category": "경제",
+      "id": "news-20261206-008",
+      "headline": "비트코인, 양자컴퓨터·AI 공포에 4만달러선 급락…한 달 만에 반토막",
+      "category": "글로벌",
       "categories": [
+        "글로벌",
+        "비즈니스",
         "경제",
-        "글로벌"
+        "IT/과학"
       ],
       "summary": {
-        "overview": "미국 주택 시장이 7%를 넘어서는 고금리 모기지 여파로 차갑게 식어가고 있습니다. 주택 중위 가격은 1년 전과 비슷한 수준을 유지하고 있지만, 치솟은 대출 이자 탓에 신규 매수자의 월평균 이자 부담만 2,162달러에 달하는 상황입니다. 미국 전역에 여전히 470만 채에 달하는 주택이 부족하지만 비싼 이자 비용이 수요자들의 발목을 잡고 있습니다.\n\n이처럼 시장 거래가 정체된 상황에서 워런 버핏의 버크셔 해서웨이는 과감한 역발상 투자를 단행했습니다. 버크셔는 미국 대형 주택건설사인 레나(Lennar)의 A주를 1,292만 주 추가 사들이며 기존 보유량을 99% 늘렸습니다. B주 역시 85%가량 매입 규모를 확대하면서 버크셔가 보유한 레나 지분 가치는 총 21억 달러(약 2조 9,400억 원) 수준까지 늘어났습니다."
+        "overview": "인공지능과 양자컴퓨터 발전으로 기존 암호 체계가 무력화될 수 있다는 우려가 퍼지면서 가상화폐 시장이 폭락했습니다. 비트코인 가격은 하루 만에 14% 넘게 떨어지며 4만3천 달러선까지 밀렸고, 장중 한때 4만810달러를 기록해 약 2년 11개월 만에 가장 낮은 수준을 보였습니다. 이는 불과 한 달 전 8만 달러선 대비 절반 수준이며, 사상 최고가와 비교하면 66% 떨어진 수치입니다.\n\n미국 국가안보국과 주요 기술 기업들이 양자내성암호 전환을 촉구하고 주요 거래소가 보안 경보를 발령한 점이 악재로 작용했습니다. 이와 함께 선물 시장에서 83억 달러 규모의 대규모 강제 청산이 이어지면서 현물 가격 하락 폭을 키웠습니다. 가상자산 시장의 공포-탐욕 지수 역시 8점까지 떨어지며 극도의 공포 상태를 반영했습니다.\n\n세계 최대 거래소 바이낸스와 일론 머스크는 현재 기술 수준에서 즉각적인 보안 위협은 없다며 과도한 불안감을 경계했습니다. 그러나 비트코인의 탈중앙화 지배구조 특성상 양자 보안 기술로의 신속한 전환이 쉽지 않다는 지적도 나옵니다. 스탠다드차타드는 보안 위험을 해소하기 전까지 비트코인의 지배력이 약화될 수 있다며 내년도 가격 전망치를 20만 달러에서 10만 달러로 50% 하향 조정했습니다."
       },
       "publishers": [
         {
-          "name": "매일경제",
-          "title": "다들 엔비디아 담을 때 “난 벽돌과 시멘트” … 버핏 시대 마지막 베팅은",
-          "url": "https://www.mk.co.kr/news/business/12226318"
+          "name": "연합뉴스",
+          "title": "비트코인 4만달러선까지 급락…양자 공포에 한달만에 반토막",
+          "url": "https://www.yna.co.kr/view/AKR20261206002000091"
         },
         {
           "name": "연합뉴스",
-          "title": "'200조원 부자' 버핏의 마지막 길…조촐한 가족장으로 영면",
-          "url": "https://www.yna.co.kr/view/AKR20261205005800072"
+          "title": "비트코인 4만달러선까지 급락…양자 공포에 한달만에 반토막",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKOGFvRWFFakVRbkZ3WFRtbEFrOWNkS29qUjJpbWlpMzhwR1hRVTZPYzAwZWtUVWRqSUp2V1NvR3J1MDdENjFEZzM2RlBNYi01UUM5d2xTd2FSWEnSAWBBVV95cUxPRDJkbklTSm0wYURVV3Ywcjg5N2tkY3J5NFg2M0FxX2VSc0QxV0ZWT3U2bks0WW1EaDZmUlhkUGFMVDdJQ2swbFBTMUg4RGJMY3FYN2o5VEFzRmlJVUp1SGM?oc=5"
         }
       ],
       "keywords": [
-        "워런 버핏",
-        "버크셔 해서웨이",
-        "미국 모기지 금리",
-        "레나",
-        "미국 주택 시장"
+        "비트코인",
+        "양자컴퓨터",
+        "가상화폐",
+        "양자내성암호",
+        "탈중앙화"
       ],
-      "image_url": "https://pimg.mk.co.kr/news/cms/202612/04/news-a.v1.20261203.ff007f4df2dc4e0db3e5003c28bd19ce_R.png"
+      "image_url": "https://img.yna.co.kr/photo/reuters/2026/12/05/PRU20261205049701009_P2.jpg"
     },
     {
-      "id": "news-20261205-008",
-      "headline": "첨단기기 부정행위 파문… 기술 변화 못 따라가는 시험 관리 체계",
+      "id": "news-20261206-009",
+      "headline": "'월드 오브 워크래프트: 포에버', 12월 7일 직업 밸런스 패치 업데이트 진행",
       "category": "IT/과학",
       "categories": [
-        "경제",
-        "비즈니스",
         "IT/과학"
       ],
       "summary": {
-        "overview": "세무사 시험 수석 합격자가 첨단기기를 활용해 부정행위를 저지른 사실을 자백하면서 시험 공정성에 대한 파장이 일고 있습니다.\n\n수능을 불과 나흘 앞두고 밝혀진 이번 사건으로 정부는 비상대책을 마련했고, 수능 당일 전국의 휴대전화로 재난문자가 발송되는 소동이 벌어졌습니다.\n\n수험생들 사이에서는 이미 인공지능을 악용한 부정행위 소문이 돌고 있었지만, 시험 관리와 감독을 담당하는 기관은 이 같은 변화를 미리 감지하지 못했습니다.\n\n디지털 기술과 정보 교환 방식이 급격히 달라진 현실 속에서도 관리 당국은 여전히 과거의 통제 방식과 권위에 머물러 있는 실정입니다.\n\n공정한 경쟁을 믿고 청춘을 바쳐 온 수험생들에게 이번 사태는 큰 허탈감을 안겼으며, 변화한 환경에 맞춘 감독 체계 개편이 시급함을 보여줍니다."
+        "overview": "'월드 오브 워크래프트: 포에버'가 오는 12월 7일 직업 밸런스 패치 업데이트를 실시합니다.\n\n이번 패치는 각 직업 간 전투 성능 불균형을 개선하고 플레이 환경을 정돈하기 위해 마련되었습니다.\n\n주요 조정 항목에는 각 직업별 스킬 효율성 수정과 주요 메커니즘 변경 사항이 포함될 예정입니다.\n\n개발진은 업데이트 적용 이후에도 플레이 데이터를 지속해서 모니터링하며 게임 밸런스를 다듬어갈 방침입니다.\n\n패치에 관련된 자세한 세부 변경 사항은 공식 안내 채널을 통해 직접 확인할 수 있습니다."
       },
       "publishers": [
         {
-          "name": "매일경제",
-          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
-          "url": "https://www.mk.co.kr/news/stock/12226212"
-        }
-      ],
-      "keywords": [
-        "부정행위",
-        "첨단기기",
-        "시험 공정성",
-        "AI 커닝",
-        "관리 감독"
-      ],
-      "image_url": "https://pimg.mk.co.kr/news/cms/202612/04/news-a.v1.20261203.3834a51c1f684a22aac44fe3479903ac_R.png"
-    },
-    {
-      "id": "news-20261205-009",
-      "headline": "'오마하의 현인' 워런 버핏 별세…60년 투자 철학과 경이로운 기록 남기다",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "비즈니스",
-        "글로벌"
-      ],
-      "summary": {
-        "overview": "세계 금융시장의 거목이자 '오마하의 현인'으로 칭송받던 워런 버핏 버크셔해서웨이 회장이 96세를 일기로 타계했습니다. 11세에 처음 주식 시장에 발을 들인 그는 60년이 넘는 세월 동안 버크셔해서웨이를 이끌며 전 세계에서 가장 성공한 투자자로 평가받았습니다. 1965년부터 60년간 그가 일궈낸 버크셔의 누적 수익률은 약 610만%에 달하며, 연평균 복리 수익률 19.7%로 시장 평균을 크게 뛰어넘었습니다.\n\n버핏이 세상에 남긴 진정한 가치는 단순한 수익률 숫자에 그치지 않습니다. 그는 주식이 아닌 기업의 본질적 가치를 매수해야 한다는 확고한 원칙을 평생 지켜왔습니다. 독점적 경쟁력을 뜻하는 경제적 해자, 손실 위험을 줄이는 안전마진, 시장의 공포를 기회로 삼는 역발상 투자는 가치투자의 표준으로 자리 잡았습니다. 80여 년에 걸친 그의 투자 여정은 돈을 버는 기술을 넘어 시장을 대하는 올바른 태도와 삶의 지혜를 전해줍니다."
-      },
-      "publishers": [
-        {
-          "name": "매일경제",
-          "title": "3달러 맥모닝 즐긴 200조 자산가 … ‘공포’ 속에서 ‘원칙’ 지켰다 [버핏100]",
-          "url": "https://www.mk.co.kr/news/stock/12226336"
-        }
-      ],
-      "keywords": [
-        "워런 버핏",
-        "버크셔해서웨이",
-        "가치투자",
-        "경제적 해자",
-        "복리 수익률"
-      ],
-      "image_url": "https://pimg.mk.co.kr/news/cms/202612/04/news-p.v1.20261202.74fe1376255f4ff786ea4279d924cd7f_R.jpg"
-    },
-    {
-      "id": "news-20261205-010",
-      "headline": "엔비디아 악재와 오픈AI 매출 부진 우려에 뉴욕증시 급락…나스닥 2.4% 하락",
-      "category": "글로벌",
-      "categories": [
-        "글로벌",
-        "비즈니스",
-        "경제",
-        "IT/과학"
-      ],
-      "summary": {
-        "overview": "인공지능(AI) 산업을 이끄는 대표 기업들의 악재가 연이어 터지면서 4일(현지시간) 뉴욕증시 3대 주가지수가 일제히 하락했습니다. 다우존스30 산업평균지수와 S&P500 지수가 내림세를 보인 가운데 기술주 중심의 나스닥 지수는 2.37% 급락하며 시장 하락세를 주도했습니다.\n\nAI 반도체 선두 주자인 엔비디아는 미 증권거래위원회(SEC) 분기보고서 제출 기한을 지키지 못할 것이라는 보도가 나오며 주가가 7% 넘게 폭락했습니다. 젠슨 황 최고경영자(CEO)가 전날 미 상원 청문회에서 질타를 받은 데 이어 분기보고서 제출 지연 가능성까지 불거져 투자자들의 불안을 키웠습니다.\n\n아울러 오픈AI가 올해 4분기 내부 매출 목표를 달성하기 어렵다는 소식까지 전해졌습니다. 이에 따라 AI 산업의 가파른 성장세와 대규모 투자금 회수 가능성에 대한 시장의 의구심이 한층 가중되며 기술주 전반으로 매도세가 넓게 확산했습니다."
-      },
-      "publishers": [
-        {
-          "name": "연합뉴스",
-          "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓",
-          "url": "https://www.yna.co.kr/view/AKR20261205008900072"
+          "name": "games.gg",
+          "title": "월드 오브 워크래프트: 포에버 12월 7일 적용 직업 밸런스 패치 업데이트 상세 안내",
+          "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPY1AxNTNXYkEyZVNHMHY3RlJVUlFXWm1WUU9DZ2xyd2JWeXJsUHcxWjVrQjZlN3haQ1J0N1NDQXpic3RRdGtjblAwWWRnZ181UE9UbWdxNkhPQXRwSWFRNjljN3oxZmVTSnFmQTNJdGZ5SW5kWW5POHJkcktYbTRRcTdvbUtJbndHa1ZjSWNmdUYxMDV5N1RlVnY3X3FOMWREczR5OWtnM19HcXRZam1uMXd6S3NEV1l6S2tnQTRhamdkU0l1NGhoc042aVpuNkZPQ1pUd3g1cVIzM0JETGFsdmNUeHAzY0FRTDdYdEZSZzdYc1YwQXJkSVNZRDlMc1B2T21rdmVoVmZKU0ZvNS1JMGVUY0llUlYwejFwN0hyU3AyeGhMMEZXenRVTk9nR2ktRTRVWlVPdVZUZ2Nrd212VGFvczd5VkRyWGtRcllyYUo1amFtYWxXV0NlbTNvUVZ0VUFB?oc=5"
         },
         {
-          "name": "동아일보",
-          "title": "‘오픈AI 충격’ 韓증시 덮쳤다… 코스피-코스닥 매도 사이드카",
-          "url": "https://www.donga.com/news/Economy/article/all/20261204/135147183/2"
+          "name": "games.gg",
+          "title": "Marvel's Wolverine 무료 업데이트: 영구 사망 및 악몽 시련 모드 추가 안내",
+          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNWFN3YVZScS1xcTJqWWp6bGhxeFZWUGkyTEFTel90UjV5U293clVXd1JaSm1pMDdybnVxaHJpeGlkeDNOX0FUS0J3WTNZT1gyYUF5VVlpVl9NQzE2djJOMkNNekFrcHhMb1g0a3UtNmtBeHVFeXdrUEFCX3JpbS1YalB4c1ljSVM1aUVoWVZWSWNpZzM1enptN2JpXzFmRlFuOVpOQnlTLXZFVFRjTTduNllUR0IyVnp2MXRnbmZqcHIwbWdUNkxhZGFYX1JhSUdSdWliVWxRVjFwcmUwUUdlcXNLZXNfUVI2azNuN3VaSGdmeFk5Y2otUVZna3h1TmdEV1k0Ymt2YUtEZklhZ0NuXzNRMVZMb3l2VFd4ZUtrcXNoLVVSajFucHNKYmU?oc=5"
         }
       ],
       "keywords": [
-        "뉴욕증시",
-        "엔비디아",
-        "오픈AI",
-        "나스닥",
-        "AI 기술주"
+        "월드오브워크래프트",
+        "밸런스패치",
+        "직업업데이트",
+        "게임패치"
       ],
-      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/05/AKR20261205008900072_01_i_P2.jpg"
+      "image_url": "https://picsum.photos/seed/news-20261206-009/600/400"
     },
     {
-      "id": "news-20261205-011",
-      "headline": "트럼프 \"푸틴 G20 참석 안 할 듯\"…미·중·러 정상회담 무산",
-      "category": "글로벌",
-      "categories": [
-        "글로벌"
-      ],
-      "summary": {
-        "overview": "도널드 트럼프 미국 대통령이 블라디미르 푸틴 러시아 대통령의 G20 정상회의 불참 가능성을 언급했습니다.\n\n푸틴 대통령의 불참이 예상됨에 따라 당초 기대를 모았던 미·중·러 3국 정상회담의 재개최는 사실상 불발되었습니다.\n\n이번 회담 무산으로 인해 다자간 정상외교를 통한 미·중·러 간의 주요 현안 논의 구도에도 차질이 불가피할 것으로 파악됩니다."
-      },
-      "publishers": [
-        {
-          "name": "KBS 뉴스",
-          "title": "트럼프 “푸틴 G20 안 올 듯”…미중러 정상회담 재개최 불발",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04bGtfZmpta3UwOHBLLXg0TG9XQm1SWHB4TU1RNU9Nd184bDlob2FETi1FUFljSjVXeG5GamVuaS1hYUt2ZTRzSFBHWFd0YjhRSmFJbDd6cm14ckk?oc=5"
-        },
-        {
-          "name": "KBS 뉴스",
-          "title": "트럼프, ‘북중 정상회담’ 물음에 “우린 만날 것”…추가 언급은 없어",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YMEZqdDMwUFZnRnVadGVFNDdkemRGeFpHUEQ4QUgzX3RQd2RjQllWUUIzMWFLNHVScmVua200Wl9PaG5DUjJ5OWs3Sjl3QlRneXZNRDVnRUlTYzg?oc=5"
-        }
-      ],
-      "keywords": [
-        "트럼프",
-        "푸틴",
-        "G20",
-        "미중러 정상회담"
-      ],
-      "image_url": "https://picsum.photos/seed/news-20261205-011/600/400"
-    },
-    {
-      "id": "news-20261205-012",
-      "headline": "젠슨 황 엔비디아 CEO, 미국 최고 수준 핵기밀 취급 인가 최근 박탈",
-      "category": "글로벌",
-      "categories": [
-        "글로벌",
-        "비즈니스",
-        "IT/과학"
-      ],
-      "summary": {
-        "overview": "젠슨 황 엔비디아 최고경영자(CEO)가 수년간 유지해 온 미국 최고 수준의 핵기밀 취급 인가를 최근 박탈당한 것으로 알려졌습니다.\n\n미국 정부는 주요 국가 안보 프로젝트 및 첨단 기술 개발과 관련된 핵심 인사들에게 기밀 접근 권한을 부여해 왔으며, 젠슨 황 역시 최고 등급의 보안 인가를 보유하고 있었습니다.\n\n이번 취급 인가 박탈의 구체적인 경위나 사유는 공식적으로 밝혀지지 않았습니다.\n\n인공지능 반도체가 국가 안보의 핵심 자산으로 떠오른 상황에서 전격적으로 이루어진 이번 조치를 두고 다양한 해석이 나오고 있습니다.\n\n업계에서는 미 정부가 첨단 기술 공급망에 대한 보안 검증을 대폭 강화하는 과정에서 이번 결정이 내려진 것으로 보고 있습니다."
-      },
-      "publishers": [
-        {
-          "name": "MBC 뉴스",
-          "title": "젠슨황, 미 핵기밀 취급 최고수준 인가 수년간 유지‥최근 박탈",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tQlVKQmNubkk2UDN0ZVdWQ2ZRQXFfYm4yUlo4QjVWRW5uQXhsUWZLWTJiU0hobEJsMDJWV3dBc24wLTVCR1VoOER0SVBEN3Z1QTloMHFGcXAxeVN2UEwxd2lId1RscHpldkVISXRLSzJpUmVP0gF0QVVfeXFMTTRZc093OWY1MzRMaWR6UmhjSnVrRHBVSkZsdlhIWW9SUDY5ZkE0NGIxLXNsSko4b0hOUDI2Nlg0b0FCZ2UxX3pUVjZxdGJic2VNOFZieTVmLUlsNXpDMUZTd0dWcW5SUkhSV2JGTEliYUo3dUU?oc=5"
-        },
-        {
-          "name": "KBS 뉴스",
-          "title": "젠슨 황, 미국 핵기밀 접근 최고수준 인가 수년간 유지…최근 박탈",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZcFcwVll6WlJWZFNuamlMblI4S1gtbHYtekxGeDNqY19BSVY4cnBvYjkzNkFOd0dITUFnMVZoWWxhZS0wZHdubG1qMWF5UG5jWS1DaXVvblFtLWM?oc=5"
-        }
-      ],
-      "keywords": [
-        "젠슨황",
-        "엔비디아",
-        "핵기밀",
-        "보안인가",
-        "미국안보"
-      ],
-      "image_url": "https://picsum.photos/seed/news-20261205-012/600/400"
-    },
-    {
-      "id": "news-20261205-013",
-      "headline": "엔비디아 RTX 20·30 시리즈 대상 비공식 INT8 DLSS 모드 공개… 게임 성능 향상 기대",
+      "id": "news-20261206-010",
+      "headline": "비공식 GTA 6 PC 이식판, RTX 5090 4K 레이 트레이싱서 최대 50 FPS 기록",
       "category": "IT/과학",
       "categories": [
         "IT/과학",
         "글로벌"
       ],
       "summary": {
-        "overview": "엔비디아의 이전 세대 그래픽 카드인 지포스 RTX 20 시리즈와 RTX 30 시리즈에 게임 속도를 높여주는 비공식 INT8 DLSS 모드가 적용되었습니다. 이번 비공식 모드는 연산 방식을 효율화하여 최신 게임 환경에서 프레임 속도를 올리는 데 초점을 맞추었습니다.\n\n기존 RTX 20 및 RTX 30 시리즈 사용자들은 이번 패치를 통해 하드웨어 교체 없이도 한층 개선된 렌더링 성능을 체감할 수 있습니다. 고사양 게임 구동 시 발생하는 병목 현상을 완화하여 더 매끄러운 게임 플레이 환경을 조성합니다.\n\n다만 공식 업데이트가 아닌 유저 중심의 비공식 모드인 만큼, 게임별 호환성이나 시스템 안정성에 차이가 발생할 수 있어 적용 전 주의가 요구됩니다. 구형 GPU 제품군의 성능을 최적화하려는 이러한 시도가 향후 다양한 타이틀로 확대될 수 있을지 기대를 모읍니다."
+        "overview": "차세대 플래그십 그래픽 카드 지포스 RTX 5090 환경에서 비공식 그랜드 테프트 오토 VI(GTA 6) PC 이식판을 구동한 성능 테스트 결과가 공개되었습니다. 테스트 결과 4K 고해상도와 레이 트레이싱 옵션을 모두 적용한 상태에서 게임 구동 속도는 최대 50 FPS를 기록했습니다.\n\n아직 락스타 게임즈의 공식 PC 버전이 출시되지 않은 상황에서 이번 비공식 구동 사례는 최신 그래픽 카드의 고부하 환경 연산 능력을 보여줍니다. 최고 사양 옵션 적용 시 최상위 하드웨어에서도 프레임 저하가 발생한다는 점이 확인되었으며, 향후 정식 PC 버전의 최적화 수준에 따라 구동 성능에 차이가 발생할 전망입니다."
       },
       "publishers": [
         {
           "name": "GameGPU",
-          "title": "NVIDIA GeForce RTX 20 및 RTX 30 시리즈 그래픽 카드에 게임 속도 향상을 위한 비공식 INT8 DLSS 모드가 적용되었습니다.",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNk81YjV4Vkd3TkQtZTh5aUNPVGxzYkdtUl9RMmxCaS1BeUt3ZW9QMzl4cHVXbFBtRWoxVmVFREotbk02UUNIaDluWl9LQTlpTXZhOW8yWjk4OWw3YmZuMHNobnVVMUJQSTZPNWJUVlM1YTdodXpjd0NTT2N4MWJBcFZUTGtJTjNfMnlaYjdTbGhmMzRhdUZzYUpiRnNNWV9zVFlUSHhCZmg1QjZnbkY3d1Z5ck1rY2NGUjVnM1RQOTVER2xfVlcxbThiVER0Zmdo?oc=5"
+          "title": "PC용 비공식 그랜드 테프트 오토 VI 이식판이 RTX 5090 그래픽 카드에서 4K 해상도, 레이 트레이싱 활성화 시 최대 50 FPS를 기록하는 것으로 나타났습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTEFlQTJkNzVwRnFiWDlfX25MMmZ2ZWhMSF9BRUVzdTBIclhiMDdvY2ZCZnAxV01PN3ZLVFJxTF84Y0xlMjlqa1JYRDh3OUNuNjhwSlA3T2ltTHM5VUNLMzlnNXc4RUNKT0ZONEVabUtNLW84aDJNNmw2ZUFFQXMzR3pUZWZiXzlnREhTbDRQN3ZzV19iTE04QURkcWZQUHpEb1liNXF1ZC10ZzNkTlc4Z2VVeHBzZm9lVGtJ?oc=5"
         },
         {
           "name": "GameGPU",
-          "title": "향후 몇 년 동안 모든 HBM 메모리가 인공지능 개발을 위해 매입되면서 게임용 그래픽 카드 시장에는 설 자리가 없어졌습니다.",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLVh5c3FFcmJZV3h6RS1xa2JERHlSci14Y3Yzbl9HS3ExX2NuWUZBMkpvei13U3l1UDI0cDlnalRYVVo0ZTlnNXVqcTMxQmtvMC1wdTI1LTF2MHg1dTk5WkVfN2pMM2k0T0N2TUNHN3l5UTZFeXloRzctSXNQb216MkpZWDlyVFJjS3NmVVg4NGY0bW5mdFVYVFN0UGRtdC13UmMxRlVuR0QwNmVVQ1R2NTE2S1o?oc=5"
+          "title": "2002년 플레이스테이션 2 게임인 '더 겟어웨이'가 레이 트레이싱과 멀티플레이어 기능을 갖춘 새로운 엔진으로 이식되었습니다.",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTVBvOGhjdVdMci13cW11R19GRnBRWU4zclpIbEtYR21hdm1CanYwVl8wVGpOU1VhdkdoZmlBMkxyVk1aejk1SWpYYVVlbG1HaGlUeHZFbUFQRWcyRmdrN2dYUUd4ZlZUWm12N0xyeThIT0Y3V0xnSGIxeVIwLTRGbWE1UHB2T1ZvTE90a0ItblFrbjJzUlJDWld0MGJ5bHUyTjBOOWY5MFRNU1JiV3FkRExVQWtmekhWbm5tTXpmV18wbUVyeUJHdnBzTnFSU3dpWnh3VE1uWktqLWo5NkNCQzFDMA?oc=5"
         }
       ],
       "keywords": [
-        "엔비디아",
-        "RTX 시리즈",
-        "DLSS",
-        "INT8",
-        "그래픽카드"
+        "GTA6",
+        "RTX5090",
+        "레이트레이싱",
+        "4K",
+        "비공식이식판"
       ],
-      "image_url": "https://picsum.photos/seed/news-20261205-013/600/400"
+      "image_url": "https://picsum.photos/seed/news-20261206-010/600/400"
     },
     {
-      "id": "news-20261205-014",
-      "headline": "12월 둘째 주 전국 9천666가구 분양…세종·용인 등 대단지 청약 접수",
+      "id": "news-20261206-011",
+      "headline": "증안펀드·반도체 반등으로 5,200선 회복한 코스피, 오픈AI 수익성 악재에 급등락",
       "category": "경제",
       "categories": [
         "경제",
-        "비즈니스"
+        "IT/과학"
       ],
       "summary": {
-        "overview": "12월 둘째 주 전국 12개 단지에서 총 9천666가구의 청약 접수가 진행됩니다. 이번 공급 물량은 아파트를 비롯해 오피스텔, 공공분양주택, 청년안심주택 등을 두루 포함합니다.\n\n지방에서는 2천191가구 규모의 세종스마트시티 엘 수자인을 포함해 부산 일광 THE S(1천968가구), 경북도청 푸르지오 퍼스티온(1천165가구) 등 1천가구 이상의 대단지 분양이 잇따릅니다. 세종스마트시티 엘 수자인은 배송·순찰 로봇과 스마트 주차 등 첨단 서비스가 적용되는 국가시범도시 선도지구 단지입니다.\n\n수도권에서는 SK하이닉스가 조성 중인 용인 반도체클러스터 일반산업단지 내 동일하이빌 파크밸리 2단지(661가구)가 분양가상한제를 적용받아 1순위 청약을 받습니다. 인천 청라 아크원 푸르지오와 경기 하남 호반써밋 에디션 위례 등 주요 지역의 오피스텔 청약도 순차적으로 진행될 예정입니다."
+        "overview": "국내 증시가 글로벌 AI·반도체주 과락 인식과 증권시장안정펀드 가동 기대감에 힘입어 6거래일 연속 상승세를 타며 코스피 5,200선 대를 회복했습니다. 정부의 시장 안정화 의지가 확인되면서 추가 급락 우려가 완화됐고, 외국인 투자자들은 삼성전자와 SK하이닉스를 중심으로 4조 6천억 원 넘게 순매수했습니다.\n\n그러나 주 후반 미국 오픈AI가 최신 모델의 부진으로 4분기 매출 목표 달성에 난항을 겪고 있다는 소식이 전달되며 시장 심리가 다시 위축됐습니다. 이 여파로 외국인을 중심으로 투매가 발생해 코스피는 장 막판 5% 넘게 급락하며 주중 상승분의 일부를 반납했습니다.\n\n증권가에서는 6거래일 연속 급반등에 따른 차익실현 매물과 미 연방공개시장위원회(FOMC) 회의를 앞둔 경계심리가 복합적으로 작용한 결과로 보고 있습니다. 전문가들은 오픈AI 수익성과 엔비디아 규제 관련 불확실성은 남아있지만, 반도체 실질 수요와 장기 이익 전망 자체가 훼손된 것은 아니라고 분석했습니다."
       },
       "publishers": [
         {
           "name": "연합뉴스",
-          "title": "[부동산캘린더] 내주 세종스마트시티 엘 수자인 등 9천666가구 분양",
-          "url": "https://www.yna.co.kr/view/AKR20261204140400003"
+          "title": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'…코스피 향배는",
+          "url": "https://www.yna.co.kr/view/AKR20261205028400008"
         }
       ],
       "keywords": [
-        "부동산분양",
-        "청약일정",
-        "세종스마트시티",
-        "용인반도체클러스터",
-        "오피스텔"
+        "코스피",
+        "오픈AI",
+        "증권시장안정펀드",
+        "반도체",
+        "외국인순매수"
       ],
-      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204140400003_02_i_P2.jpg"
+      "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120413180001300_P2.jpg"
     },
     {
-      "id": "news-20261205-015",
-      "headline": "증시 급락·금리 인상에 벤처투자 냉각…1000억 이상 대형 투자 자취 감춰",
+      "id": "news-20261206-012",
+      "headline": "이상기후에 짓눌린 농수산업…가을비·고수온에 농작물 피해와 어획량 급감",
+      "category": "경제",
+      "categories": [
+        "경제"
+      ],
+      "summary": {
+        "overview": "올가을 잦은 비와 수온 상승 등 기후변화 여파로 농작물 파종과 수확이 지연되고 해양 어종이 변하는 등 농수산업 현장의 피해가 누적되고 있습니다. 10월 전국 강수량이 평년의 1.7배를 기록하면서 논콩 수확과 맥류 파종이 차질을 빚었고, 밭작물 수발아와 감귤 수부증 등 채소와 과일의 생육 장해로 이어져 농산물 가격을 밀어 올렸습니다.\n\n기상 재해가 빈번해지면서 농작물재해보험금 지급 규모가 급증한 가운데, 강한 엘니뇨 영향으로 따뜻한 겨울 이후 찾아올 갑작스러운 한파나 봄철 저온 피해 등 추가 농가 타격이 우려됩니다.\n\n해양 생태계 역시 수온 상승으로 서식 환경이 변하면서 연근해 오징어 어획량이 과거 대비 10분의 1 수준으로 줄었습니다. 명태와 도루묵 같은 냉수성 어종 어획량은 급감한 반면 방어와 삼치 등 난류성 어종 어장이 북상하는 등 어장 지도가 바뀌고 있으며, 고수온에 노출된 양식장 어류 폐사도 끊이지 않고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "비에 썩은 귤·줄어든 오징어…농수산업 덮친 이상기후",
+          "url": "https://www.yna.co.kr/view/AKR20261205026700030"
+        }
+      ],
+      "keywords": [
+        "이상기후",
+        "농수산업",
+        "농작물 피해",
+        "수온 상승",
+        "어획량 감소"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113019070001300_P2.jpg"
+    },
+    {
+      "id": "news-20261206-013",
+      "headline": "내년 서울 아파트 전세 갱신 만기 3만4천건…신규 보증금과 격차 1.7억원 육박",
+      "category": "경제",
+      "categories": [
+        "경제"
+      ],
+      "summary": {
+        "overview": "서울 아파트 전세 시장에서 계약갱신요구권을 행사했던 전세계약 3만 4천여 건이 내년에 만기를 맞이합니다. 갱신 당시 보증금과 최근 체결되는 신규 전세 보증금을 비교한 결과, 중앙값 기준으로 보증금 격차가 1억 7,250만 원에 달하는 것으로 나타났습니다.\n\n조사 대상 계약의 96.5%에서 신규 보증금이 갱신 보증금보다 높았으며, 송파구 헬리오시티 등 일부 대단지에서는 격차가 4억 원 이상 벌어진 사례도 확인됐습니다. 세입자가 갱신요구권을 이미 사용한 만큼, 만기 후 재계약 시 대폭 상승한 보증금을 감당하지 못해 다른 지역이나 저렴한 주택으로 이동해야 하는 상황이 늘어날 것으로 보입니다.\n\n올해 서울 아파트 전세가격지수 누적 상승률은 9.68%로 지난해 같은 기간 상승률을 크게 웃돌고 있습니다. 여기에 주요 단지의 재건축 이주 수요와 내년도 신규 입주 물량 부족이 더해지면서 전월세 시장의 매물 가뭄과 가격 상승 압력은 한층 심화할 전망입니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "서울 아파트 전세 갱신분 3만4천건 내년 만기…보증금 1.7억↑",
+          "url": "https://www.yna.co.kr/view/AKR20261205037600003"
+        }
+      ],
+      "keywords": [
+        "전세 보증금",
+        "계약갱신요구권",
+        "서울 아파트",
+        "전세난",
+        "주거비 부담"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/10/20/PYH2026102011700001300_P2.jpg"
+    },
+    {
+      "id": "news-20261206-014",
+      "headline": "AI 메모리 반도체 급등발 '칩플레이션' 여파…IT기기·내구재 물가 17년 만에 최대 상승",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "IT/과학"
+      ],
+      "summary": {
+        "overview": "인공지능(AI) 투자 확대로 메모리 반도체 가격이 오르면서 완제품 가격까지 끌어올리는 '칩플레이션' 현상이 가시화되고 있습니다. 컴퓨터와 태블릿PC 등 주요 IT 기기 가격이 폭등함에 따라 지난달 내구재 물가는 17년 2개월 만에 가장 큰 폭으로 상승했습니다.\n\n국가데이터처 수치에 따르면 지난달 컴퓨터 물가는 전년 대비 25.1% 올라 내구재 품목 중 가장 높은 상승률을 기록했습니다. 태블릿PC 등 휴대용 멀티기기 역시 24.3% 올랐으며 휴대전화기도 10.8%의 높은 상승세를 보였습니다. 글로벌 AI 서버 및 데이터센터 수요가 범용 메모리 반도체 공급을 흡수하면서 완제품 제조업체의 원가 부담이 커진 탓입니다.\n\n이 같은 고물가 흐름은 가전제품, 식탁·소파 등 가구, 전기차로까지 확산하는 양상입니다. 전문가들은 내구재 가격 부담이 가계의 소비 여력을 제약해 내수 침체와 민간 소비 감소로 이어질 수 있다고 경고하고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "칩플레이션 직격탄…컴퓨터 물가 25.1%↑·태블릿PC 등 24.3%↑",
+          "url": "https://www.yna.co.kr/view/AKR20261204174400002"
+        }
+      ],
+      "keywords": [
+        "칩플레이션",
+        "내구재 물가",
+        "컴퓨터 물가",
+        "메모리 반도체",
+        "민간 소비"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/04/09/PYH2026040914520001300_P2.jpg"
+    },
+    {
+      "id": "news-20261206-015",
+      "headline": "5대 은행 중 2곳 연간 가계대출 목표 초과…연말 대출 조이기 기조 지속",
       "category": "경제",
       "categories": [
         "경제",
         "비즈니스"
       ],
       "summary": {
-        "overview": "증시 급락과 금리 인상 여파로 비상장 스타트업에 대한 투자 심리가 급격히 위축되고 있습니다. 지난달 벤처 투자 규모는 3,827억 원에 그치며 1년 만에 최저 수준으로 떨어졌습니다.\n\n특히 1,000억 원 이상의 대형 투자가 사실상 자취를 감추면서 벤처업계 전반으로 자금 가뭄이 확산하는 양상입니다. 이와 함께 기업공개(IPO)를 철회하는 기업이 늘어나면서 벤처캐피털(VC)의 투자금 회수 지연에 대한 우려도 한층 깊어지고 있습니다.\n\n다만 무신사를 비롯한 대형 스타트업들이 내년 상장을 모색하고 있어 향후 시장 분위기가 전환될지 관심이 쏠립니다."
+        "overview": "연말을 앞두고 5대 시중은행 중 2곳의 가계대출 증가액이 금융당국의 연간 관리 목표치를 이미 크게 넘어섰습니다. 5대 은행 전체 기준으로는 약 1조 4천억 원의 추가 대출 여력이 남아 있지만, 은행권 전반은 대출 조이기 기조를 고수하고 있습니다. 내년도 대출 한도 산정 시 받을 수 있는 불이익을 방지하고 연말 대출 쏠림 현상에 대비하기 위한 조치입니다.\n\n앞서 금융당국은 지난 8월 실수요자 중심의 집단대출을 총량 규제 대상에서 제외하며 은행별 가계대출 연간 증가 목표치를 조정했습니다. 규제 개편 이후 집단대출을 제외한 5대 은행의 총량 관리 대상 대출 증가액은 5조 7천25억 원으로, 연간 목표치인 7조 1천100억 원에는 미달한 상태입니다. 부동산 거래 감소와 주식시장 열기 둔화로 전반적인 가계대출 증가세는 주춤해진 양상입니다.\n\n그러나 일부 은행의 경우 연간 목표치를 적게는 2천600억 원에서 많게는 7천억 원 이상 초과해 비상이 걸렸습니다. 한도를 맞추지 못할 경우 내년 대출 영업에 제약을 받게 되는 만큼 해당 은행들은 추가적인 가계대출 감축 방안을 다각도로 검토하고 있습니다. 아울러 연말 마이너스통장 인출이나 입주 예정 아파트의 주택담보대출 실행 등 변수가 남아 있어 주요 은행들의 대출 한도 제한 조치는 당분간 이어질 전망입니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "5대 은행 중 2곳 가계대출 연간 목표 초과…대출 조이기 지속",
+          "url": "https://www.yna.co.kr/view/AKR20261205043400002"
+        }
+      ],
+      "keywords": [
+        "가계대출",
+        "시중은행",
+        "총량규제",
+        "주택담보대출",
+        "금융당국"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/10/30/PYH2026103008430001300_P2.jpg"
+    },
+    {
+      "id": "news-20261206-016",
+      "headline": "유통 병목 해소 나선 고려대 휴학생…유럽 K뷰티 플랫폼 ‘로코코’ 창업",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "글로벌",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "고려대학교 통계학과 재학생 김민희 씨가 유럽 시장 내 K뷰티 유통 구조를 개선하기 위해 뷰티 플랫폼 '로코코'를 창업했습니다. 졸업을 앞두고 휴학을 결정한 김 대표는 현지 유통 병목 현상이 한국 화장품 브랜드의 경쟁력을 저해하고 있다고 판단했습니다.\n\n유럽 현지 매장 구석에 진열된 K뷰티 제품들이 저가 상품으로 전락할 위험이 있다는 문제의식에서 출발하여, 체계적인 현지 유통망 구축에 힘쓰고 있습니다. 로코코는 유럽 현지 유통 체계를 효율화하여 국내 우수 뷰티 브랜드의 해외 진출을 지원하는 전략을 펼치고 있습니다."
       },
       "publishers": [
         {
           "name": "매일경제",
-          "title": "돈은 거짓말 안합니다…‘1000억이상 투자’ 씨가 말랐다는 벤처업계",
-          "url": "https://www.mk.co.kr/news/business/12226722"
+          "title": "명문대 졸업 앞두고 휴학한 딸…‘정주영 정신’ 외치며 유럽행 비행기 탔다",
+          "url": "https://www.mk.co.kr/news/business/12226962"
         }
       ],
       "keywords": [
-        "벤처투자",
-        "스타트업",
-        "IPO철회",
-        "벤처캐피털",
-        "투자심리냉각"
+        "K뷰티",
+        "로코코",
+        "김민희",
+        "유럽 유통",
+        "청년 창업"
       ],
-      "image_url": "https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20261204.ae8cab6d635342dda55f9648879f1c2e_R.jpg"
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/06/news-p.v1.20261204.c894a4c24a6c41488a9df529b8adfef2_R.png"
     },
     {
-      "id": "news-20261205-016",
-      "headline": "미국 의회, 2042년까지 중국 자동차 수입·현지 생산 전면 금지 입법 추진",
+      "id": "news-20261206-017",
+      "headline": "글로벌 가격 경쟁 심화 속 정부가 국산 전기차 지원에 나서는 이유",
       "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "한국 경제를 이끌어온 자동차 산업이 최근 글로벌 시장의 거센 도전에 직면했습니다. 해외 완성차 업체들이 가격 경쟁력을 앞세워 공격적으로 시장을 확장하면서 국내 자동차 업계의 부담이 가중되는 실정입니다.\n\n정부는 이에 대응해 세금 혜택과 구매 보조금, 신규 제도 마련 등 다각적인 지원 정책을 추진 중입니다. 이러한 지원은 단순히 특정 기업을 돕는 차원을 넘어, 국가 핵심 산업의 기술 주도권을 지키고 부품 공급망과 고용 시장을 보호하려는 조치입니다.\n\n미래 모빌리티 시장의 주도권 다툼이 치열해지는 상황에서 국산 전기차의 자생력을 키우기 위한 정책적 뒷받침이 당분간 지속될 것으로 보입니다."
+      },
+      "publishers": [
+        {
+          "name": "매일경제",
+          "title": "세금 혜택에 보조금·신규제도까지...국산 전기차를 왜 지원하는 거죠? [뉴스 쉽게보기]",
+          "url": "https://www.mk.co.kr/news/economy/12226147"
+        }
+      ],
+      "keywords": [
+        "전기차",
+        "자동차산업",
+        "보조금",
+        "세금혜택",
+        "산업정책"
+      ],
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/04/news-p.v1.20261204.2144d779bf214fa4972d2adba763ad99_R.png"
+    },
+    {
+      "id": "news-20261206-018",
+      "headline": "냄새 민감도와 정치적 성향의 상관관계를 조명한 신간 '후각, 그 기묘한 초능력'",
+      "category": "IT/과학",
+      "categories": [
+        "경제",
+        "IT/과학"
+      ],
+      "summary": {
+        "overview": "스웨덴 스톡홀름대학교 심리학 연구진의 흥미로운 연구 결과를 담은 신간 '후각, 그 기묘한 초능력'이 출간되었습니다. 이 책은 인간의 후각과 심리 상태, 정치적 성향 사이의 은밀한 연결고리를 조명합니다.\n\n책에 따르면 혐오스러운 냄새에 예민하게 반응하고 쉽게 거부감을 느끼는 사람일수록 보수적인 정치 성향을 띨 확률이 높습니다. 연구진은 신체적 감염 위험으로부터 자신을 보호하려는 생체 방어 기전이 사회적 신념 형성에도 깊게 관여한다는 분석을 내놓습니다.\n\n수르스트뢰밍과 같은 극단적인 악취 음식 사례를 포함해, 후각이 단순히 냄새를 맡는 감각을 넘어 인간의 판단과 행동 양식을 결정짓는 강력한 기전임을 밝혀냅니다. 후각 심리학의 관점에서 인간 본성을 다각도로 탐구한 내용이 눈길을 끕니다."
+      },
+      "publishers": [
+        {
+          "name": "매일경제",
+          "title": "“지하철 시큼한 암내 못견디겠네요”…이런 사람일수록 우파랍니다 [Book]",
+          "url": "https://www.mk.co.kr/news/culture/12226961"
+        }
+      ],
+      "keywords": [
+        "후각",
+        "심리학",
+        "정치성향",
+        "신간",
+        "수르스트뢰밍"
+      ],
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/06/news-p.v1.20261204.b0791b06cceb4a76a0758eb53c006df6_R.png"
+    },
+    {
+      "id": "news-20261206-019",
+      "headline": "신간 '북극해 그레이트 게임', 강대국 북극 패권 다툼 속 한국의 전략적 가치 조명",
+      "category": "글로벌",
       "categories": [
         "경제",
         "글로벌"
       ],
       "summary": {
-        "overview": "미국 의회가 최소 2042년까지 중국 자동차의 미국 시장 진입을 원천 봉쇄하는 강력한 법안을 추진합니다.\n\n이번 입법안은 중국산 자동차의 단순 수입 규제에 그치지 않고, 미국 내 현지 공장 설립을 통한 생산과 판매까지 전면 금지하는 내용을 담고 있습니다. 세계 시장을 빠르게 점유해 나가는 중국 자동차 제조사들을 견제하고 자국 자동차 산업 및 공급망 안보를 보호하려는 조치입니다.\n\n해당 법안이 최종 통과될 경우 글로벌 완충 지대로서의 북미 자동차 시장 구조는 물론, 전기차를 포함한 글로벌 자동차 산업 전반의 공급망 재편이 한층 가속화될 전망입니다."
+        "overview": "지도를 바라보는 관점을 바꾸면 세계를 둘러싼 패권 다툼의 새로운 축이 드러납니다. 신간 ‘북극해 그레이트 게임’은 북극점을 중심으로 세계지도를 새로 그리며 지구촌 안보와 경제의 주도권이 북극해로 이동하는 현상을 깊이 있게 조명합니다. 미국, 러시아, 중국을 비롯한 주요 강대국들은 이미 북극해의 풍부한 자원과 단축된 해상 항로를 확보하기 위해 치열한 물밑 경쟁을 벌이고 있습니다.\n\n이 책은 강대국들의 거대한 야망 속에서 한국이 가진 기술적 강점과 전략적 중요성에 집중합니다. 극지 운항에 필수적인 쇄빙선 건조 능력과 해양 플랜트 기술 분야에서 한국 조선업은 독보적인 우위를 점하고 있습니다. 강대국들이 북극해 진출 목표를 실현하기 위해서는 한국과의 기술 협력이 필수적임을 책은 분명히 지적합니다.\n\n북극해 개척은 단순한 지역 개발을 넘어 미래 글로벌 공급망과 에너지 지형을 뒤흔들 핵심 변수로 떠올랐습니다. 신간은 기후 변화가 가져온 세계 질서의 재편 과정에서 한국이 나아가야 할 정교한 전략적 방향과 해양 비전을 제시합니다."
       },
       "publishers": [
         {
           "name": "매일경제",
-          "title": "“중국차, 우리땅에선 수입도 생산도 마라”…美, 2042년까지 원천봉쇄",
-          "url": "https://www.mk.co.kr/news/world/12226719"
+          "title": "트럼프·푸틴·시진핑 노리는 ‘이곳’…한국 도움 없이는 꿈도 못꾼다 [Book]",
+          "url": "https://www.mk.co.kr/news/culture/12226960"
         }
       ],
       "keywords": [
-        "미국 의회",
-        "중국 자동차",
-        "수입 금지",
-        "현지 생산 금지",
-        "자동차 산업"
+        "북극해 그레이트 게임",
+        "북극해 패권",
+        "지정학",
+        "조선 기술",
+        "신간"
       ],
-      "image_url": "https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20261204.0c0ff3d8c632474abe7bdaf84693db64_R.png"
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/06/news-p.v1.20261204.b3325de75d154b1eada92aecc3819727_R.png"
     },
     {
-      "id": "news-20261205-017",
-      "headline": "홈서비스 플랫폼 '미소', 피지컬 AI 데이터 신사업 진출… 글로벌 기업과 협업 물꼬",
+      "id": "news-20261206-020",
+      "headline": "개인화된 스마트폰 시대, 인터넷 밈으로 소속감 찾는 현대인들",
       "category": "비즈니스",
       "categories": [
         "경제",
@@ -498,103 +574,23 @@
         "IT/과학"
       ],
       "summary": {
-        "overview": "가사 및 종합 홈서비스 플랫폼 '미소'가 청소, 요리, 목공 등 현장 서비스 데이터를 활용해 AI 데이터 시장에 진출했습니다. 미소의 빅터칭 대표는 1,000여 가지가 넘는 서비스 현장에서 축적한 영상과 행동 데이터를 기반으로 글로벌 기업들과 협업을 논의 중이라고 밝혔습니다.\n\n특히 실제 물리적 환경에서 작동하는 '피지컬 AI' 기술이 부상하면서 해외 기업들의 데이터 구매 요청이 늘고 있습니다. 로봇이나 AI가 가사 노동을 학습하려면 화장실 청소와 같은 세부적인 실제 현장 영상 데이터가 필수적이기 때문입니다.\n\n미소는 그동안 구축한 방대한 서비스 네트워크를 바탕으로 데이터 분야를 차세대 성장 동력으로 삼고 있습니다. 단순 중개 서비스를 넘어 미래 AI 산업의 핵심 데이터 공급처로 사업 영역을 넓혀가는 모습입니다."
+        "overview": "스마트폰과 인공지능 기술의 발전으로 개인 맞춤형 콘텐츠 소비가 일상화되면서 현대인들은 저마다 파편화된 세계에 거주하고 있습니다. 취향과 관심사가 철저하게 개인화된 환경 속에서 사람들은 역설적으로 타인과의 연결과 소속감을 더욱 갈망합니다.\n\n이러한 상황에서 인터넷 '밈(Meme)'은 파편화된 개인들을 하나로 묶어주는 새로운 소통 매개체로 작동합니다. 나이나 계층을 넘어 밈을 공유하고 유희하는 과정에서 현대인들은 가상 공간 내 연대감을 확인하고 집단에 속해 있다는 안도감을 얻습니다.\n\n해당 도서는 밈이 단순한 유행이나 오락거리를 넘어, 디지털 시대에 파편화된 개인들이 타인과 교류하고 소속감을 확인하는 핵심 문화 도구로 자리 잡았음을 깊이 있게 분석합니다."
       },
       "publishers": [
         {
           "name": "매일경제",
-          "title": "“화장실 청소영상 제발 파세요”…미국기업이 한국 가사업체 구애한 까닭",
-          "url": "https://www.mk.co.kr/news/business/12226717"
+          "title": "“나이먹고 인터넷 밈 심취한 동료, 왜 이러죠?”...소속감 느끼는 현대인 [Book]",
+          "url": "https://www.mk.co.kr/news/culture/12226959"
         }
       ],
       "keywords": [
-        "미소",
-        "피지컬AI",
-        "빅터칭",
-        "홈서비스",
-        "AI데이터"
+        "인터넷 밈",
+        "개인화",
+        "소속감",
+        "디지털 문화",
+        "소통"
       ],
-      "image_url": "https://pimg.mk.co.kr/news/cms/202612/05/news-p.v1.20261110.5581a92ef03f4cd6ab44e4240e3a867f_R.jpg"
-    },
-    {
-      "id": "news-20261205-018",
-      "headline": "사법부, 부당한 법관 탄핵 추진에 강력 반발하며 대응 수위 고조",
-      "category": "경제",
-      "categories": [
-        "경제"
-      ],
-      "summary": {
-        "overview": "정치권의 법관 탄핵 추진을 두고 사법부 내부의 반발 기류가 급속도로 확산하고 있습니다. 사법부 구성원들은 부당한 탄핵 시도가 사법권의 독립과 법치주의를 심각하게 훼손한다며 단호한 반대 의사를 명확히 드러냈습니다.\n\n이번 반발은 일선 판사들을 중심으로 전국 각 법원으로 빠르게 퍼져나가는 양상입니다. 법관들은 사법부의 중립성을 지키기 위해 집단적인 대응 목소리를 내며 강력한 항의 기조를 이어가고 있습니다.\n\n법조계 내외에서는 정치적 의도가 개입된 탄핵 추진이 헌정 질서와 사법부 신뢰를 무너뜨릴 수 있다는 우려를 표명하고 있습니다. 사법부의 단호한 입장에 따라 정치권과 사법부 간의 정면 충돌 양상은 한층 더 심화할 것으로 보입니다."
-      },
-      "publishers": [
-        {
-          "name": "MBC 뉴스",
-          "title": "\"부당한 탄핵 단호히 반대\"‥사법부 반발 확산",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DdTg5M29Pekg5akVzSVVNNHl3alNzUzFEWjh0WXU1SUJpVlR2SXJvTmJiMkhDS1poaUthLWdkNDRQel9yTWZDSDczWkxNcG5pZVdQbkdadElsWGEwR1RvbkZta0xhaEZ0NTQ4N3BDZUNycmlDRklHVNIBeEFVX3lxTFA1a1BfeVRQaHMyLW5NNlphWGt4RHRUVVdBRDN1UnpxTDBrTjhjemNSblRHTzdLWGhuZGl3TkpLbU9ERmlzajR6NUl6S0hFcS1TTGU5VkxRUVlRM3Z3VUFINHdlNFRZSkc1anJzSFZUcGktR2Jqc20xSw?oc=5"
-        }
-      ],
-      "keywords": [
-        "사법부",
-        "탄핵 반대",
-        "사법 독립",
-        "법관 반발"
-      ],
-      "image_url": "https://picsum.photos/seed/news-20261205-018/600/400"
-    },
-    {
-      "id": "news-20261205-019",
-      "headline": "중국 연계 해커들, AI 도구 활용해 미 CIA·FBI 전산망 잇따라 침투",
-      "category": "글로벌",
-      "categories": [
-        "글로벌",
-        "IT/과학"
-      ],
-      "summary": {
-        "overview": "중국과 연계된 해커들이 인공지능(AI) 기술을 활용해 미국 중앙정보국(CIA)과 연방수사국(FBI) 등 미 정부기관 전산망을 공격한 정황이 포착됐습니다. 미 일간 뉴욕타임스는 당국자들을 인용해 최근 CIA의 공개 자료 분석 네트워크와 FBI 국가범죄정보센터(NCIC), 미 농무부 전산망 등이 해킹 피해를 입었으며, 중국 연계 해커들의 소행일 가능성이 크다고 보도했습니다.\n\n이번 공격에는 지난여름 중국인 엔지니어가 공개한 AI 기반 해킹 도구 '아르텍스(Artex)'가 활용된 것으로 추정됩니다. 본래 사이버 방어를 목적으로 개발된 이 도구가 공격용으로 악용되면서, 미 사이버보안·인프라보안국(CISA)은 AI 해킹 기술로 인해 전산망 침투 속도와 규모가 이전보다 크게 확대되고 있다고 경고했습니다.\n\n이 밖에도 미국 대학입학자격시험 주관기관인 칼리지보드와 캐나다 정부 전산망 역시 AI를 활용한 것으로 보이는 사이버 공격을 받았습니다. 한편 주미 중국대사관은 성명을 통해 정치적 목적을 띤 허위정보 유포라며 관련 의혹을 전면 부인했습니다."
-      },
-      "publishers": [
-        {
-          "name": "연합뉴스",
-          "title": "\"中 연계 해커들, AI 활용해 美 CIA·FBI 등 잇따라 해킹\"< NYT>",
-          "url": "https://www.yna.co.kr/view/AKR20261205008100072"
-        }
-      ],
-      "keywords": [
-        "AI 해킹",
-        "중국 해커",
-        "CIA",
-        "FBI",
-        "아르텍스"
-      ],
-      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/05/AKR20261205008100072_01_i_P2.jpg"
-    },
-    {
-      "id": "news-20261205-020",
-      "headline": "엔비디아 스캔들 여파…공화당 '반트럼프' 전선 확대에 레임덕 가속",
-      "category": "글로벌",
-      "categories": [
-        "글로벌",
-        "IT/과학",
-        "비즈니스"
-      ],
-      "summary": {
-        "overview": "도널드 트럼프 미국 대통령에게 동조하던 공화당 의원들이 젠슨 황 엔비디아 최고경영자(CEO) 스캔들을 계기로 돌아서고 있습니다. 중간선거 참패 이후 트럼프 대통령의 레임덕 우려가 제기된 상황에서, 젠슨 황의 국가안보 위험 의혹이 당내 분열을 더욱 빠르게 부추기는 양상입니다. 트럼프 대통령은 젠슨 황의 혐의를 축소하며 경영 복귀를 도왔지만, 공화당 의원들은 의회 청문회에서 최첨단 AI 칩의 중국 유출 방치 의혹을 거세게 비난했습니다.\n\n특히 트럼프의 최측근인 팀 스콧 상원 은행위원장이 하워드 러트닉 상무장관에 대한 소환장 발부 안건을 만장일치로 가결하며 대통령과 정면으로 충돌했습니다. 공화당의 반발은 엔비디아 사안을 넘어 3,500억 달러 규모의 국방 예산 증액 요구 거부와 캐나다 관세 정책 무효화 추진으로까지 확장하고 있습니다. 현지 매체들은 트럼프 행정부가 민간 기업의 이익을 위해 안보를 위태롭게 한 정황이 드러날 경우 탄핵소추 절차까지 거론될 수 있다고 평가했습니다."
-      },
-      "publishers": [
-        {
-          "name": "연합뉴스",
-          "title": "젠슨황 스캔들로 트럼프에 반기 높이는 공화…가속하는 레임덕",
-          "url": "https://www.yna.co.kr/view/AKR20261205007200071"
-        }
-      ],
-      "keywords": [
-        "도널드 트럼프",
-        "젠슨 황",
-        "엔비디아",
-        "레임덕",
-        "공화당"
-      ],
-      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/05/AKR20261205007200071_01_i_P2.jpg"
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/06/news-p.v1.20261204.6ca828f547d74a9b91352ce88f96e283_R.png"
     }
   ]
 }
