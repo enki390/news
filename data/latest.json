@@ -1,146 +1,190 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T06:22:37.540331+09:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T07:20:34.922197+09:00",
   "total_count": 20,
   "news_items": [
     {
-      "id": "news-20261206-001",
-      "headline": "영국 MI6 국장, 인공지능 악용 위험 경고…광범위한 사이버 혼란 대비 촉구",
+      "id": "news-20261207-001",
+      "headline": "사우디 수도 랜드마크 파이살리아 타워, 후티 반군 드론 공격으로 피격",
       "category": "글로벌",
       "categories": [
         "경제",
-        "글로벌",
-        "비즈니스",
-        "IT/과학"
+        "글로벌"
       ],
       "summary": {
-        "overview": "영국 해외정보국(MI6) 수장이 인공지능(AI) 기술의 악용 가능성과 이에 따른 사이버 안보 위협을 공식 경고했습니다. AI 기술이 빠르게 진화하면서 이를 악용한 공격 위험이 현실화하고 있다는 분석입니다.\n\n정보당국은 향후 광범위한 사이버 혼란이 발생할 수 있다고 지적하며 선제적인 대비책 마련을 촉구했습니다. 적대 국가나 비국가 주체들이 AI를 활용해 교란 작전을 펼칠 수 있다는 점에 우려를 표했습니다.\n\n이에 따라 국제 사회와 안보 기관들이 협력해 AI 기술 오남용을 막고 방어 체계를 조속히 구축해야 한다고 강조했습니다."
+        "overview": "사우디아라비아 수도 리야드의 상징적인 랜드마크인 알 파이살리아 타워가 예멘 후티 반군이 날려 보낸 드론 공격을 받았습니다.\n\n이번 공격은 사우디아라비아의 도심 핵심 상업지구와 주요 기반 시설을 겨냥한 후티 반군의 무인기 습격의 일환으로 파악됩니다.\n\n알 파이살리아 타워는 리야드 중심가에 위치한 대형 복합 건축물로, 주요 금융 기관과 상업 시설이 집중되어 있어 이번 피격에 따른 파장이 커지고 있습니다.\n\n사우디 방위 당국은 즉각 현장 수습 및 경계 태세를 강화했으며, 추가적인 무인기 도발 가능성에 대비해 방공망을 점검하고 있습니다.\n\n중동 지역 내 군사적 충돌 우려가 재차 고조됨에 따라, 향후 국제 유가 변동과 물류 안전성 등 글로벌 경제 시장에도 불안감이 확산하고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "MBC 뉴스",
+          "title": "사우디 수도 랜드마크 파이살리아 타워, 후티 드론에 피격",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UM0FXWExhNlk5Vno4OEZfUGpybXNOSk5lTWkyOFM5UGQ1OHU0MTliRUVVVVhhY1BNSnh0YTlvX1ZOZklkUktvWG5JOUIzbUNGVlNKWDYxTzZvcWx1ejQ1dHVUdm02djhhR181Z3M1dmg3V3BD0gF0QVVfeXFMT1lqWGpYV0ktcHFrTjVrb2NLLS1SUDhHcWhBUUl6RUpFZHJBN0pBZjdjYlJMeE1zbVd1OC1zdm1qV2xoT0Ytc0NGa3JTalNsTzBPOUdrNDl5ZkhJZURrN3JDUlUwWmloVDJNQ25ST2UwdEVBSms?oc=5"
+        },
+        {
+          "name": "YTN",
+          "title": "사우디 수도 초고층빌딩 드론 피격...\"큰 폭발\"",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtYnNVVWU3R0RES1g5R1RUcXhKaVJsNElLb2ZFdDYzdURLY3pnNkdFaHdvLTJJVGppLWxLNzdRU0oxTmFqSGZRNkdiaHBWYmhCUklEMFVlNVJXZU5DT3c?oc=5"
+        },
+        {
+          "name": "YTN",
+          "title": "후티, 사우디 수도 초고층빌딩 공격...\"부상자 없어\"",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wQXBYN0tWMUE4UERfZ1NMUjlUSEhFSFJwVTlkd0tpZEZHa2J0anFJbFVicjJkam9TS080V3M2ODl3UzVsX3ItdDNiRWZqY1dkNjhJRk1OdUxaMlVDTkE?oc=5"
+        }
+      ],
+      "keywords": [
+        "사우디아라비아",
+        "후티 반군",
+        "드론 피격",
+        "알 파이살리아 타워",
+        "중동 긴장"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261207-001/600/400"
+    },
+    {
+      "id": "news-20261207-002",
+      "headline": "빅터 차 \"북한, 중·러에 대한 불신으로 트럼프와 정상회담 나설 가능성 있어\"",
+      "category": "글로벌",
+      "categories": [
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "빅터 차 미국 전략국제문제연구소(CSIS) 한국석좌는 북한이 중국 및 러시아와의 관계에서 갖는 뿌리 깊은 불신을 해소하기 위해 도널드 트럼프 미국 대통령 당선인과의 대화에 나설 가능성이 있다고 분석했습니다.\n\n북한이 최근 러시아와의 밀착을 강화하고 있으나 역사적으로 중·러 양국에 대한 경계심을 완전히 거두지 않은 상태입니다. 이러한 구조적 불신 속에서 미국과의 직접 협상을 통해 외교적 활로를 찾으려 할 수 있다는 관측이 나옵니다.\n\n트럼프 2기 행정부 출범을 앞두고 북미 간 정상 외교가 재개될지 관심이 쏠리는 가운데, 북한 지도부가 대미 협상 카드를 전략적으로 저울질하고 있다는 분석이 제기됩니다."
       },
       "publishers": [
         {
           "name": "KBS 뉴스",
-          "title": "영국 MI6 국장 “AI 악용될 위험 실재…광범위한 사이버 혼란 대비해야”",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MOXY0azRFdHBWZ2JtR3QzREJHQWtOeVVEdFY3WjI5OGpfUlNRc1h6MS1ORGJxTzhLYVRDM3BaZHh5NDRZX1pfQTB0ZmY1Nk9jSlVaY3luVXVfaU0?oc=5"
+          "title": "빅터차 “북한, 깊은 중·러 불신에 트럼프 회동 받을 수도”",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3OFRvaDdNeHlwcFJFQzB3QWlNMDVJVS1RNzk2MTB4UXRCZXBYWTk4dTZKWVBITFNBNkNuaGZDT05xUkpjeHdfSldWX0VGdmZBODNFSzcxaVFPdDA?oc=5"
         },
         {
           "name": "MBC 뉴스",
-          "title": "MI6 국장 \"AI 악용될 위험 실재‥광범위한 사이버 혼란 온다\"",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFd3VYTDFoSVBHSVVvbi1mTTJUcllIZWRSek5CcHotcktYXzBzTndkOC1leXhhVWY5UFRBTGh6b0NpQTlSUHF1RTJJSVFsYlZEaTZrLTlES2RGUGZ2aWJRTkRPM2FIaVBvczc3bDRfdEFfeUlP0gF0QVVfeXFMUFN3dFBIYjJ4LWNyLUw1ZFZiU3JfcTRrN1ZGU1RPT25mNlVLMHRfTTFKeXRTWVN0bGZ0bm1PbUR5bW54Q2FHUG5Uek5aOEZQdkxOUVpUcV9CcmtuT0RxdzRTMlhnc0NUUk5NSm9pbl8zbHREV3U?oc=5"
-        }
-      ],
-      "keywords": [
-        "영국 MI6",
-        "인공지능",
-        "사이버 안보",
-        "AI 악용",
-        "사이버 혼란"
-      ],
-      "image_url": "https://picsum.photos/seed/news-20261206-001/600/400"
-    },
-    {
-      "id": "news-20261206-002",
-      "headline": "65세 정년연장 추진 속 노동시장 양극화 우려… 영세 사업장 80%는 정년제 없어",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "비즈니스"
-      ],
-      "summary": {
-        "overview": "법정 정년을 65세로 단계적 연장하는 법안이 발의됐으나, 정년연장 혜택이 대기업과 공공부문에 집중되면서 노동시장 양극화가 심화할 것이라는 지적이 나옵니다. 고용노동부 조사 결과 300인 이상 사업장은 95.1%가 정년제를 운영하는 반면, 30인 미만 영세 사업장은 20.8%만 정년 규정을 두고 있어 5곳 중 4곳은 제도 혜택에서 소외된 구조입니다.\n\n노동조합 유무에 따른 편차도 뚜렷해 노조가 있는 사업장의 정년제 도입률은 95.8%에 달했지만 노조가 없는 사업장은 19.7%에 그쳤습니다. 과거 60세 정년 의무화 추진 때도 대기업과 공공부문 중심의 고용 안정 효과에 그쳤으며, 정년제 사각지대에 놓인 중소·영세 사업장 노동자들은 조기 퇴직 후 저임금 일자리로 내몰리며 고용 및 임금 격차가 더 벌어지는 부작용을 겪었습니다.\n\n당정이 청년 일자리 대책 협의에 빠르게 나선 것과 달리, 노동시장 이중구조 해소를 위한 논의는 법안 발의 이후에도 후속 과제로 미뤄진 상태입니다. 노동부는 향후 국회 법안 심사 과정에서 청년 고용 보호와 양극화 완화를 위한 부처 차원의 대안을 제시하며 입법 조율에 나설 방침입니다."
-      },
-      "publishers": [
-        {
-          "name": "연합뉴스",
-          "title": "정년연장 혜택도 양극화 우려…30인미만 사업장 79% 정년제 없어",
-          "url": "https://www.yna.co.kr/view/AKR20261204138700530"
+          "title": "빅터차 \"北, 깊은 중·러 불신에 트럼프 회동 제안 받을 수도\"",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DdWFucl9QckV2TFZXdk81NWhtTW80YWlTMmxySG1Famo4S2txeWlvQjRqcHh2MFdYSjZQa2h0R0xmeVNWQ2VYRmxvV2dkN2hSczhkcHRsRy1pMkJ2d3hSOVBEUzg3aUpKVDVmLVVqdEM3M3N10gF0QVVfeXFMUENVWUdjTW9qV3Rqb0x2bUdyeEFsWGVMS0JqcjhNdkJpa3puUHBOeU1OdDd6NUlVbWtjSW1qQm5uZjN1ZnVWdU9RZWthbmFBTEJrTk5Qb1Y5SUdnUElkdmJQaXdLX1JsQkR2eHo0VmxwcEVaemE?oc=5"
         },
         {
-          "name": "연합뉴스",
-          "title": "정년연장 2029년에 구직하는 30세 61만명…3년 늦추면 12만명↓",
-          "url": "https://www.yna.co.kr/view/AKR20261204146600003"
-        }
-      ],
-      "keywords": [
-        "정년연장",
-        "노동시장 양극화",
-        "영세 사업장",
-        "정년제",
-        "노동시장 이중구조"
-      ],
-      "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120209460001300_P2.jpg"
-    },
-    {
-      "id": "news-20261206-003",
-      "headline": "트럼프 연계 기업들, 민주당 주도 美 의회 조사 대비 '행정특권' 방어막 검토",
-      "category": "글로벌",
-      "categories": [
-        "경제",
-        "글로벌",
-        "비즈니스"
-      ],
-      "summary": {
-        "overview": "도널드 트럼프 미국 행정부와 밀접한 관계를 맺어온 주요 기업들이 내년 민주당 주도의 연방의회 조사에 대비해 '행정특권(executive privilege)'을 방어 수단으로 활용하는 방안을 모색하고 있습니다. 워싱턴포스트 등 외신에 따르면 일론 머스크 테슬라 최고경영자(CEO)나 트럼프 일가 연계 방산업체 등이 의회의 유착 및 이해충돌 조사 대상에 오를 가능성이 커지자, 행정부와의 접촉 내용을 비공개로 유지하기 위한 이례적인 법적 대응을 검토하는 상황입니다.\n\n행정특권은 본래 대통령과 참모 간의 민감한 대화를 의회나 법원에 공개하지 않을 권한입니다. 하지만 미 법무부가 지난 8월 대통령에게 비공개 조언을 제공한 민간 인사까지 적용 범위를 확대할 수 있다는 해석을 내놓으면서 기업 경영진도 활용 대상에 포함되었습니다. 트럼프 대통령 역시 행정명령을 통해 연방정부 계약업체들에 행정특권 대상 정보를 의회에 제공하지 말라고 지시하며 불응 시 계약 해지까지 경고했습니다.\n\n반면 민주당과 법률 전문가들은 민간 영역으로의 행정특권 확대가 법적 근거가 없다며 강하게 반발하고 있습니다. 기업들은 의회의 자료 제출 요구와 행정부의 비공개 지시 사이에서 진퇴양난에 빠졌으며, 행정특권 카드가 조사를 완전히 막지는 못하더라도 절차를 복잡하게 만들어 조사를 지연시키는 수단으로 쓰일 수 있다는 분석이 나옵니다."
-      },
-      "publishers": [
-        {
-          "name": "KBS 뉴스",
-          "title": "“‘트럼프와 밀접 관계’ 기업들, 의회 조사에 ‘행정특권’ 방패막이 검토”",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pYzZ3QWluMXJMYjNIY1hRODJNR25ucGczTzU0bUxUQ05fWVc3UmN5ZlRXUTJkRjFYN3BEX25XOTZTMnBveDV5TXQyMjFNWUdNbk4wOU5DRmdUWm5yMmhiMVpKdU9UdmtrSUU0YXB3?oc=5"
+          "name": "YTN",
+          "title": "빅터차 \"북, 깊은 중·러 불신에 트럼프 회동 제안 받을 수도\"",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PUThSamVueEZseEtNem5XcWlXbmxhZlIxNTBkek5CUHpOeGloemhZdi1MNHhWT19fZWJ6akh2aFVCOHloZldQal9qcHE5aWRiM0tRMHFBanlTSFBreUE?oc=5"
         },
         {
-          "name": "연합뉴스",
-          "title": "트럼프 연계 기업들, 美의회 조사에 '행정특권' 방패막이 검토",
-          "url": "https://www.yna.co.kr/view/AKR20261206001700071"
+          "name": "YTN",
+          "title": "백악관 새 대변인 \"트럼프, 북한과 팔씨름처럼 '대언론투사' 원해\"",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10Wk90V1FzbC1vYUhBMWc5ekxaNGUxbEw4LXl5Nnlfank0RnNOeTRNcjFuZXhwUlJzN1pQRnd0enNjZ0dzcGZMcXJ6SXB2MkJqbnZiYTU1TlY2RnZCN1E?oc=5"
         }
       ],
       "keywords": [
-        "행정특권",
+        "빅터차",
+        "북미회담",
         "트럼프",
-        "미국 의회",
-        "민주당 조사",
-        "이해충돌"
+        "북한",
+        "중러불신"
       ],
-      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/06/AKR20261206001700071_01_i_P2.jpg"
+      "image_url": "https://picsum.photos/seed/news-20261207-002/600/400"
     },
     {
-      "id": "news-20261206-004",
-      "headline": "미군, 2009년 '포트후드 총기 난사' 범인 니달 하산 총살형 집행…81년 만에 처음",
+      "id": "news-20261207-003",
+      "headline": "증시 조정 여파에 자산운용사 3분기 순익 94% 급감…10곳 중 6곳 적자",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "올해 3분기 국내 자산운용사의 당기순이익이 1천740억원으로 전 분기 대비 93.5% 급감했습니다. 국내 증시 조정으로 고유자산 증권과 펀드 투자 손실이 커진 데다 운용보수까지 줄어든 영향입니다.\n\n전체 518개 운용사 중 62%에 달하는 321곳이 적자를 기록했습니다. 고유재산 운용에서 발생한 증권투자손익이 5천358억원 적자로 돌아서면서 실적을 크게 끌어내렸습니다.\n\n9월 말 기준 전체 운용자산은 석 달 사이 178조6천억원 감소한 2천598조9천억원으로 집계됐습니다. 코스피 약세와 상장지수펀드(ETF) 순자산 하락으로 공모펀드 자산이 7.5% 줄어드는 등 자산 위축세가 두드러졌습니다.\n\n금융감독원은 주가 변동성 확대 등으로 운용 리스크가 커진 상황을 고려해 재무 건전성이 취약한 운용사를 중심으로 모니터링을 강화할 방침입니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "증시 조정에 자산운용사 3분기 순익 94% 급감…10곳 중 6곳 적자",
+          "url": "https://www.yna.co.kr/view/AKR20261205051200002"
+        },
+        {
+          "name": "연합인포맥스",
+          "title": "증시 급락에 자산운용사 과반이 3분기 '적자 쇼크'",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aTUtUbEpOY2o4eFR6U1VMdG5uVFNtWjRFUlNjaVF1TXRjbEVXZnJ0MWo3WHo3R3dlTVdlY0pNaGh5Q3psTFhaOVVBdktFRmtCMERpY1hyc3ZIVXRTdmFzTG51UmdTbVJwcHgzejJ4Znc?oc=5"
+        }
+      ],
+      "keywords": [
+        "자산운용사",
+        "당기순이익",
+        "증시 조정",
+        "운용자산",
+        "금융감독원"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120413210001300_P2.jpg"
+    },
+    {
+      "id": "news-20261207-004",
+      "headline": "30억 원대 시세 차익 기대에 반포 청약 열기 고조, 59㎡ 경쟁 치열 전망",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스",
+        "IT/과학"
+      ],
+      "summary": {
+        "overview": "서울 서초구 반포동 재건축 최대어 단지가 본격적인 청약 일정에 돌입하면서 수요자들의 관심이 집중되고 있습니다. 3.3㎡당 분양가가 9,768만 원으로 역대 최고 수준을 기록했으나, 주변 시세 대비 최대 30억 원 안팎의 차익을 기대할 수 있어 청약 경쟁이 뜨거울 전망입니다.\n\n시장에서는 최소 4인 가구 만점 기준인 청약 가점 69점 이상이어야 안정권에 들 것으로 내다봅니다. 전체 일반분양 물량 중 약 75%가 전용면적 84㎡에 집중되어 있어, 상대적으로 자금 부담이 덜한 전용 59㎡ 주택형에 가점 높은 수요자들이 대거 몰릴 가능성이 큽니다.\n\n정부 규제로 잔금대출 한도가 2억 원으로 제한되기 때문에 청약 신청자는 철저한 자기자본 조달 계획을 마련해야 합니다. 분양권 지분 불법 거래나 위장 전입 등 부정한 방법으로 당첨될 경우 강력한 형사 처벌과 공급 계약 취소 조치가 따릅니다."
+      },
+      "publishers": [
+        {
+          "name": "매일경제",
+          "title": "당첨되면 시세차익 30억 안팎…로또 반포 124 청약, 59㎡ 경쟁 치열",
+          "url": "https://www.mk.co.kr/news/realestate/12227359"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "외형 키운 CU vs 내실 다진 GS25…편의점 업계 1위 경쟁 치열",
+          "url": "https://www.yna.co.kr/view/AKR20261205001600030"
+        }
+      ],
+      "keywords": [
+        "반포 재건축",
+        "청약 가점",
+        "시세 차익",
+        "분양가",
+        "잔금대출"
+      ],
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261202.127f5f4921204743895b16e41da12454_R.jpg"
+    },
+    {
+      "id": "news-20261207-005",
+      "headline": "이스라엘 아이젠코트, 4주 협상 끝 47석 '소수정부'로 정권교체 승부수",
       "category": "글로벌",
       "categories": [
         "글로벌"
       ],
       "summary": {
-        "overview": "2009년 미국 텍사스주 포트후드 육군기지에서 총기를 난사해 13명을 살해한 전직 미군 정신과 군의관 니달 하산에 대한 총살형이 집행됐습니다. 미군 내 사형 집행은 1961년 이후 65년 만이며, 총살형 방식은 제2차 세계대전 기간이었던 1945년 이후 81년 만에 이뤄졌습니다.\n\n하산은 아프가니스탄 파병을 앞두고 검진을 기다리던 비무장 장병과 민간인을 향해 총기를 난사해 총 13명을 숨지게 하고 30여 명에게 중상을 입혔습니다. 범행 당시 사전에 실탄 400여 발을 준비하고 재장전 훈련을 마치는 등 계획적으로 범행을 저질렀으며, 2013년 재판에서 사형 선고를 받았습니다.\n\n도널드 트럼프 대통령의 승인에 따라 형이 집행됐으며, 하산 측이 집행 당일까지 제출한 형 집행 유예 청구는 연방대법원에서 기각됐습니다. 트럼프 대통령은 이번 사형 집행이 희생자들을 위한 정의의 실현이라고 강조한 반면, 하산의 변호인은 적법 절차 보호가 미흡했다며 집행 방식을 비판했습니다."
+        "overview": "가디 아이젠코트 이스라엘 야샤르당 대표가 연정 구성 마감 시한을 3시간 앞두고 새 정부 출범을 공식 선언했습니다. 지난 총선에서 과반 의석을 확보한 세력이 없는 상황에서, 전직 군 참모총장 출신인 아이젠코트 대표는 베냐민 네타냐후 총리의 장기 집권을 끝내기 위해 47석 규모의 소수정부 구성을 선택했습니다.\n\n협상 과정에서는 핵심 우군이었던 나프탈리 베네트 전 총리가 이탈하는 위기를 겪었으나, 베네트가 이끌던 비야하드당 소속 의원 6명이 전원 야샤르당에 합류하면서 연정 기반을 지켜냈습니다. 반면 뇌관으로 꼽히던 초정통파 유대교 정당 토라유대주의연합(UTJ)과의 병역 면제 협상은 종교계 지도부의 최종 승인을 얻지 못해 결국 결렬되었습니다.\n\n실권 위기에 몰린 네타냐후 총리는 초정통파 지도부에 친서를 보내고 정보기관 동원 및 여론전 의혹까지 불러일으키며 연정 출범 저지에 나섰습니다. 하지만 아이젠코트 대표가 소수정부 출범이라는 정면 돌파를 택하면서 이스라엘 정국은 거센 소용돌이 속으로 들어섰습니다."
       },
       "publishers": [
         {
           "name": "연합뉴스",
-          "title": "미군, '군기지 난사' 니달 하산 총살형…2차대전 이후 처음(종합2보)",
-          "url": "https://www.yna.co.kr/view/AKR20261206002252091"
+          "title": "아이젠코트, 4주 가시밭 협상 끝 '소수정부'로 정권교체 승부수",
+          "url": "https://www.yna.co.kr/view/AKR20261207004300079"
         },
         {
           "name": "연합뉴스",
-          "title": "미군, '군기지 난사' 니달 하산 총살형…2차 세계대전 이후 처음(종합)",
-          "url": "https://www.yna.co.kr/view/AKR20261206002251091"
+          "title": "이스라엘 아이젠코트, 새 정부 구성 선언…네타냐후 실각 가시화",
+          "url": "https://www.yna.co.kr/view/AKR20261207003100079"
         },
         {
-          "name": "연합뉴스",
-          "title": "미군, '군기지 난사범' 니달 하산 총살형집행…81년만에 처음",
-          "url": "https://www.yna.co.kr/view/AKR20261206002200091"
+          "name": "YTN",
+          "title": "이스라엘 아이젠코트, 새 정부 구성 선언...\"며칠 내로 신임 투표 예정\"",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WY3QxampocS1uNy1ITTl3YmNYOWlxY2d6b3daZjQycGM2djdIeGhFU2hkakV0SkhVaTFYTnBXUHdvTHJCSWQ3MGVWOUlndUhMT05TRnVMdVg5bG4yX1FRX25Hc0xUdFlmdktLYnRpQlJ5YU1lbVE?oc=5"
         }
       ],
       "keywords": [
-        "니달 하산",
-        "포트후드 총기난사",
-        "미군 사형 집행",
-        "총살형",
-        "트럼프 대통령"
+        "이스라엘",
+        "아이젠코트",
+        "네타냐후",
+        "소수정부",
+        "정권교체"
       ],
-      "image_url": "https://img.yna.co.kr/photo/ap/2026/12/06/PAP20261206066901009_P2.jpg"
+      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207004300079_01_i_P2.jpg"
     },
     {
-      "id": "news-20261206-005",
-      "headline": "내년 한국 경제성장률 2.9%~4.2% 엇갈린 전망…반도체 호황 내수 파급 시각차",
+      "id": "news-20261207-006",
+      "headline": "한·아세안 FTA 개선 3차 공식협상 부산서 개최…공급망 등 13개 분야 문안 협의",
       "category": "경제",
       "categories": [
         "경제",
@@ -148,54 +192,260 @@
         "글로벌"
       ],
       "summary": {
-        "overview": "한국은행이 내년 한국 경제성장률 전망치를 4.1%로 대폭 상향 조정한 가운데 글로벌 투자은행들의 전망치는 2.9%에서 4.2%까지 크게 엇갈리고 있습니다. 씨티와 JP모건은 반도체 수요 지속과 기업 이익의 내수 확산을 기대하며 4%대 높은 성장을 내다본 반면, 노무라와 바클리는 고용 부진과 긴축 금융 환경 여파를 이유로 2~3%대의 신중한 입장을 유지했습니다.\n\n기관별 전망이 갈리는 핵심 원인은 반도체 호황이 가계 소비와 설비투자 등 내수로 전파되는 효과에 대한 시각 차이입니다. 신중론 측은 기술 제조업 외 다른 산업으로의 고용 및 임금 파급 효과가 미미하다고 판단한 반면, 낙관론 측은 IT 산업 중심의 기업 이익이 재정지출과 가계소비 증가로 이어질 것으로 내다봤습니다.\n\n성장률과 물가에 대한 시각차는 향후 통화정책 경로 전망에도 그대로 반영되고 있습니다. 노무라는 내년 말까지 현 3.25% 기준금리 동결을 예상한 반면, JP모건과 모건스탠리는 내수 회복에 따른 물가 상승 압력으로 기준금리가 3.75%까지 두 차례 인상될 것으로 예측했습니다."
+        "overview": "한국과 동남아시아국가연합(아세안·ASEAN)의 자유무역협정(FTA) 개선을 위한 제3차 공식 협상이 7일부터 10일까지 부산에서 진행됩니다.\n\n이번 협상에는 박근오 산업통상부 통상협정정책관과 알파나 로이 싱가포르 에너지무역산업부 국장을 각각 수석대표로 하는 양측 대표단 200여 명이 참석합니다. 양측은 앞서 열린 1·2차 협상 논의를 바탕으로 디지털, 에너지·원자재, 공급망, 지식재산권 등 13개 분과에서 세부 협정문 문안을 조율할 계획입니다.\n\n정부는 글로벌 공급망 재편 속 핵심 파트너로 떠오른 아세안과의 통상 협정 개선을 통해 양측 공동 번영을 뒷받침할 제도적 틀을 마련하겠다는 방침입니다."
       },
       "publishers": [
         {
           "name": "연합뉴스",
-          "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
-          "url": "https://www.yna.co.kr/view/AKR20261205040600002"
+          "title": "한-아세안, 부산서 FTA 개선 3차 공식협상…13개 분야 문안 협의",
+          "url": "https://www.yna.co.kr/view/AKR20261206027700003"
         }
       ],
       "keywords": [
-        "경제성장률",
-        "한국은행",
-        "글로벌 투자은행",
-        "반도체 호황",
-        "기준금리"
+        "한-아세안 FTA",
+        "산업통상부",
+        "공급망",
+        "공식협상",
+        "통상협정"
       ],
-      "image_url": "https://img.yna.co.kr/photo/cms/2020/11/27/43/PCM20201127000043990_P2.jpg"
+      "image_url": "https://img.yna.co.kr/photo/cms/2026/01/06/17/PCM20260106000117990_P2.jpg"
     },
     {
-      "id": "news-20261206-006",
-      "headline": "러시아 북극항로 운영사, 인도와 500만 톤 운송 합의…한국과도 협상 진행",
+      "id": "news-20261207-007",
+      "headline": "정부, 원스톱 '해외인증지원센터' 내년 1월 출범…상담부터 취득까지 전주기 지원",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "정부가 여러 기관에 흩어져 있던 수출기업의 해외인증 지원 기능을 통합해 원스톱 체계를 마련합니다. 산업통상자원부 국가기술표준원은 내년 1월 한국표준협회에 '해외인증지원센터'를 신설해 상담부터 인증 취득까지 전 과정을 지원한다고 밝혔습니다.\n\n센터는 앞으로 수출 상대국과의 인증 지연 협상을 뒷받침하고 신산업 시험 인프라를 확충하는 등 지원 범위를 넓혀갈 계획입니다. 내년 6월부터는 해외인증·기술규제 정보포털의 인공지능(AI) 챗봇을 고도화해 시범 서비스를 선보입니다. 기업이 제품 사양을 입력하면 최적의 인증 종류와 추천 수출국, 예상 비용과 기간을 맞춤형으로 안내받을 수 있습니다.\n\n한편 국가기술표준원은 7일 서울 세텍(SETEC) 컨벤션센터에서 23개 인증 지원기관과 함께 '해외인증 트렌드 2026' 행사를 열었습니다. 행사 현장에서는 5대 소비재와 제조 분야의 최신 규제 동향을 공유하고 전문가 1대1 현장 상담과 바이어 발굴 지원 안내를 함께 진행했습니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "해외인증 상담부터 지원까지 한곳에서…지원센터 내년 출범",
+          "url": "https://www.yna.co.kr/view/AKR20261206027600003"
+        }
+      ],
+      "keywords": [
+        "해외인증지원센터",
+        "국가기술표준원",
+        "수출기업",
+        "원스톱지원",
+        "AI챗봇"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/cms/2020/01/22/50/PCM20200122000250990_P2.jpg"
+    },
+    {
+      "id": "news-20261207-008",
+      "headline": "증시 침체에 공제회·연기금 출자 급감…사모펀드 자금줄 경색",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "올해 상반기 공제회와 연기금의 예탁 자금이 증시로 대거 유입되었으나, 7월 이후 국내 증시가 하락세로 돌아서면서 회수되는 자금 규모가 기대에 크게 미치지 못하고 있습니다. 이에 따라 사모펀드(PEF)로 들어가는 기관 투자자들의 출자금이 급격히 줄어들었습니다.\n\n주요 기관들의 PEF 출자액은 지난해 대비 절반 수준으로 감소했으며, 연기금 역시 신규 출자 규모를 대폭 축소하는 분위기입니다. 자금 공급의 핵심 축인 공제회와 연기금의 돈줄이 막히면서 사모펀드 운용사들은 자금 조달에 심각한 차질을 겪고 있습니다.\n\n이 같은 출자 한파는 기업 인수합병(M&A)과 구조조정 시장 전반의 위축으로 이어질 전망입니다. 자금 유동성이 경색됨에 따라 사모펀드가 주도하던 주요 시장 거래들이 지연되거나 무산될 가능성도 커졌습니다."
+      },
+      "publishers": [
+        {
+          "name": "매일경제",
+          "title": "군인·선생님 돈도 주식에 물렸다…공제회 돈줄 막히자 사모펀드 ‘비상’",
+          "url": "https://www.mk.co.kr/news/stock/12227358"
+        }
+      ],
+      "keywords": [
+        "사모펀드",
+        "공제회",
+        "연기금",
+        "증시 하락",
+        "인수합병"
+      ],
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/07/news-g.v1.20261206.9ea8df6f7c364b6e9ad75e73cb86c4b4_R.jpg"
+    },
+    {
+      "id": "news-20261207-009",
+      "headline": "고점 대비 급락한 금·은 가격…월가서 원자재 바닥론 솔솔",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "올해 초 강세를 보였던 금과 은 등 주요 원자재 가격이 고점 대비 크게 밀려나며 관련 ETF 수익률도 부진을 겪고 있습니다. 금 가격은 고점 대비 약 30%, 은 가격은 약 60% 급락하며 조정세가 깊어졌습니다.\n\n시장에서는 최근의 가격 하락이 과도하다는 지적과 함께 저점 매수 기회가 다가왔다는 바닥론이 고개를 들고 있습니다. 각국 중앙은행의 꾸준한 금 매입세가 하방을 지지하는 긍정적인 요인으로 꼽힙니다.\n\n글로벌 투자은행 UBS를 비롯한 월가 전문가들은 은을 포함한 주요 귀금속의 반등 가능성에 무게를 두며 향후 원자재 시장의 흐름을 주시하고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "매일경제",
+          "title": "“금은동 다 녹아내렸는데 지금 살까요”…원자재 반등 신호는 ‘이것’ 봐야",
+          "url": "https://www.mk.co.kr/news/stock/12227357"
+        }
+      ],
+      "keywords": [
+        "원자재",
+        "금",
+        "은",
+        "ETF",
+        "월가"
+      ],
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261204.ba58504a6a304f47bfcc10264808cb4a_R.png"
+    },
+    {
+      "id": "news-20261207-010",
+      "headline": "자본시장 공시 창구까지 뚫렸다… 금융권 덮친 AI 해킹 위협",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스",
+        "IT/과학"
+      ],
+      "summary": {
+        "overview": "상장사 실적과 주요 경영 정보를 다루는 공시 시스템에 악성코드가 침투해 상장사 담당자 등 138명의 연락처가 유출되는 사고가 발생했습니다. 같은 시기 금융투자협회 업무관리시스템도 해킹 공격을 받아 내부 연락처가 빠져나갔으며, 협회 측은 인공지능(AI)을 활용한 공격으로 분석했습니다.\n\n해킹 공격이 자본시장의 핵심 정보 창구까지 도달했다는 점에서 금융권 전반의 위기감이 커지고 있습니다. 보안 전문가들은 AI를 도입한 해커 한 명이 수백 명에서 최대 1만 명에 달하는 시스템 분석을 동시에 수행할 수 있어 공격 규모와 파급력이 과거와 비교할 수 없을 만큼 커졌다고 경고합니다.\n\n피해는 금융권 전역으로 확산하는 양상입니다. 금융위원회 집계 결과 최근 두 달 동안 금융회사 37곳에서 40건의 침해사고가 접수됐으며, 유출된 정보는 47만 건을 넘어섰습니다. 일부 가상자산사업자 등에서는 실제로 10억 원 상당의 자산이 탈취당하는 등 현실적인 금전 피해까지 이어지고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "매일경제",
+          "title": "AI가 자물쇠를 흔든다 … 암호 위기 시대의 투자 생존법",
+          "url": "https://www.mk.co.kr/news/stock/12227108"
+        }
+      ],
+      "keywords": [
+        "AI 해킹",
+        "공시 시스템",
+        "금융보안",
+        "정보유출",
+        "자본시장"
+      ],
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/06/rcv.NEWS1.NEWS1.20261130.2026-11-30T120034_1008239514_FINANCE-STOCK_I_R.jpg"
+    },
+    {
+      "id": "news-20261207-011",
+      "headline": "닮은 듯 다른 재건축과 재개발, 규제와 리스크 따져야 성공한다",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "IT/과학"
+      ],
+      "summary": {
+        "overview": "주택 시장에서 정비사업은 높은 수익률을 기대할 수 있어 투자자들의 발길이 꾸준히 이어지는 분야입니다. 그러나 복잡한 법적 절차와 긴 사업 기간 때문에 접근하기 까다롭다는 평가를 함께 받습니다.\n\n정비사업은 도시 및 주거환경정비법에 따라 엄격한 절차를 밟아야 하며, 단계마다 수많은 규제를 충족해야 사업이 진척됩니다. 이에 따라 사업 진행 방식과 적용받는 법령의 세부 조건을 명확히 파악하는 과정이 선행되어야 합니다.\n\n특히 재건축과 재개발은 겉보기에 유사해 보여도 사업 목적과 대상 지역의 성격에서 큰 차이를 보입니다. 사업 유형에 따라 필요한 초기 자금 규모는 물론 조합원 자격 요건과 마주하는 위험 요소 역시 완전히 다릅니다. 성공적인 투자를 위해서는 두 사업의 근본적인 차이점을 짚고 차별화된 접근법을 세워야 합니다."
+      },
+      "publishers": [
+        {
+          "name": "매일경제",
+          "title": "“비슷한 투자? 완전 달라요” … 재건축·재개발 꼭 확인해야 할 것은",
+          "url": "https://www.mk.co.kr/news/realestate/12227174"
+        }
+      ],
+      "keywords": [
+        "재건축",
+        "재개발",
+        "정비사업",
+        "도시및주거환경정비법",
+        "부동산투자"
+      ],
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/06/news-p.v1.20261206.761b85355ae8470494ab0d1e8d9a072b_R.jpg"
+    },
+    {
+      "id": "news-20261207-012",
+      "headline": "인공지능 확산에 美 노동시장 양극화 심화…신입 줄고 고연차 베테랑 몸값 급등",
+      "category": "글로벌",
+      "categories": [
+        "경제",
+        "글로벌",
+        "IT/과학"
+      ],
+      "summary": {
+        "overview": "인공지능 기술의 급격한 확산으로 미국 노동시장에서 신입 구직난과 고연차 인력 선호가 엇갈리는 양극화가 뚜렷해지고 있습니다. 구인·구직 사이트 인디드에 따르면 최근 1년간 시니어 직급 구인 공고는 18% 증가한 반면 신입 직급 공고는 소폭 줄었습니다. 일자리 증가세 둔화와 고용시장 침체 속에서도 고임금 숙련 인력을 찾는 수요는 오히려 늘어나는 추세입니다.\n\n기업들은 문서 작성이나 자료 분류 등 과거 신입 직원이 맡던 단순 실무를 인공지능에 넘기고 있습니다. 대신 인공지능 도입을 이끌고 작업 결과물의 오류를 판별할 수 있는 15년 이상 경력자나 기술 임원급 인재 채용에 막대한 보수를 쏟아붓고 있습니다. 실제로 실리콘밸리 스타트업과 주요 서비스 기업들은 인공지능을 주니어 분석가 수준으로 활용하며 신입 채용을 대폭 축소했습니다.\n\n이러한 현상이 길어지면 청년층의 경력 형성이 지연되고 차세대 숙련 인재를 길러내지 못해 장기적으로 경제 전반에 부담을 줄 수 있다는 우려가 나옵니다. 향후 이민 규제 강화로 숙련 인력 공급이 줄어들면 채용 기준이 다시 완화될 수 있다는 시각과 함께, 기술이 한층 더 고도화되면 고위직 자리마저 대체될 수 있다는 전망이 교차하고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "YTN",
+          "title": "\"미 AI 경제의 승자는 베테랑\"...고연차 구인공고 18% 급증",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fNWY5WHBGZDZkR1FoLVdLWWg5SldvYXQ3QThPRmJFT0VFdHdfWDNTOXIwMVdCdXVxTW9waUROVFZLMGR6d0gwUWpSZEcweTY1ZktnNW1DR1lQTXpENVE?oc=5"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "\"美 AI 경제의 승자는 '베테랑'\"…고연차 구인공고 18% 급증",
+          "url": "https://www.yna.co.kr/view/AKR20261207003500072"
+        }
+      ],
+      "keywords": [
+        "인공지능",
+        "노동시장",
+        "시니어채용",
+        "고용양극화",
+        "취업난"
+      ],
+      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207003500072_01_i_P2.jpg"
+    },
+    {
+      "id": "news-20261207-013",
+      "headline": "2028년 美 대선 앞두고 부상한 '경제 포퓰리즘'…공화당 노선 갈등·민주당 입법 박차",
       "category": "글로벌",
       "categories": [
         "경제",
         "글로벌"
       ],
       "summary": {
-        "overview": "러시아의 북극항로 전담 운영사가 인도와 연간 500만 톤 규모의 화물 운송 협약을 체결했습니다.\n\n해당 운영사는 북극해 경로를 활용한 물류망 확대를 추진하며 한국 측과도 화물 운송 협력을 위한 협상을 진행 중이라고 밝혔습니다.\n\n북극항로는 기존 수에즈 운하를 거치는 항로보다 운항 거리와 소요 시간을 줄일 수 있는 대안으로 꼽힙니다.\n\n러시아는 서방 제재에 대응해 아시아 주요국과의 물류 및 에너지 수송 협력을 강화하고 있습니다.\n\n이번 인도와의 합의와 한국과의 접촉은 아시아 시장을 중심으로 북극해 거점 물류 노선을 확보하려는 전략으로 해석됩니다."
+        "overview": "미국 워싱턴 정가에서 정부가 시장과 기업 활동에 직접 개입해 서민 생계비 부담을 낮추려는 '경제적 포퓰리즘'이 핵심 의제로 떠올랐습니다. 중간선거 패배를 겪은 공화당과 차기 대선 승리를 노리는 민주당 모두 고물가에 지친 유권자 표심을 잡기 위해 앞다퉈 생활비 안정 카드를 꺼내 들고 있습니다.\n\n공화당 내부에서는 차기 대권 잠룡인 JD 밴스 부통령이 빈곤층 의료 보장과 신용카드 이자율 상한제 등을 언급하며 포퓰리즘 노선을 띄우자 정통 보수파가 강하게 반발하고 나섰습니다. 테드 크루즈와 랜드 폴 등 보수 진영 상원의원들은 작은 정부와 자유시장 원칙을 훼손하는 사회주의적 발상이라며 재정적자 확대를 경고했습니다.\n\n반면 민주당은 척 슈머 상원 원내대표를 중심으로 당내 중도 주류가 좌파 진영의 포퓰리즘 노선을 적극 수용하는 흐름입니다. 민주당 지도부는 메디케이드 저소득층 의료 지원 강화와 중산층 맞춤형 세법 개정을 새 의회의 핵심 입법 과제로 확정하고 본격적인 추진에 나섰습니다."
       },
       "publishers": [
         {
-          "name": "KBS 뉴스",
-          "title": "러 북극항로 운영사 “인도와 500만t 운송 합의…한국과도 협상 중”",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxc3JPY1ZGYlVvTnNVR3A1cVdJcHB6U3NGMFBaU3BWOUZTMGt0d1BVSFd0dWp6eTA4V0Vid25TdzE3dkhHOFdJQmxRYi1qdFRmS0ZkMUxSZXM5ZEJfVzZYd0IwZjBBaGZ1eC1KWk9B?oc=5"
+          "name": "YTN",
+          "title": "미 정가 화두는 '경제 포퓰리즘'...공화는 노선투쟁·민주는 박차",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PWExaT2JQbHhRbG9PQ0R5dEJmTWRna3lpM1dvbmpfZldiaDJCX2RvZlYzTnFoSDM1eFRPaDh4R3pnYTBLUmdrTWtiRWNlNWE2Q2lmU191MlQ1emFDdEE?oc=5"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "美정가 화두는 '경제 포퓰리즘'…공화는 노선투쟁·민주는 박차",
+          "url": "https://www.yna.co.kr/view/AKR20261207003300071"
         }
       ],
       "keywords": [
-        "러시아",
-        "북극항로",
-        "인도",
-        "한국",
-        "화물운송"
+        "경제 포퓰리즘",
+        "미국 대선",
+        "JD 밴스",
+        "척 슈머",
+        "생활비 부담"
       ],
-      "image_url": "https://picsum.photos/seed/news-20261206-006/600/400"
+      "image_url": "https://img.yna.co.kr/photo/etc/gt/2026/11/14/PGT20261114231401009_P2.jpg"
     },
     {
-      "id": "news-20261206-007",
-      "headline": "백악관, 엔비디아 젠슨 황 CEO 의회 증언 앞두고 발언 지침 제공",
+      "id": "news-20261207-014",
+      "headline": "이스라엘 야권 아이젠코트, '소수 정부' 구성 선언…네타냐후 19년 집권 종식 눈앞",
+      "category": "글로벌",
+      "categories": [
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "이스라엘 야권 지도자인 가디 아이젠코트 야샤르당 대표가 새 정부 구성을 완료하고 이를 이츠하크 헤르조그 대통령에게 공식 보고했습니다. 이번 연정 타결로 19년 가까이 재임한 베냐민 네타냐후 총리와 극우 파트너 세력의 실각이 눈앞으로 다가왔습니다.\n\n아이젠코트 대표는 초정통파 유대교 정당과의 병역 징집 관련 협상이 최종 합의에 이르지 못하자, 47석의 자체 세력을 주축으로 한 소수 정부 출범을 결정했습니다. 새 정부는 이슬람계 정당 라암과 아랍계 연합 조인트리스트 등 19석 규모의 외곽 지원을 받아 국정을 운영할 계획입니다.\n\n크네세트(의회) 신임 표결은 절대과반이 아닌 단순 다수결로 진행되므로, 야권 내부에서 대규모 이탈표가 나오지 않는다면 통과가 확실시됩니다. 반면 네타냐후 총리가 이끄는 리쿠드당은 이번 소수 정부 구성을 국가 안보를 위협하는 행위라며 강하게 비판했습니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화(종합2보)",
+          "url": "https://www.yna.co.kr/view/AKR20261207003152079"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261207003151079"
+        }
+      ],
+      "keywords": [
+        "이스라엘",
+        "아이젠코트",
+        "네타냐후",
+        "소수정부",
+        "정권교체"
+      ],
+      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207003152079_01_i_P2.jpg"
+    },
+    {
+      "id": "news-20261207-015",
+      "headline": "미 법무부, 엔비디아 범죄 혐의 조사설 부인",
       "category": "글로벌",
       "categories": [
         "글로벌",
@@ -203,394 +453,165 @@
         "IT/과학"
       ],
       "summary": {
-        "overview": "미국 백악관이 국가 안보 논란과 관련해 미 하원 비공개 증언에 나선 젠슨 황 엔비디아 최고경영자(CEO) 측에 발언 수위를 조절하라는 지침을 전한 것으로 밝혀졌습니다. 백악관 법률고문실은 증언 전 황 CEO 변호인단과 이메일과 전화로 접촉하며 의회 답변 방식을 논의했습니다.\n\n숀 헤이스 백악관 부법률고문은 이메일을 통해 도널드 트럼프 대통령이 대화 내용 공개를 막기 위한 행정특권을 행사하지는 않을 것이라고 안내했습니다. 다만 정보 공개가 미국 외교정책이나 국가안보에 미칠 파장을 신중하게 고려해 발언해 달라고 당부했습니다. 아울러 행정부가 직접 답변하기에 적절한 질문이 있다면 백악관으로 넘겨달라고 요청했습니다.\n\n황 CEO는 의회 출석에 앞서 트럼프 대통령과 소통한 사실은 인정했으나 청문회 자체를 논의하지는 않았다고 증언했습니다. 또한 행정부 인사들과 주고받은 메시지 보관 여부를 묻는 의원들의 질의에는 메시지를 평소 저장하지 않아 삭제 여부가 기억나지 않는다고 답변했습니다. 이번에 공개된 연락 기록은 엔비디아를 둘러싼 안보 논란 속에서 백악관과 황 CEO 측의 긴밀한 교류 정황을 보여주고 있습니다."
+        "overview": "미국 법무부가 엔비디아와 젠슨 황 최고경영자를 둘러싼 범죄 혐의 조사설에 대해 선을 그었습니다. 법무부는 엔비디아를 상대로 정식 소환장을 발부해 범죄 혐의를 수사 중이라는 일각의 관측을 부인하며 시장의 우려를 진화했습니다.\n\n엔비디아는 인공지능 칩 시장 지배력을 남용해 경쟁사를 배제하거나 고객사에 자사 제품만을 강요했다는 반독점 의혹을 받아왔습니다. 규제 당국의 조사가 본격적인 형사 처벌 수순으로 번질 수 있다는 관측이 나오면서 그동안 주가 변동성이 확대되기도 했습니다.\n\n이번 법무부의 입장 표명으로 최고경영자 사법 리스크에 대한 과도한 공포는 일단 진정 국면에 들어설 전망입니다. 다만 빅테크를 겨냥한 규제 당국의 반독점 감시 기조 자체는 이어지고 있어 시장의 긴장감이 완전히 해소되지는 않았다는 분석이 나옵니다."
       },
       "publishers": [
-        {
-          "name": "연합뉴스",
-          "title": "백악관, 젠슨황 의회 출석 전 '지침' 제공…\"발언 신중히\"",
-          "url": "https://www.yna.co.kr/view/AKR20261206002400071"
-        },
         {
           "name": "MBC 뉴스",
-          "title": "백악관, 젠슨 황 의회 출석 전 '지침' 제공‥\"발언 신중히\"",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmUU45Ty1mUU9uQ05hQmFVZUZGVENCRHFLNDB2OGZ2N2wzTllDTkZLaDIyckdrbFlKZFdkNjBkVDgyaHQyTnBRTkl4M2NEbjVjT0JEZ2NfZlB2Z0RNSFRwdWpCSVRMRWROaW0zWXhBaV9CbktX0gF0QVVfeXFMTmc4Q01ianVLQkx0Njd2TGxyd1V0SmxzX0NXZDhaWkdPVU5IV1RSbnhGU2lKMDBVZDN3TUVmTXFoTF9qN196OXRQTTctY1lsLWg3dmtXakU5TXRIRW9Nb1FnQ2ZMVFJ5d1ZwQVlRS2F2Vm5LZHE?oc=5"
+          "title": "美법무, '젠슨황 리스크' 또 방어막‥\"범죄혐의 조사 아냐\"",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wQ1VLM29WQkdKM1ZCbFdaaHI2YWRKV2xsa05hSnltclBlVzdxc1Z4V3A0bmdRd1lwVVRsUTFUSUktdEF2VGx1dnhNUTZRVk4ybTdtWS1YTVJKZnZMbXBNWkdxQ1pwWFpTemE1RzlBTTJpR0RK0gF0QVVfeXFMT3dkTnVIMG9PQ2poOVBoOFVNcmRNTG9CbTdWWGdoaERMT1RKMWpNOFZWZjRiYnlkUUZmSUJfSGhZLXhiVUwyLUFlWXVwOHVPZDV4X1I5SXZ2aHdGazZJa2hyRlJkMjl0UzJRaU5JZFhHXzZUMzM?oc=5"
         }
       ],
       "keywords": [
-        "젠슨 황",
+        "미국 법무부",
         "엔비디아",
-        "백악관",
-        "의회 증언",
-        "트럼프"
+        "젠슨 황",
+        "반독점",
+        "사법 리스크"
       ],
-      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/06/AKR20261206002400071_01_i_P2.jpg"
+      "image_url": "https://picsum.photos/seed/news-20261207-015/600/400"
     },
     {
-      "id": "news-20261206-008",
-      "headline": "비트코인, 양자컴퓨터·AI 공포에 4만달러선 급락…한 달 만에 반토막",
+      "id": "news-20261207-016",
+      "headline": "트럼프, 연준 기준금리 정책 정조준하며 대폭 인하 요구",
       "category": "글로벌",
       "categories": [
         "글로벌",
         "비즈니스",
-        "경제",
-        "IT/과학"
+        "경제"
       ],
       "summary": {
-        "overview": "인공지능과 양자컴퓨터 발전으로 기존 암호 체계가 무력화될 수 있다는 우려가 퍼지면서 가상화폐 시장이 폭락했습니다. 비트코인 가격은 하루 만에 14% 넘게 떨어지며 4만3천 달러선까지 밀렸고, 장중 한때 4만810달러를 기록해 약 2년 11개월 만에 가장 낮은 수준을 보였습니다. 이는 불과 한 달 전 8만 달러선 대비 절반 수준이며, 사상 최고가와 비교하면 66% 떨어진 수치입니다.\n\n미국 국가안보국과 주요 기술 기업들이 양자내성암호 전환을 촉구하고 주요 거래소가 보안 경보를 발령한 점이 악재로 작용했습니다. 이와 함께 선물 시장에서 83억 달러 규모의 대규모 강제 청산이 이어지면서 현물 가격 하락 폭을 키웠습니다. 가상자산 시장의 공포-탐욕 지수 역시 8점까지 떨어지며 극도의 공포 상태를 반영했습니다.\n\n세계 최대 거래소 바이낸스와 일론 머스크는 현재 기술 수준에서 즉각적인 보안 위협은 없다며 과도한 불안감을 경계했습니다. 그러나 비트코인의 탈중앙화 지배구조 특성상 양자 보안 기술로의 신속한 전환이 쉽지 않다는 지적도 나옵니다. 스탠다드차타드는 보안 위험을 해소하기 전까지 비트코인의 지배력이 약화될 수 있다며 내년도 가격 전망치를 20만 달러에서 10만 달러로 50% 하향 조정했습니다."
+        "overview": "도널드 트럼프 전 미국 대통령이 연방준비제도(Fed)의 기준금리 정책을 강하게 비판하며 큰 폭의 금리 인하를 촉구했습니다. 트럼프 전 대통령은 현재 미국의 차입 비용이 지나치게 높은 수준에 머물러 있는 원인을 연준의 정책 실패로 지목했습니다. 높은 금리 환경이 미국 내 생산 활동과 가계 부담을 가중시키고 있다는 점을 문제 삼았습니다.\n\n경기 둔화 우려를 덜기 위해서는 통화 당국이 머뭇거리지 말고 과감한 인하 결정을 내려야 한다고 강조했습니다. 연준의 늑장 대응이 시장 전반에 부정적인 압박을 가하고 있다는 주장도 덧붙였습니다. 이번 발언은 대선을 앞두고 통화정책 독립성과 경제 성장 해법을 둘러싼 공방에 다시 불을 붙이고 있습니다."
       },
       "publishers": [
         {
-          "name": "연합뉴스",
-          "title": "비트코인 4만달러선까지 급락…양자 공포에 한달만에 반토막",
-          "url": "https://www.yna.co.kr/view/AKR20261206002000091"
+          "name": "MBC 뉴스",
+          "title": "트럼프 \"美금리 너무 높은 건 연준 잘못‥대폭 인하 필요\"",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxZk1BX0x5YjRHT0lKYWc5WGROWnprckZ5dnhFZ0luQnRvaC03bTFBU2doeGFERmFJX3dHcXhPMGwtWC1oNmMyNEF0cWJ1SWw2VDcta0hvVkpObmEyRDVncFpaWDJFOGtGT2s5ZU9zNW4zNHFD0gF0QVVfeXFMT3Q1SnBIM0tWU2VpaDRvbnNnbEJrR1J2YjBOSE5ySlJVTTN4c1VVX21ocmZYalNVZ2FROHBRY1lkUE5UWWM2ZnlOc1M3V1FBR3B6MkhYV19oLU1EbnM1QWdFeDZ6SFNWMVlaTEZqZVRoaDJnRWs?oc=5"
         },
         {
-          "name": "연합뉴스",
-          "title": "비트코인 4만달러선까지 급락…양자 공포에 한달만에 반토막",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKOGFvRWFFakVRbkZ3WFRtbEFrOWNkS29qUjJpbWlpMzhwR1hRVTZPYzAwZWtUVWRqSUp2V1NvR3J1MDdENjFEZzM2RlBNYi01UUM5d2xTd2FSWEnSAWBBVV95cUxPRDJkbklTSm0wYURVV3Ywcjg5N2tkY3J5NFg2M0FxX2VSc0QxV0ZWT3U2bks0WW1EaDZmUlhkUGFMVDdJQ2swbFBTMUg4RGJMY3FYN2o5VEFzRmlJVUp1SGM?oc=5"
+          "name": "연합인포맥스",
+          "title": "트럼프 \"연준, 금리 대폭 인하해야…인플레 아닌 디플레 있어\"",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKTDNqS0ZkbHY3SEVyamVlRzhfV1JOOFpPVTBMWGZ1LS0xQVk4SkE4RmZ4dy1tV000NGJ2S3p5M1pjQnR5Tm5lUHJZMklIUEJHS3lvR2xyeGU0QzJwRFFBbDRfQnpWcnNWemtUS0dmUWw?oc=5"
         }
       ],
       "keywords": [
-        "비트코인",
-        "양자컴퓨터",
-        "가상화폐",
-        "양자내성암호",
-        "탈중앙화"
+        "도널드 트럼프",
+        "연방준비제도",
+        "기준금리",
+        "금리 인하",
+        "통화정책"
       ],
-      "image_url": "https://img.yna.co.kr/photo/reuters/2026/12/05/PRU20261205049701009_P2.jpg"
+      "image_url": "https://picsum.photos/seed/news-20261207-016/600/400"
     },
     {
-      "id": "news-20261206-009",
-      "headline": "'월드 오브 워크래프트: 포에버', 12월 7일 직업 밸런스 패치 업데이트 진행",
-      "category": "IT/과학",
+      "id": "news-20261207-017",
+      "headline": "나이지리아 무장 괴한 동시다발 총격으로 최소 80명 사망",
+      "category": "글로벌",
       "categories": [
-        "IT/과학"
-      ],
-      "summary": {
-        "overview": "'월드 오브 워크래프트: 포에버'가 오는 12월 7일 직업 밸런스 패치 업데이트를 실시합니다.\n\n이번 패치는 각 직업 간 전투 성능 불균형을 개선하고 플레이 환경을 정돈하기 위해 마련되었습니다.\n\n주요 조정 항목에는 각 직업별 스킬 효율성 수정과 주요 메커니즘 변경 사항이 포함될 예정입니다.\n\n개발진은 업데이트 적용 이후에도 플레이 데이터를 지속해서 모니터링하며 게임 밸런스를 다듬어갈 방침입니다.\n\n패치에 관련된 자세한 세부 변경 사항은 공식 안내 채널을 통해 직접 확인할 수 있습니다."
-      },
-      "publishers": [
-        {
-          "name": "games.gg",
-          "title": "월드 오브 워크래프트: 포에버 12월 7일 적용 직업 밸런스 패치 업데이트 상세 안내",
-          "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPY1AxNTNXYkEyZVNHMHY3RlJVUlFXWm1WUU9DZ2xyd2JWeXJsUHcxWjVrQjZlN3haQ1J0N1NDQXpic3RRdGtjblAwWWRnZ181UE9UbWdxNkhPQXRwSWFRNjljN3oxZmVTSnFmQTNJdGZ5SW5kWW5POHJkcktYbTRRcTdvbUtJbndHa1ZjSWNmdUYxMDV5N1RlVnY3X3FOMWREczR5OWtnM19HcXRZam1uMXd6S3NEV1l6S2tnQTRhamdkU0l1NGhoc042aVpuNkZPQ1pUd3g1cVIzM0JETGFsdmNUeHAzY0FRTDdYdEZSZzdYc1YwQXJkSVNZRDlMc1B2T21rdmVoVmZKU0ZvNS1JMGVUY0llUlYwejFwN0hyU3AyeGhMMEZXenRVTk9nR2ktRTRVWlVPdVZUZ2Nrd212VGFvczd5VkRyWGtRcllyYUo1amFtYWxXV0NlbTNvUVZ0VUFB?oc=5"
-        },
-        {
-          "name": "games.gg",
-          "title": "Marvel's Wolverine 무료 업데이트: 영구 사망 및 악몽 시련 모드 추가 안내",
-          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNWFN3YVZScS1xcTJqWWp6bGhxeFZWUGkyTEFTel90UjV5U293clVXd1JaSm1pMDdybnVxaHJpeGlkeDNOX0FUS0J3WTNZT1gyYUF5VVlpVl9NQzE2djJOMkNNekFrcHhMb1g0a3UtNmtBeHVFeXdrUEFCX3JpbS1YalB4c1ljSVM1aUVoWVZWSWNpZzM1enptN2JpXzFmRlFuOVpOQnlTLXZFVFRjTTduNllUR0IyVnp2MXRnbmZqcHIwbWdUNkxhZGFYX1JhSUdSdWliVWxRVjFwcmUwUUdlcXNLZXNfUVI2azNuN3VaSGdmeFk5Y2otUVZna3h1TmdEV1k0Ymt2YUtEZklhZ0NuXzNRMVZMb3l2VFd4ZUtrcXNoLVVSajFucHNKYmU?oc=5"
-        }
-      ],
-      "keywords": [
-        "월드오브워크래프트",
-        "밸런스패치",
-        "직업업데이트",
-        "게임패치"
-      ],
-      "image_url": "https://picsum.photos/seed/news-20261206-009/600/400"
-    },
-    {
-      "id": "news-20261206-010",
-      "headline": "비공식 GTA 6 PC 이식판, RTX 5090 4K 레이 트레이싱서 최대 50 FPS 기록",
-      "category": "IT/과학",
-      "categories": [
-        "IT/과학",
         "글로벌"
       ],
       "summary": {
-        "overview": "차세대 플래그십 그래픽 카드 지포스 RTX 5090 환경에서 비공식 그랜드 테프트 오토 VI(GTA 6) PC 이식판을 구동한 성능 테스트 결과가 공개되었습니다. 테스트 결과 4K 고해상도와 레이 트레이싱 옵션을 모두 적용한 상태에서 게임 구동 속도는 최대 50 FPS를 기록했습니다.\n\n아직 락스타 게임즈의 공식 PC 버전이 출시되지 않은 상황에서 이번 비공식 구동 사례는 최신 그래픽 카드의 고부하 환경 연산 능력을 보여줍니다. 최고 사양 옵션 적용 시 최상위 하드웨어에서도 프레임 저하가 발생한다는 점이 확인되었으며, 향후 정식 PC 버전의 최적화 수준에 따라 구동 성능에 차이가 발생할 전망입니다."
+        "overview": "나이지리아에서 무장 괴한들이 여러 지역에서 동시다발적으로 총격을 가해 최소 80명이 숨지는 참사가 일어났습니다.\n\n현지 보고에 따르면 무장 괴한들은 민간인 거주 지역을 기습해 무차별 총격을 가했습니다. 현장에서는 다수의 부상자도 발생해 추가 인명 피해가 우려되는 상황입니다.\n\n당국은 사건 현장에 치안 병력을 급파하고 무장 세력을 추적하고 있습니다. 아직 공격 배후를 자처한 단체는 나타나지 않았으며, 현지 수사 당국은 사건 경위와 구체적인 피해 규모를 조사하고 있습니다."
       },
       "publishers": [
         {
-          "name": "GameGPU",
-          "title": "PC용 비공식 그랜드 테프트 오토 VI 이식판이 RTX 5090 그래픽 카드에서 4K 해상도, 레이 트레이싱 활성화 시 최대 50 FPS를 기록하는 것으로 나타났습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTEFlQTJkNzVwRnFiWDlfX25MMmZ2ZWhMSF9BRUVzdTBIclhiMDdvY2ZCZnAxV01PN3ZLVFJxTF84Y0xlMjlqa1JYRDh3OUNuNjhwSlA3T2ltTHM5VUNLMzlnNXc4RUNKT0ZONEVabUtNLW84aDJNNmw2ZUFFQXMzR3pUZWZiXzlnREhTbDRQN3ZzV19iTE04QURkcWZQUHpEb1liNXF1ZC10ZzNkTlc4Z2VVeHBzZm9lVGtJ?oc=5"
+          "name": "YTN",
+          "title": "나이지리아서 무장 괴한 동시다발 총격...\"최소 80명 사망\"",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2Wk9iLTFmNExEX3k3N21BWXJyN2tTNUF6bDdSZzdHXzlPR0pzSFFndTdodTZwbHlMTUVBV1JEbnA3cWtpYXF5UzFQbUdKSlI5cU54Ym1PdGQtNUlMY3c?oc=5"
         },
         {
-          "name": "GameGPU",
-          "title": "2002년 플레이스테이션 2 게임인 '더 겟어웨이'가 레이 트레이싱과 멀티플레이어 기능을 갖춘 새로운 엔진으로 이식되었습니다.",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTVBvOGhjdVdMci13cW11R19GRnBRWU4zclpIbEtYR21hdm1CanYwVl8wVGpOU1VhdkdoZmlBMkxyVk1aejk1SWpYYVVlbG1HaGlUeHZFbUFQRWcyRmdrN2dYUUd4ZlZUWm12N0xyeThIT0Y3V0xnSGIxeVIwLTRGbWE1UHB2T1ZvTE90a0ItblFrbjJzUlJDWld0MGJ5bHUyTjBOOWY5MFRNU1JiV3FkRExVQWtmekhWbm5tTXpmV18wbUVyeUJHdnBzTnFSU3dpWnh3VE1uWktqLWo5NkNCQzFDMA?oc=5"
+          "name": "YTN",
+          "title": "나이지리아서 무장 괴한들 습격 참사...\"최소 80명 숨져\"",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05cXYzdjl0U0xsaGIyR2FxTHpZNm9tWEV3YzJKOWFrVjQ4dGRNV2hVaHpSNWZrUHpoRnV6MFJBRkF5M3FpeVVraWhkYTNJTXZ2T0dnTW5VY0NsTDEwYXc?oc=5"
         }
       ],
       "keywords": [
-        "GTA6",
-        "RTX5090",
-        "레이트레이싱",
-        "4K",
-        "비공식이식판"
+        "나이지리아",
+        "무장 괴한",
+        "총격 테러",
+        "사망자"
       ],
-      "image_url": "https://picsum.photos/seed/news-20261206-010/600/400"
+      "image_url": "https://picsum.photos/seed/news-20261207-017/600/400"
     },
     {
-      "id": "news-20261206-011",
-      "headline": "증안펀드·반도체 반등으로 5,200선 회복한 코스피, 오픈AI 수익성 악재에 급등락",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "IT/과학"
-      ],
-      "summary": {
-        "overview": "국내 증시가 글로벌 AI·반도체주 과락 인식과 증권시장안정펀드 가동 기대감에 힘입어 6거래일 연속 상승세를 타며 코스피 5,200선 대를 회복했습니다. 정부의 시장 안정화 의지가 확인되면서 추가 급락 우려가 완화됐고, 외국인 투자자들은 삼성전자와 SK하이닉스를 중심으로 4조 6천억 원 넘게 순매수했습니다.\n\n그러나 주 후반 미국 오픈AI가 최신 모델의 부진으로 4분기 매출 목표 달성에 난항을 겪고 있다는 소식이 전달되며 시장 심리가 다시 위축됐습니다. 이 여파로 외국인을 중심으로 투매가 발생해 코스피는 장 막판 5% 넘게 급락하며 주중 상승분의 일부를 반납했습니다.\n\n증권가에서는 6거래일 연속 급반등에 따른 차익실현 매물과 미 연방공개시장위원회(FOMC) 회의를 앞둔 경계심리가 복합적으로 작용한 결과로 보고 있습니다. 전문가들은 오픈AI 수익성과 엔비디아 규제 관련 불확실성은 남아있지만, 반도체 실질 수요와 장기 이익 전망 자체가 훼손된 것은 아니라고 분석했습니다."
-      },
-      "publishers": [
-        {
-          "name": "연합뉴스",
-          "title": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'…코스피 향배는",
-          "url": "https://www.yna.co.kr/view/AKR20261205028400008"
-        }
-      ],
-      "keywords": [
-        "코스피",
-        "오픈AI",
-        "증권시장안정펀드",
-        "반도체",
-        "외국인순매수"
-      ],
-      "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120413180001300_P2.jpg"
-    },
-    {
-      "id": "news-20261206-012",
-      "headline": "이상기후에 짓눌린 농수산업…가을비·고수온에 농작물 피해와 어획량 급감",
+      "id": "news-20261207-018",
+      "headline": "출산으로 겪는 고용·소득 불이익, 일자리 안정성에 따라 두 배 이상 격차",
       "category": "경제",
       "categories": [
         "경제"
       ],
       "summary": {
-        "overview": "올가을 잦은 비와 수온 상승 등 기후변화 여파로 농작물 파종과 수확이 지연되고 해양 어종이 변하는 등 농수산업 현장의 피해가 누적되고 있습니다. 10월 전국 강수량이 평년의 1.7배를 기록하면서 논콩 수확과 맥류 파종이 차질을 빚었고, 밭작물 수발아와 감귤 수부증 등 채소와 과일의 생육 장해로 이어져 농산물 가격을 밀어 올렸습니다.\n\n기상 재해가 빈번해지면서 농작물재해보험금 지급 규모가 급증한 가운데, 강한 엘니뇨 영향으로 따뜻한 겨울 이후 찾아올 갑작스러운 한파나 봄철 저온 피해 등 추가 농가 타격이 우려됩니다.\n\n해양 생태계 역시 수온 상승으로 서식 환경이 변하면서 연근해 오징어 어획량이 과거 대비 10분의 1 수준으로 줄었습니다. 명태와 도루묵 같은 냉수성 어종 어획량은 급감한 반면 방어와 삼치 등 난류성 어종 어장이 북상하는 등 어장 지도가 바뀌고 있으며, 고수온에 노출된 양식장 어류 폐사도 끊이지 않고 있습니다."
+        "overview": "여성이 첫 자녀를 출산한 뒤 겪는 고용과 소득 감소 폭이 출산 전 일자리의 안정성에 따라 두 배 이상 차이 난다는 분석이 나왔습니다. 한국노동연구원 패널 워킹페이퍼에 실린 세계은행 김새일 연구원의 보고서에 따르면, 첫 자녀 출산 후 여성은 남성 대비 고용에서 53%, 노동소득에서 59%의 페널티를 받는 것으로 나타났습니다.\n\n이러한 불이익은 안정적인 직장에 종사했을수록 눈에 띄게 줄어들었습니다. 공공부문 여성의 고용 페널티는 28%에 그쳤으나 비공공부문은 62%에 달했고, 소득 페널티 역시 공공부문 37%, 비공공부문 71%로 큰 격차를 보였습니다. 사회보험 미가입 등 불안정한 일자리에 종사하던 여성은 출산 후 소득 페널티가 100%까지 치솟았으며, 300인 미만 사업장과 비노조원 집단에서도 감소 폭이 훨씬 컸습니다.\n\n반면 남성은 출산 전 일자리 조건과 관계없이 고용과 소득 경로에 유의미한 변화를 보이지 않았습니다. 연구진은 노동시장의 이중구조가 성별 격차를 넘어 가구 간 소득 불평등으로 번질 수 있다고 짚으며, 취약한 중소기업 일자리를 중심으로 육아휴직 대체인력 확보와 복직 지원 같은 정책을 집중해야 한다고 밝혔습니다."
       },
       "publishers": [
         {
           "name": "연합뉴스",
-          "title": "비에 썩은 귤·줄어든 오징어…농수산업 덮친 이상기후",
-          "url": "https://www.yna.co.kr/view/AKR20261205026700030"
+          "title": "출산 불이익에도 노동시장 이중구조…일자리 따라 두배 격차",
+          "url": "https://www.yna.co.kr/view/AKR20261206031900530"
         }
       ],
       "keywords": [
-        "이상기후",
-        "농수산업",
-        "농작물 피해",
-        "수온 상승",
-        "어획량 감소"
+        "출산 페널티",
+        "노동시장 이중구조",
+        "고용 격차",
+        "소득 불평등",
+        "한국노동연구원"
       ],
-      "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113019070001300_P2.jpg"
+      "image_url": "https://img.yna.co.kr/photo/cms/2017/12/26/03/C0A8CA3D0000016091D78FA00000FB81_P2.jpeg"
     },
     {
-      "id": "news-20261206-013",
-      "headline": "내년 서울 아파트 전세 갱신 만기 3만4천건…신규 보증금과 격차 1.7억원 육박",
+      "id": "news-20261207-019",
+      "headline": "금감원, 고교 '금융과 경제생활' 담당 교사 대상 겨울방학 연수 진행",
       "category": "경제",
       "categories": [
         "경제"
       ],
       "summary": {
-        "overview": "서울 아파트 전세 시장에서 계약갱신요구권을 행사했던 전세계약 3만 4천여 건이 내년에 만기를 맞이합니다. 갱신 당시 보증금과 최근 체결되는 신규 전세 보증금을 비교한 결과, 중앙값 기준으로 보증금 격차가 1억 7,250만 원에 달하는 것으로 나타났습니다.\n\n조사 대상 계약의 96.5%에서 신규 보증금이 갱신 보증금보다 높았으며, 송파구 헬리오시티 등 일부 대단지에서는 격차가 4억 원 이상 벌어진 사례도 확인됐습니다. 세입자가 갱신요구권을 이미 사용한 만큼, 만기 후 재계약 시 대폭 상승한 보증금을 감당하지 못해 다른 지역이나 저렴한 주택으로 이동해야 하는 상황이 늘어날 것으로 보입니다.\n\n올해 서울 아파트 전세가격지수 누적 상승률은 9.68%로 지난해 같은 기간 상승률을 크게 웃돌고 있습니다. 여기에 주요 단지의 재건축 이주 수요와 내년도 신규 입주 물량 부족이 더해지면서 전월세 시장의 매물 가뭄과 가격 상승 압력은 한층 심화할 전망입니다."
+        "overview": "금융감독원이 일선 고등학교 교사를 지원하기 위해 겨울방학 금융과목 교사 연수 프로그램을 마련하고 오는 15일까지 참가 신청을 받습니다.\n\n이번 연수는 고등학교 선택 과목으로 새롭게 도입된 '금융과 경제생활'의 원활한 교육 현장 안착을 돕기 위해 기획됐습니다. 연수 일정은 내년 1월 13일부터 15일까지 사흘간 이어집니다.\n\n참여를 희망하는 교사는 금융감독원 e-금융교육센터 공식 누리집을 통해 온라인으로 접수할 수 있습니다. 최종 대상자 선정 결과는 이달 22일 발표될 예정입니다."
       },
       "publishers": [
         {
           "name": "연합뉴스",
-          "title": "서울 아파트 전세 갱신분 3만4천건 내년 만기…보증금 1.7억↑",
-          "url": "https://www.yna.co.kr/view/AKR20261205037600003"
+          "title": "[게시판] 금감원, 겨울방학 금융과목 교사 연수…15일까지 신청",
+          "url": "https://www.yna.co.kr/view/AKR20261206025300002"
         }
       ],
       "keywords": [
-        "전세 보증금",
-        "계약갱신요구권",
-        "서울 아파트",
-        "전세난",
-        "주거비 부담"
+        "금융감독원",
+        "교사 연수",
+        "금융과 경제생활",
+        "금융교육",
+        "e-금융교육센터"
       ],
-      "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/10/20/PYH2026102011700001300_P2.jpg"
+      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/06/AKR20261206025300002_01_i_P2.jpg"
     },
     {
-      "id": "news-20261206-014",
-      "headline": "AI 메모리 반도체 급등발 '칩플레이션' 여파…IT기기·내구재 물가 17년 만에 최대 상승",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "IT/과학"
-      ],
-      "summary": {
-        "overview": "인공지능(AI) 투자 확대로 메모리 반도체 가격이 오르면서 완제품 가격까지 끌어올리는 '칩플레이션' 현상이 가시화되고 있습니다. 컴퓨터와 태블릿PC 등 주요 IT 기기 가격이 폭등함에 따라 지난달 내구재 물가는 17년 2개월 만에 가장 큰 폭으로 상승했습니다.\n\n국가데이터처 수치에 따르면 지난달 컴퓨터 물가는 전년 대비 25.1% 올라 내구재 품목 중 가장 높은 상승률을 기록했습니다. 태블릿PC 등 휴대용 멀티기기 역시 24.3% 올랐으며 휴대전화기도 10.8%의 높은 상승세를 보였습니다. 글로벌 AI 서버 및 데이터센터 수요가 범용 메모리 반도체 공급을 흡수하면서 완제품 제조업체의 원가 부담이 커진 탓입니다.\n\n이 같은 고물가 흐름은 가전제품, 식탁·소파 등 가구, 전기차로까지 확산하는 양상입니다. 전문가들은 내구재 가격 부담이 가계의 소비 여력을 제약해 내수 침체와 민간 소비 감소로 이어질 수 있다고 경고하고 있습니다."
-      },
-      "publishers": [
-        {
-          "name": "연합뉴스",
-          "title": "칩플레이션 직격탄…컴퓨터 물가 25.1%↑·태블릿PC 등 24.3%↑",
-          "url": "https://www.yna.co.kr/view/AKR20261204174400002"
-        }
-      ],
-      "keywords": [
-        "칩플레이션",
-        "내구재 물가",
-        "컴퓨터 물가",
-        "메모리 반도체",
-        "민간 소비"
-      ],
-      "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/04/09/PYH2026040914520001300_P2.jpg"
-    },
-    {
-      "id": "news-20261206-015",
-      "headline": "5대 은행 중 2곳 연간 가계대출 목표 초과…연말 대출 조이기 기조 지속",
+      "id": "news-20261207-020",
+      "headline": "서울신보·신한은행, 청년 외식창업 지원 협약…4년간 12억원 투입",
       "category": "경제",
       "categories": [
         "경제",
         "비즈니스"
       ],
       "summary": {
-        "overview": "연말을 앞두고 5대 시중은행 중 2곳의 가계대출 증가액이 금융당국의 연간 관리 목표치를 이미 크게 넘어섰습니다. 5대 은행 전체 기준으로는 약 1조 4천억 원의 추가 대출 여력이 남아 있지만, 은행권 전반은 대출 조이기 기조를 고수하고 있습니다. 내년도 대출 한도 산정 시 받을 수 있는 불이익을 방지하고 연말 대출 쏠림 현상에 대비하기 위한 조치입니다.\n\n앞서 금융당국은 지난 8월 실수요자 중심의 집단대출을 총량 규제 대상에서 제외하며 은행별 가계대출 연간 증가 목표치를 조정했습니다. 규제 개편 이후 집단대출을 제외한 5대 은행의 총량 관리 대상 대출 증가액은 5조 7천25억 원으로, 연간 목표치인 7조 1천100억 원에는 미달한 상태입니다. 부동산 거래 감소와 주식시장 열기 둔화로 전반적인 가계대출 증가세는 주춤해진 양상입니다.\n\n그러나 일부 은행의 경우 연간 목표치를 적게는 2천600억 원에서 많게는 7천억 원 이상 초과해 비상이 걸렸습니다. 한도를 맞추지 못할 경우 내년 대출 영업에 제약을 받게 되는 만큼 해당 은행들은 추가적인 가계대출 감축 방안을 다각도로 검토하고 있습니다. 아울러 연말 마이너스통장 인출이나 입주 예정 아파트의 주택담보대출 실행 등 변수가 남아 있어 주요 은행들의 대출 한도 제한 조치는 당분간 이어질 전망입니다."
+        "overview": "서울신용보증재단이 신한은행과 '서울시 프렙 아카데미 성공 창업자 육성을 위한 업무협약'을 체결했습니다. 서울시 프렙 아카데미는 외식업 창업을 준비하는 서울 청년에게 브랜딩과 상권 분석 이론부터 메뉴 개발 실습, 품평회까지 12주간 전 과정을 교육하는 프로그램입니다.\n\n이번 협약에 따라 신한은행은 내년부터 4년간 매년 3억원씩 총 12억원을 지원합니다. 이는 기존 지원 규모보다 50% 늘어난 수준으로, 신한은행은 교육기관 추천과 운영 노하우 공유도 함께 진행합니다.\n\n올해 10월 말 기준 프렙 아카데미 수료생 매장의 누적 생존율은 89.1%를 기록했습니다. 3년 이상 생존율 역시 81.8%로 나타나 서울시 외식업 평균치인 47.6%를 크게 웃돌았습니다.\n\n서울신보는 늘어난 재원을 바탕으로 실습 교육을 확대하고 메뉴 경쟁력 검증 과정을 한층 강화할 계획입니다. 내년 정규과정은 상·하반기 두 차례 운영하며 상반기 교육생은 2~3월 중 모집합니다."
       },
       "publishers": [
         {
           "name": "연합뉴스",
-          "title": "5대 은행 중 2곳 가계대출 연간 목표 초과…대출 조이기 지속",
-          "url": "https://www.yna.co.kr/view/AKR20261205043400002"
+          "title": "서울신보-신한은행, 청년 외식창업가 육성협약…4년간 12억 지원",
+          "url": "https://www.yna.co.kr/view/AKR20261206029600004"
         }
       ],
       "keywords": [
-        "가계대출",
-        "시중은행",
-        "총량규제",
-        "주택담보대출",
-        "금융당국"
+        "서울신용보증재단",
+        "신한은행",
+        "프렙 아카데미",
+        "외식 창업",
+        "생존율"
       ],
-      "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/10/30/PYH2026103008430001300_P2.jpg"
-    },
-    {
-      "id": "news-20261206-016",
-      "headline": "유통 병목 해소 나선 고려대 휴학생…유럽 K뷰티 플랫폼 ‘로코코’ 창업",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "글로벌",
-        "비즈니스"
-      ],
-      "summary": {
-        "overview": "고려대학교 통계학과 재학생 김민희 씨가 유럽 시장 내 K뷰티 유통 구조를 개선하기 위해 뷰티 플랫폼 '로코코'를 창업했습니다. 졸업을 앞두고 휴학을 결정한 김 대표는 현지 유통 병목 현상이 한국 화장품 브랜드의 경쟁력을 저해하고 있다고 판단했습니다.\n\n유럽 현지 매장 구석에 진열된 K뷰티 제품들이 저가 상품으로 전락할 위험이 있다는 문제의식에서 출발하여, 체계적인 현지 유통망 구축에 힘쓰고 있습니다. 로코코는 유럽 현지 유통 체계를 효율화하여 국내 우수 뷰티 브랜드의 해외 진출을 지원하는 전략을 펼치고 있습니다."
-      },
-      "publishers": [
-        {
-          "name": "매일경제",
-          "title": "명문대 졸업 앞두고 휴학한 딸…‘정주영 정신’ 외치며 유럽행 비행기 탔다",
-          "url": "https://www.mk.co.kr/news/business/12226962"
-        }
-      ],
-      "keywords": [
-        "K뷰티",
-        "로코코",
-        "김민희",
-        "유럽 유통",
-        "청년 창업"
-      ],
-      "image_url": "https://pimg.mk.co.kr/news/cms/202612/06/news-p.v1.20261204.c894a4c24a6c41488a9df529b8adfef2_R.png"
-    },
-    {
-      "id": "news-20261206-017",
-      "headline": "글로벌 가격 경쟁 심화 속 정부가 국산 전기차 지원에 나서는 이유",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "비즈니스"
-      ],
-      "summary": {
-        "overview": "한국 경제를 이끌어온 자동차 산업이 최근 글로벌 시장의 거센 도전에 직면했습니다. 해외 완성차 업체들이 가격 경쟁력을 앞세워 공격적으로 시장을 확장하면서 국내 자동차 업계의 부담이 가중되는 실정입니다.\n\n정부는 이에 대응해 세금 혜택과 구매 보조금, 신규 제도 마련 등 다각적인 지원 정책을 추진 중입니다. 이러한 지원은 단순히 특정 기업을 돕는 차원을 넘어, 국가 핵심 산업의 기술 주도권을 지키고 부품 공급망과 고용 시장을 보호하려는 조치입니다.\n\n미래 모빌리티 시장의 주도권 다툼이 치열해지는 상황에서 국산 전기차의 자생력을 키우기 위한 정책적 뒷받침이 당분간 지속될 것으로 보입니다."
-      },
-      "publishers": [
-        {
-          "name": "매일경제",
-          "title": "세금 혜택에 보조금·신규제도까지...국산 전기차를 왜 지원하는 거죠? [뉴스 쉽게보기]",
-          "url": "https://www.mk.co.kr/news/economy/12226147"
-        }
-      ],
-      "keywords": [
-        "전기차",
-        "자동차산업",
-        "보조금",
-        "세금혜택",
-        "산업정책"
-      ],
-      "image_url": "https://pimg.mk.co.kr/news/cms/202612/04/news-p.v1.20261204.2144d779bf214fa4972d2adba763ad99_R.png"
-    },
-    {
-      "id": "news-20261206-018",
-      "headline": "냄새 민감도와 정치적 성향의 상관관계를 조명한 신간 '후각, 그 기묘한 초능력'",
-      "category": "IT/과학",
-      "categories": [
-        "경제",
-        "IT/과학"
-      ],
-      "summary": {
-        "overview": "스웨덴 스톡홀름대학교 심리학 연구진의 흥미로운 연구 결과를 담은 신간 '후각, 그 기묘한 초능력'이 출간되었습니다. 이 책은 인간의 후각과 심리 상태, 정치적 성향 사이의 은밀한 연결고리를 조명합니다.\n\n책에 따르면 혐오스러운 냄새에 예민하게 반응하고 쉽게 거부감을 느끼는 사람일수록 보수적인 정치 성향을 띨 확률이 높습니다. 연구진은 신체적 감염 위험으로부터 자신을 보호하려는 생체 방어 기전이 사회적 신념 형성에도 깊게 관여한다는 분석을 내놓습니다.\n\n수르스트뢰밍과 같은 극단적인 악취 음식 사례를 포함해, 후각이 단순히 냄새를 맡는 감각을 넘어 인간의 판단과 행동 양식을 결정짓는 강력한 기전임을 밝혀냅니다. 후각 심리학의 관점에서 인간 본성을 다각도로 탐구한 내용이 눈길을 끕니다."
-      },
-      "publishers": [
-        {
-          "name": "매일경제",
-          "title": "“지하철 시큼한 암내 못견디겠네요”…이런 사람일수록 우파랍니다 [Book]",
-          "url": "https://www.mk.co.kr/news/culture/12226961"
-        }
-      ],
-      "keywords": [
-        "후각",
-        "심리학",
-        "정치성향",
-        "신간",
-        "수르스트뢰밍"
-      ],
-      "image_url": "https://pimg.mk.co.kr/news/cms/202612/06/news-p.v1.20261204.b0791b06cceb4a76a0758eb53c006df6_R.png"
-    },
-    {
-      "id": "news-20261206-019",
-      "headline": "신간 '북극해 그레이트 게임', 강대국 북극 패권 다툼 속 한국의 전략적 가치 조명",
-      "category": "글로벌",
-      "categories": [
-        "경제",
-        "글로벌"
-      ],
-      "summary": {
-        "overview": "지도를 바라보는 관점을 바꾸면 세계를 둘러싼 패권 다툼의 새로운 축이 드러납니다. 신간 ‘북극해 그레이트 게임’은 북극점을 중심으로 세계지도를 새로 그리며 지구촌 안보와 경제의 주도권이 북극해로 이동하는 현상을 깊이 있게 조명합니다. 미국, 러시아, 중국을 비롯한 주요 강대국들은 이미 북극해의 풍부한 자원과 단축된 해상 항로를 확보하기 위해 치열한 물밑 경쟁을 벌이고 있습니다.\n\n이 책은 강대국들의 거대한 야망 속에서 한국이 가진 기술적 강점과 전략적 중요성에 집중합니다. 극지 운항에 필수적인 쇄빙선 건조 능력과 해양 플랜트 기술 분야에서 한국 조선업은 독보적인 우위를 점하고 있습니다. 강대국들이 북극해 진출 목표를 실현하기 위해서는 한국과의 기술 협력이 필수적임을 책은 분명히 지적합니다.\n\n북극해 개척은 단순한 지역 개발을 넘어 미래 글로벌 공급망과 에너지 지형을 뒤흔들 핵심 변수로 떠올랐습니다. 신간은 기후 변화가 가져온 세계 질서의 재편 과정에서 한국이 나아가야 할 정교한 전략적 방향과 해양 비전을 제시합니다."
-      },
-      "publishers": [
-        {
-          "name": "매일경제",
-          "title": "트럼프·푸틴·시진핑 노리는 ‘이곳’…한국 도움 없이는 꿈도 못꾼다 [Book]",
-          "url": "https://www.mk.co.kr/news/culture/12226960"
-        }
-      ],
-      "keywords": [
-        "북극해 그레이트 게임",
-        "북극해 패권",
-        "지정학",
-        "조선 기술",
-        "신간"
-      ],
-      "image_url": "https://pimg.mk.co.kr/news/cms/202612/06/news-p.v1.20261204.b3325de75d154b1eada92aecc3819727_R.png"
-    },
-    {
-      "id": "news-20261206-020",
-      "headline": "개인화된 스마트폰 시대, 인터넷 밈으로 소속감 찾는 현대인들",
-      "category": "비즈니스",
-      "categories": [
-        "경제",
-        "비즈니스",
-        "IT/과학"
-      ],
-      "summary": {
-        "overview": "스마트폰과 인공지능 기술의 발전으로 개인 맞춤형 콘텐츠 소비가 일상화되면서 현대인들은 저마다 파편화된 세계에 거주하고 있습니다. 취향과 관심사가 철저하게 개인화된 환경 속에서 사람들은 역설적으로 타인과의 연결과 소속감을 더욱 갈망합니다.\n\n이러한 상황에서 인터넷 '밈(Meme)'은 파편화된 개인들을 하나로 묶어주는 새로운 소통 매개체로 작동합니다. 나이나 계층을 넘어 밈을 공유하고 유희하는 과정에서 현대인들은 가상 공간 내 연대감을 확인하고 집단에 속해 있다는 안도감을 얻습니다.\n\n해당 도서는 밈이 단순한 유행이나 오락거리를 넘어, 디지털 시대에 파편화된 개인들이 타인과 교류하고 소속감을 확인하는 핵심 문화 도구로 자리 잡았음을 깊이 있게 분석합니다."
-      },
-      "publishers": [
-        {
-          "name": "매일경제",
-          "title": "“나이먹고 인터넷 밈 심취한 동료, 왜 이러죠?”...소속감 느끼는 현대인 [Book]",
-          "url": "https://www.mk.co.kr/news/culture/12226959"
-        }
-      ],
-      "keywords": [
-        "인터넷 밈",
-        "개인화",
-        "소속감",
-        "디지털 문화",
-        "소통"
-      ],
-      "image_url": "https://pimg.mk.co.kr/news/cms/202612/06/news-p.v1.20261204.6ca828f547d74a9b91352ce88f96e283_R.png"
+      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/06/AKR20261206029600004_02_i_P2.jpg"
     }
   ]
 }
