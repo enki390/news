@@ -1,300 +1,130 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T07:20:34.922197+09:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T12:00:16.844972+09:00",
   "total_count": 20,
   "news_items": [
     {
-      "id": "news-20261207-001",
-      "headline": "사우디 수도 랜드마크 파이살리아 타워, 후티 반군 드론 공격으로 피격",
-      "category": "글로벌",
+      "id": "news-20261208-001",
+      "headline": "산업통상자원부, 사이버공격 피해 입은 LG에너지솔루션 현장 방문 조사 착수",
+      "category": "경제",
       "categories": [
         "경제",
-        "글로벌"
+        "글로벌",
+        "비즈니스",
+        "IT/과학"
       ],
       "summary": {
-        "overview": "사우디아라비아 수도 리야드의 상징적인 랜드마크인 알 파이살리아 타워가 예멘 후티 반군이 날려 보낸 드론 공격을 받았습니다.\n\n이번 공격은 사우디아라비아의 도심 핵심 상업지구와 주요 기반 시설을 겨냥한 후티 반군의 무인기 습격의 일환으로 파악됩니다.\n\n알 파이살리아 타워는 리야드 중심가에 위치한 대형 복합 건축물로, 주요 금융 기관과 상업 시설이 집중되어 있어 이번 피격에 따른 파장이 커지고 있습니다.\n\n사우디 방위 당국은 즉각 현장 수습 및 경계 태세를 강화했으며, 추가적인 무인기 도발 가능성에 대비해 방공망을 점검하고 있습니다.\n\n중동 지역 내 군사적 충돌 우려가 재차 고조됨에 따라, 향후 국제 유가 변동과 물류 안전성 등 글로벌 경제 시장에도 불안감이 확산하고 있습니다."
-      },
-      "publishers": [
-        {
-          "name": "MBC 뉴스",
-          "title": "사우디 수도 랜드마크 파이살리아 타워, 후티 드론에 피격",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UM0FXWExhNlk5Vno4OEZfUGpybXNOSk5lTWkyOFM5UGQ1OHU0MTliRUVVVVhhY1BNSnh0YTlvX1ZOZklkUktvWG5JOUIzbUNGVlNKWDYxTzZvcWx1ejQ1dHVUdm02djhhR181Z3M1dmg3V3BD0gF0QVVfeXFMT1lqWGpYV0ktcHFrTjVrb2NLLS1SUDhHcWhBUUl6RUpFZHJBN0pBZjdjYlJMeE1zbVd1OC1zdm1qV2xoT0Ytc0NGa3JTalNsTzBPOUdrNDl5ZkhJZURrN3JDUlUwWmloVDJNQ25ST2UwdEVBSms?oc=5"
-        },
-        {
-          "name": "YTN",
-          "title": "사우디 수도 초고층빌딩 드론 피격...\"큰 폭발\"",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtYnNVVWU3R0RES1g5R1RUcXhKaVJsNElLb2ZFdDYzdURLY3pnNkdFaHdvLTJJVGppLWxLNzdRU0oxTmFqSGZRNkdiaHBWYmhCUklEMFVlNVJXZU5DT3c?oc=5"
-        },
-        {
-          "name": "YTN",
-          "title": "후티, 사우디 수도 초고층빌딩 공격...\"부상자 없어\"",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wQXBYN0tWMUE4UERfZ1NMUjlUSEhFSFJwVTlkd0tpZEZHa2J0anFJbFVicjJkam9TS080V3M2ODl3UzVsX3ItdDNiRWZqY1dkNjhJRk1OdUxaMlVDTkE?oc=5"
-        }
-      ],
-      "keywords": [
-        "사우디아라비아",
-        "후티 반군",
-        "드론 피격",
-        "알 파이살리아 타워",
-        "중동 긴장"
-      ],
-      "image_url": "https://picsum.photos/seed/news-20261207-001/600/400"
-    },
-    {
-      "id": "news-20261207-002",
-      "headline": "빅터 차 \"북한, 중·러에 대한 불신으로 트럼프와 정상회담 나설 가능성 있어\"",
-      "category": "글로벌",
-      "categories": [
-        "글로벌"
-      ],
-      "summary": {
-        "overview": "빅터 차 미국 전략국제문제연구소(CSIS) 한국석좌는 북한이 중국 및 러시아와의 관계에서 갖는 뿌리 깊은 불신을 해소하기 위해 도널드 트럼프 미국 대통령 당선인과의 대화에 나설 가능성이 있다고 분석했습니다.\n\n북한이 최근 러시아와의 밀착을 강화하고 있으나 역사적으로 중·러 양국에 대한 경계심을 완전히 거두지 않은 상태입니다. 이러한 구조적 불신 속에서 미국과의 직접 협상을 통해 외교적 활로를 찾으려 할 수 있다는 관측이 나옵니다.\n\n트럼프 2기 행정부 출범을 앞두고 북미 간 정상 외교가 재개될지 관심이 쏠리는 가운데, 북한 지도부가 대미 협상 카드를 전략적으로 저울질하고 있다는 분석이 제기됩니다."
+        "overview": "산업통상자원부가 최근 사이버공격으로 피해를 입은 LG에너지솔루션 현장을 직접 방문해 정밀 조사를 진행하고 있습니다.\n\n이번 조사는 해킹 침투 경로와 피해 규모를 정확히 파악하고 주요 국가 핵심 기술 유출 여부를 점검하기 위해 추진되었습니다.\n\n정부는 현장 점검을 통해 보안 취약점을 진단하고 추가적인 사이버 위협에 대응할 할 방안을 마련할 계획입니다.\n\n아울러 관련 업계와 협력하여 주요 산업 공급망에 대한 정보보안 관리 체계를 한층 강화할 예정입니다."
       },
       "publishers": [
         {
           "name": "KBS 뉴스",
-          "title": "빅터차 “북한, 깊은 중·러 불신에 트럼프 회동 받을 수도”",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3OFRvaDdNeHlwcFJFQzB3QWlNMDVJVS1RNzk2MTB4UXRCZXBYWTk4dTZKWVBITFNBNkNuaGZDT05xUkpjeHdfSldWX0VGdmZBODNFSzcxaVFPdDA?oc=5"
+          "title": "산업부, 사이버공격 피해 LG엔솔 현장 방문 조사",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Idzl3ZVU1Y0ViWnhHNUxCZjE1TElPMU54eW95QmVzSmM5VXdka1RwenlFZkZMM0RvbXRlNjdLLTlZMWVqanpYemRkWHJabzQyYXJ0bHlhMFFHM3NjNERkSnRNRDhkQQ?oc=5"
         },
         {
           "name": "MBC 뉴스",
-          "title": "빅터차 \"北, 깊은 중·러 불신에 트럼프 회동 제안 받을 수도\"",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DdWFucl9QckV2TFZXdk81NWhtTW80YWlTMmxySG1Famo4S2txeWlvQjRqcHh2MFdYSjZQa2h0R0xmeVNWQ2VYRmxvV2dkN2hSczhkcHRsRy1pMkJ2d3hSOVBEUzg3aUpKVDVmLVVqdEM3M3N10gF0QVVfeXFMUENVWUdjTW9qV3Rqb0x2bUdyeEFsWGVMS0JqcjhNdkJpa3puUHBOeU1OdDd6NUlVbWtjSW1qQm5uZjN1ZnVWdU9RZWthbmFBTEJrTk5Qb1Y5SUdnUElkdmJQaXdLX1JsQkR2eHo0VmxwcEVaemE?oc=5"
+          "title": "LG에너지솔루션 \"사이버공격으로 중단된 생산시설 15곳 중 13곳 재개\"",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52U2x3TXV3YU5BRXlsZVV4SGpLSHRkS1I1ejdzeWZmR3ZrZlpRSHBXUkQ2S2FHZWhnY0FNMGsxMEJlX0xaRTRZY0xjZklsTC1ESjNpNkNjajc1dVY3dXllemFVOG9qQlhTcE5JWml0T21JUkJ20gF0QVVfeXFMUGJid1Y4OU43dzNsNy05bGgxc3d1c2ZUWXFLWG5KQ3NGZXIyMHNJWHBuZ2k2T1dwVXdBcGFubFVsY1UxTG9GbkdKdFBEQ3RVOFNBSjJRdXlUOUpHeFNTQWhsUGhIaUhSWkZPamZ5bTVHelNmYW4?oc=5"
         },
         {
           "name": "YTN",
-          "title": "빅터차 \"북, 깊은 중·러 불신에 트럼프 회동 제안 받을 수도\"",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PUThSamVueEZseEtNem5XcWlXbmxhZlIxNTBkek5CUHpOeGloemhZdi1MNHhWT19fZWJ6akh2aFVCOHloZldQal9qcHE5aWRiM0tRMHFBanlTSFBreUE?oc=5"
-        },
-        {
-          "name": "YTN",
-          "title": "백악관 새 대변인 \"트럼프, 북한과 팔씨름처럼 '대언론투사' 원해\"",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10Wk90V1FzbC1vYUhBMWc5ekxaNGUxbEw4LXl5Nnlfank0RnNOeTRNcjFuZXhwUlJzN1pQRnd0enNjZ0dzcGZMcXJ6SXB2MkJqbnZiYTU1TlY2RnZCN1E?oc=5"
+          "title": "LG엔솔, 사이버 공격에 셧다운...LG CNS도 공격 정황",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pS3JrSkthZTR6QXZhQ2d5YXBWaXZPSWFudTJQaHRqdzZoUHdVdG9va0EyRGxDNE40NDBUb2kyS1dsamIwWnMyeGo3ZEpHdWJJUzdneDRMWjNFT0p1NUE?oc=5"
         }
       ],
       "keywords": [
-        "빅터차",
-        "북미회담",
-        "트럼프",
-        "북한",
-        "중러불신"
+        "산업통상자원부",
+        "사이버공격",
+        "LG에너지솔루션",
+        "현장조사",
+        "보안점검"
       ],
-      "image_url": "https://picsum.photos/seed/news-20261207-002/600/400"
+      "image_url": "https://picsum.photos/seed/news-20261208-001/600/400"
     },
     {
-      "id": "news-20261207-003",
-      "headline": "증시 조정 여파에 자산운용사 3분기 순익 94% 급감…10곳 중 6곳 적자",
+      "id": "news-20261208-002",
+      "headline": "국제유가, 공급 과잉 전망 우세 속에 1.9% 하락 마감",
       "category": "경제",
       "categories": [
         "경제",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "국제유가가 장중 혼조세를 거친 끝에 1.9% 하락하며 장을 마감했습니다.\n\n이번 유가 하락은 시장 내에서 공급 과잉에 대한 전망이 점차 힘을 얻었기 때문으로 분석됩니다.\n\n원유 수요 둔화 가능성과 주요 생산국들의 공급량 유지가 맞물리면서 가격 하방 압력이 한층 커졌습니다.\n\n시장 참가자들은 수급 불균형 우려에 무게를 두며 매도세를 늘렸고, 이는 유가 하락으로 직결되었습니다.\n\n향후 글로벌 경기 동향과 주요 산유국들의 공급 정책 변화가 유가 향방을 결정할 핵심 변수로 작용할 전망입니다."
+      },
+      "publishers": [
+        {
+          "name": "KBS 뉴스",
+          "title": "국제유가, 혼조세 끝 1.9% 하락 마감…공급 과잉 전망 우세",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBycmRReVVLYndaZlZoN0wyMGd2UkxHdktseVlEVTZiaFpseDJsdmgzckpHUU5ndGxaeVZOOUNxNDNxTDJmVGZsQkRxV1o2OERoakVGQUJESVNZVzlkZlZaYmNYXzl1UQ?oc=5"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "국제유가, 혼조세 끝 1.9% 하락 마감‥공급 과잉 전망 우세",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wS0pWV2NQRWwzcXN1Q1UxMXc2WkhLLVNIOS1uWXEtQ0hEZnJXQkhVakxGa3JCMVFITXptOWRpcUxxLW1EX2lqcGpicndUYU5VdE9PN3NETDBwYlZ5S2FNdFpNLVlsbWl4YmI1Z2dBY2ZPN1JU0gF0QVVfeXFMTlBrU2FMbUpsY3NyNHJYTFpiRG1DWXFyM3UtSllheXJUS2RIa1A1bW9VQUJLWEFpQm1pLUhjanFnWGJxUzE2RUhIYTFVV3ZUbjdUSEphcmVaSlR6b1F2bUlubkhJY1d4U2tqNTJ0bHRzVE8yT3U?oc=5"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "뉴욕증시, 테슬라-스페이스X 합병 무산에 하락 마감",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zbEg5a1g1MkotdU16X01RaGUzaHJTdlY4cW92S0JIZ3NiQ2JNMjJmQ2pDb01JN29Td2xtczBGaG1PM1REOFdoaGtEWTItZnZYRF9MdFl2WHluZEstRXdmVDFJbHRrZEVjN1VPS05TajVOT1lxdl9ibG5B0gF6QVVfeXFMTVhuZExqckFkUC1ZNGd5akZHcC1aSXpxcTNXci1CaTlWQ0xMWEVqTlNXcEFSc1REMFM5aldRbmpoRXlsTVFGcnYzc2F1eUF0bFVMdGdJUnAzVHljUWIzSlJ2NHdjd0dBY3ZiQkYxaXN6MjFvVXdCME12cEE?oc=5"
+        },
+        {
+          "name": "YTN",
+          "title": "국제유가, 혼조세 끝 1.9% 하락 마감...공급 과잉 전망 우세",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UZlJ0LXZQZlJwa2NxR2N4T2pYWkFMaTVYM1c3YWpCVDRoN0dQLVRMRDFmZy1ydzVtTG9UZHIydTdkdDhGelh1VmJJWjZkek5zRDBrc0tpcWZ2N04tamc?oc=5"
+        }
+      ],
+      "keywords": [
+        "국제유가",
+        "공급 과잉",
+        "유가 하락",
+        "원유 시장",
+        "수급 불균형"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261208-002/600/400"
+    },
+    {
+      "id": "news-20261208-003",
+      "headline": "중국 제조업 세계 시장 점유율 30% 돌파와 글로벌 경제 위기 경고",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "글로벌",
         "비즈니스"
       ],
       "summary": {
-        "overview": "올해 3분기 국내 자산운용사의 당기순이익이 1천740억원으로 전 분기 대비 93.5% 급감했습니다. 국내 증시 조정으로 고유자산 증권과 펀드 투자 손실이 커진 데다 운용보수까지 줄어든 영향입니다.\n\n전체 518개 운용사 중 62%에 달하는 321곳이 적자를 기록했습니다. 고유재산 운용에서 발생한 증권투자손익이 5천358억원 적자로 돌아서면서 실적을 크게 끌어내렸습니다.\n\n9월 말 기준 전체 운용자산은 석 달 사이 178조6천억원 감소한 2천598조9천억원으로 집계됐습니다. 코스피 약세와 상장지수펀드(ETF) 순자산 하락으로 공모펀드 자산이 7.5% 줄어드는 등 자산 위축세가 두드러졌습니다.\n\n금융감독원은 주가 변동성 확대 등으로 운용 리스크가 커진 상황을 고려해 재무 건전성이 취약한 운용사를 중심으로 모니터링을 강화할 방침입니다."
+        "overview": "중국이 전 세계 제조업 생산의 30%를 차지하며 압도적인 영향력을 행사하고 있습니다. 이러한 급격한 제조업 집중 현상이 글로벌 공급망과 세계 경제에 새로운 위기를 불러올 수 있다는 경고가 잇따르고 있습니다.\n\n단일 국가가 글로벌 제조업 물량의 3분의 1가량을 공급하면서 세계 경제의 중국 의존도가 급증했습니다. 전문가들은 특정 국가로의 생산 치우침이 지정학적 리스크나 공급망 병목 현상을 유발해 세계 경제 전반의 불확실성을 확대한다고 분석합니다.\n\n중국의 과잉 생산과 저가 물량 공세는 타국의 제조업 기반을 위협하며 무역 갈등을 심화시키고 있습니다. 이에 대응해 세계 주요국들은 자국 산업을 보호하고 공급망을 다변화하기 위해 정책 수단을 강구하고 있습니다."
       },
       "publishers": [
         {
-          "name": "연합뉴스",
-          "title": "증시 조정에 자산운용사 3분기 순익 94% 급감…10곳 중 6곳 적자",
-          "url": "https://www.yna.co.kr/view/AKR20261205051200002"
-        },
-        {
-          "name": "연합인포맥스",
-          "title": "증시 급락에 자산운용사 과반이 3분기 '적자 쇼크'",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aTUtUbEpOY2o4eFR6U1VMdG5uVFNtWjRFUlNjaVF1TXRjbEVXZnJ0MWo3WHo3R3dlTVdlY0pNaGh5Q3psTFhaOVVBdktFRmtCMERpY1hyc3ZIVXRTdmFzTG51UmdTbVJwcHgzejJ4Znc?oc=5"
-        }
-      ],
-      "keywords": [
-        "자산운용사",
-        "당기순이익",
-        "증시 조정",
-        "운용자산",
-        "금융감독원"
-      ],
-      "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120413210001300_P2.jpg"
-    },
-    {
-      "id": "news-20261207-004",
-      "headline": "30억 원대 시세 차익 기대에 반포 청약 열기 고조, 59㎡ 경쟁 치열 전망",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "비즈니스",
-        "IT/과학"
-      ],
-      "summary": {
-        "overview": "서울 서초구 반포동 재건축 최대어 단지가 본격적인 청약 일정에 돌입하면서 수요자들의 관심이 집중되고 있습니다. 3.3㎡당 분양가가 9,768만 원으로 역대 최고 수준을 기록했으나, 주변 시세 대비 최대 30억 원 안팎의 차익을 기대할 수 있어 청약 경쟁이 뜨거울 전망입니다.\n\n시장에서는 최소 4인 가구 만점 기준인 청약 가점 69점 이상이어야 안정권에 들 것으로 내다봅니다. 전체 일반분양 물량 중 약 75%가 전용면적 84㎡에 집중되어 있어, 상대적으로 자금 부담이 덜한 전용 59㎡ 주택형에 가점 높은 수요자들이 대거 몰릴 가능성이 큽니다.\n\n정부 규제로 잔금대출 한도가 2억 원으로 제한되기 때문에 청약 신청자는 철저한 자기자본 조달 계획을 마련해야 합니다. 분양권 지분 불법 거래나 위장 전입 등 부정한 방법으로 당첨될 경우 강력한 형사 처벌과 공급 계약 취소 조치가 따릅니다."
-      },
-      "publishers": [
-        {
-          "name": "매일경제",
-          "title": "당첨되면 시세차익 30억 안팎…로또 반포 124 청약, 59㎡ 경쟁 치열",
-          "url": "https://www.mk.co.kr/news/realestate/12227359"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "외형 키운 CU vs 내실 다진 GS25…편의점 업계 1위 경쟁 치열",
-          "url": "https://www.yna.co.kr/view/AKR20261205001600030"
-        }
-      ],
-      "keywords": [
-        "반포 재건축",
-        "청약 가점",
-        "시세 차익",
-        "분양가",
-        "잔금대출"
-      ],
-      "image_url": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261202.127f5f4921204743895b16e41da12454_R.jpg"
-    },
-    {
-      "id": "news-20261207-005",
-      "headline": "이스라엘 아이젠코트, 4주 협상 끝 47석 '소수정부'로 정권교체 승부수",
-      "category": "글로벌",
-      "categories": [
-        "글로벌"
-      ],
-      "summary": {
-        "overview": "가디 아이젠코트 이스라엘 야샤르당 대표가 연정 구성 마감 시한을 3시간 앞두고 새 정부 출범을 공식 선언했습니다. 지난 총선에서 과반 의석을 확보한 세력이 없는 상황에서, 전직 군 참모총장 출신인 아이젠코트 대표는 베냐민 네타냐후 총리의 장기 집권을 끝내기 위해 47석 규모의 소수정부 구성을 선택했습니다.\n\n협상 과정에서는 핵심 우군이었던 나프탈리 베네트 전 총리가 이탈하는 위기를 겪었으나, 베네트가 이끌던 비야하드당 소속 의원 6명이 전원 야샤르당에 합류하면서 연정 기반을 지켜냈습니다. 반면 뇌관으로 꼽히던 초정통파 유대교 정당 토라유대주의연합(UTJ)과의 병역 면제 협상은 종교계 지도부의 최종 승인을 얻지 못해 결국 결렬되었습니다.\n\n실권 위기에 몰린 네타냐후 총리는 초정통파 지도부에 친서를 보내고 정보기관 동원 및 여론전 의혹까지 불러일으키며 연정 출범 저지에 나섰습니다. 하지만 아이젠코트 대표가 소수정부 출범이라는 정면 돌파를 택하면서 이스라엘 정국은 거센 소용돌이 속으로 들어섰습니다."
-      },
-      "publishers": [
-        {
-          "name": "연합뉴스",
-          "title": "아이젠코트, 4주 가시밭 협상 끝 '소수정부'로 정권교체 승부수",
-          "url": "https://www.yna.co.kr/view/AKR20261207004300079"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "이스라엘 아이젠코트, 새 정부 구성 선언…네타냐후 실각 가시화",
-          "url": "https://www.yna.co.kr/view/AKR20261207003100079"
+          "name": "KBS 뉴스",
+          "title": "“중국, 세계 제조업 30% 장악”…중국發 글로벌 경제위기 경고도",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xbkVseVNxUWdfMlAzdzJ0VHBnenVEbk1XWF81SURRREx6Wk1KcDRwa0diTEVoZEtoX3NQeFJJbmgzTTMybzZJNF9TMkRIbTJ2aHFqbUFKdmQzU0k?oc=5"
         },
         {
           "name": "YTN",
-          "title": "이스라엘 아이젠코트, 새 정부 구성 선언...\"며칠 내로 신임 투표 예정\"",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WY3QxampocS1uNy1ITTl3YmNYOWlxY2d6b3daZjQycGM2djdIeGhFU2hkakV0SkhVaTFYTnBXUHdvTHJCSWQ3MGVWOUlndUhMT05TRnVMdVg5bG4yX1FRX25Hc0xUdFlmdktLYnRpQlJ5YU1lbVE?oc=5"
-        }
-      ],
-      "keywords": [
-        "이스라엘",
-        "아이젠코트",
-        "네타냐후",
-        "소수정부",
-        "정권교체"
-      ],
-      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207004300079_01_i_P2.jpg"
-    },
-    {
-      "id": "news-20261207-006",
-      "headline": "한·아세안 FTA 개선 3차 공식협상 부산서 개최…공급망 등 13개 분야 문안 협의",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "비즈니스",
-        "글로벌"
-      ],
-      "summary": {
-        "overview": "한국과 동남아시아국가연합(아세안·ASEAN)의 자유무역협정(FTA) 개선을 위한 제3차 공식 협상이 7일부터 10일까지 부산에서 진행됩니다.\n\n이번 협상에는 박근오 산업통상부 통상협정정책관과 알파나 로이 싱가포르 에너지무역산업부 국장을 각각 수석대표로 하는 양측 대표단 200여 명이 참석합니다. 양측은 앞서 열린 1·2차 협상 논의를 바탕으로 디지털, 에너지·원자재, 공급망, 지식재산권 등 13개 분과에서 세부 협정문 문안을 조율할 계획입니다.\n\n정부는 글로벌 공급망 재편 속 핵심 파트너로 떠오른 아세안과의 통상 협정 개선을 통해 양측 공동 번영을 뒷받침할 제도적 틀을 마련하겠다는 방침입니다."
-      },
-      "publishers": [
+          "title": "\"중국, 세계 제조업 30% 장악\"...중국발 글로벌 경제위기 경고도",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Xa3lnZHl6VElFODhyTV9KVUh2Q2JyYld1QjQxTHQwanZiR1A5MFgybmVxWW9idGROclVDaUxPX0d1MXJfcEVyeVhLakZXLXVmZ2hISzhQUF92Rmp6ekE?oc=5"
+        },
         {
           "name": "연합뉴스",
-          "title": "한-아세안, 부산서 FTA 개선 3차 공식협상…13개 분야 문안 협의",
-          "url": "https://www.yna.co.kr/view/AKR20261206027700003"
+          "title": "\"중국, 세계 제조업 30% 장악\"…중국發 글로벌 경제위기 경고도",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00TTNqRzlraEhOX2N6bjBDb0FYZHZVdC11SVotRy1DUHBKV28wWnpiZWM2VVBId0wzRXNxdUJ1dGFqQXNFTmN5dlRnZnRPX3FWcU5HSE1Sa2luS1nSAWBBVV95cUxOZ0plWU9UaU45cS1Tc1JmYktUNzhqTGRKOFNWcjJxR1dydTJVYVhNcDF6eUlBWURFdGlXNFR3NmRhblM2NkpHSHlxRHFpN1FvVGR6SVhHbTFzOXRueTNlU2g?oc=5"
         }
       ],
       "keywords": [
-        "한-아세안 FTA",
-        "산업통상부",
+        "중국 제조업",
+        "글로벌 경제위기",
         "공급망",
-        "공식협상",
-        "통상협정"
+        "과잉 생산",
+        "무역 갈등"
       ],
-      "image_url": "https://img.yna.co.kr/photo/cms/2026/01/06/17/PCM20260106000117990_P2.jpg"
+      "image_url": "https://picsum.photos/seed/news-20261208-003/600/400"
     },
     {
-      "id": "news-20261207-007",
-      "headline": "정부, 원스톱 '해외인증지원센터' 내년 1월 출범…상담부터 취득까지 전주기 지원",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "비즈니스"
-      ],
-      "summary": {
-        "overview": "정부가 여러 기관에 흩어져 있던 수출기업의 해외인증 지원 기능을 통합해 원스톱 체계를 마련합니다. 산업통상자원부 국가기술표준원은 내년 1월 한국표준협회에 '해외인증지원센터'를 신설해 상담부터 인증 취득까지 전 과정을 지원한다고 밝혔습니다.\n\n센터는 앞으로 수출 상대국과의 인증 지연 협상을 뒷받침하고 신산업 시험 인프라를 확충하는 등 지원 범위를 넓혀갈 계획입니다. 내년 6월부터는 해외인증·기술규제 정보포털의 인공지능(AI) 챗봇을 고도화해 시범 서비스를 선보입니다. 기업이 제품 사양을 입력하면 최적의 인증 종류와 추천 수출국, 예상 비용과 기간을 맞춤형으로 안내받을 수 있습니다.\n\n한편 국가기술표준원은 7일 서울 세텍(SETEC) 컨벤션센터에서 23개 인증 지원기관과 함께 '해외인증 트렌드 2026' 행사를 열었습니다. 행사 현장에서는 5대 소비재와 제조 분야의 최신 규제 동향을 공유하고 전문가 1대1 현장 상담과 바이어 발굴 지원 안내를 함께 진행했습니다."
-      },
-      "publishers": [
-        {
-          "name": "연합뉴스",
-          "title": "해외인증 상담부터 지원까지 한곳에서…지원센터 내년 출범",
-          "url": "https://www.yna.co.kr/view/AKR20261206027600003"
-        }
-      ],
-      "keywords": [
-        "해외인증지원센터",
-        "국가기술표준원",
-        "수출기업",
-        "원스톱지원",
-        "AI챗봇"
-      ],
-      "image_url": "https://img.yna.co.kr/photo/cms/2020/01/22/50/PCM20200122000250990_P2.jpg"
-    },
-    {
-      "id": "news-20261207-008",
-      "headline": "증시 침체에 공제회·연기금 출자 급감…사모펀드 자금줄 경색",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "비즈니스"
-      ],
-      "summary": {
-        "overview": "올해 상반기 공제회와 연기금의 예탁 자금이 증시로 대거 유입되었으나, 7월 이후 국내 증시가 하락세로 돌아서면서 회수되는 자금 규모가 기대에 크게 미치지 못하고 있습니다. 이에 따라 사모펀드(PEF)로 들어가는 기관 투자자들의 출자금이 급격히 줄어들었습니다.\n\n주요 기관들의 PEF 출자액은 지난해 대비 절반 수준으로 감소했으며, 연기금 역시 신규 출자 규모를 대폭 축소하는 분위기입니다. 자금 공급의 핵심 축인 공제회와 연기금의 돈줄이 막히면서 사모펀드 운용사들은 자금 조달에 심각한 차질을 겪고 있습니다.\n\n이 같은 출자 한파는 기업 인수합병(M&A)과 구조조정 시장 전반의 위축으로 이어질 전망입니다. 자금 유동성이 경색됨에 따라 사모펀드가 주도하던 주요 시장 거래들이 지연되거나 무산될 가능성도 커졌습니다."
-      },
-      "publishers": [
-        {
-          "name": "매일경제",
-          "title": "군인·선생님 돈도 주식에 물렸다…공제회 돈줄 막히자 사모펀드 ‘비상’",
-          "url": "https://www.mk.co.kr/news/stock/12227358"
-        }
-      ],
-      "keywords": [
-        "사모펀드",
-        "공제회",
-        "연기금",
-        "증시 하락",
-        "인수합병"
-      ],
-      "image_url": "https://pimg.mk.co.kr/news/cms/202612/07/news-g.v1.20261206.9ea8df6f7c364b6e9ad75e73cb86c4b4_R.jpg"
-    },
-    {
-      "id": "news-20261207-009",
-      "headline": "고점 대비 급락한 금·은 가격…월가서 원자재 바닥론 솔솔",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "비즈니스",
-        "글로벌"
-      ],
-      "summary": {
-        "overview": "올해 초 강세를 보였던 금과 은 등 주요 원자재 가격이 고점 대비 크게 밀려나며 관련 ETF 수익률도 부진을 겪고 있습니다. 금 가격은 고점 대비 약 30%, 은 가격은 약 60% 급락하며 조정세가 깊어졌습니다.\n\n시장에서는 최근의 가격 하락이 과도하다는 지적과 함께 저점 매수 기회가 다가왔다는 바닥론이 고개를 들고 있습니다. 각국 중앙은행의 꾸준한 금 매입세가 하방을 지지하는 긍정적인 요인으로 꼽힙니다.\n\n글로벌 투자은행 UBS를 비롯한 월가 전문가들은 은을 포함한 주요 귀금속의 반등 가능성에 무게를 두며 향후 원자재 시장의 흐름을 주시하고 있습니다."
-      },
-      "publishers": [
-        {
-          "name": "매일경제",
-          "title": "“금은동 다 녹아내렸는데 지금 살까요”…원자재 반등 신호는 ‘이것’ 봐야",
-          "url": "https://www.mk.co.kr/news/stock/12227357"
-        }
-      ],
-      "keywords": [
-        "원자재",
-        "금",
-        "은",
-        "ETF",
-        "월가"
-      ],
-      "image_url": "https://pimg.mk.co.kr/news/cms/202612/07/news-p.v1.20261204.ba58504a6a304f47bfcc10264808cb4a_R.png"
-    },
-    {
-      "id": "news-20261207-010",
-      "headline": "자본시장 공시 창구까지 뚫렸다… 금융권 덮친 AI 해킹 위협",
+      "id": "news-20261208-004",
+      "headline": "미 AI주 급락 여파에 코스피 하락 출발…삼성전자·SK하이닉스 약세",
       "category": "경제",
       "categories": [
         "경제",
@@ -302,316 +132,508 @@
         "IT/과학"
       ],
       "summary": {
-        "overview": "상장사 실적과 주요 경영 정보를 다루는 공시 시스템에 악성코드가 침투해 상장사 담당자 등 138명의 연락처가 유출되는 사고가 발생했습니다. 같은 시기 금융투자협회 업무관리시스템도 해킹 공격을 받아 내부 연락처가 빠져나갔으며, 협회 측은 인공지능(AI)을 활용한 공격으로 분석했습니다.\n\n해킹 공격이 자본시장의 핵심 정보 창구까지 도달했다는 점에서 금융권 전반의 위기감이 커지고 있습니다. 보안 전문가들은 AI를 도입한 해커 한 명이 수백 명에서 최대 1만 명에 달하는 시스템 분석을 동시에 수행할 수 있어 공격 규모와 파급력이 과거와 비교할 수 없을 만큼 커졌다고 경고합니다.\n\n피해는 금융권 전역으로 확산하는 양상입니다. 금융위원회 집계 결과 최근 두 달 동안 금융회사 37곳에서 40건의 침해사고가 접수됐으며, 유출된 정보는 47만 건을 넘어섰습니다. 일부 가상자산사업자 등에서는 실제로 10억 원 상당의 자산이 탈취당하는 등 현실적인 금전 피해까지 이어지고 있습니다."
+        "overview": "미국 증시에서 인공지능(AI) 관련 종목들이 급락하며 국내 증시에도 하방 압력을 가하고 있습니다. 8일 코스피는 엔비디아를 비롯한 미국 주요 기술주들의 약세 여파로 2%대 하락하며 장을 열었습니다.\n\n국내 반도체 대표 종목인 삼성전자와 SK하이닉스가 동반 내림세를 보이며 증시 전반의 투자 심리를 위축시켰습니다. 다만 장중 개인과 기관 투자자가 매수세로 대응하면서 초기 낙폭을 일정 부분 줄여가는 양상을 나타내고 있습니다."
       },
       "publishers": [
         {
-          "name": "매일경제",
-          "title": "AI가 자물쇠를 흔든다 … 암호 위기 시대의 투자 생존법",
-          "url": "https://www.mk.co.kr/news/stock/12227108"
-        }
-      ],
-      "keywords": [
-        "AI 해킹",
-        "공시 시스템",
-        "금융보안",
-        "정보유출",
-        "자본시장"
-      ],
-      "image_url": "https://pimg.mk.co.kr/news/cms/202612/06/rcv.NEWS1.NEWS1.20261130.2026-11-30T120034_1008239514_FINANCE-STOCK_I_R.jpg"
-    },
-    {
-      "id": "news-20261207-011",
-      "headline": "닮은 듯 다른 재건축과 재개발, 규제와 리스크 따져야 성공한다",
-      "category": "경제",
-      "categories": [
-        "경제",
-        "IT/과학"
-      ],
-      "summary": {
-        "overview": "주택 시장에서 정비사업은 높은 수익률을 기대할 수 있어 투자자들의 발길이 꾸준히 이어지는 분야입니다. 그러나 복잡한 법적 절차와 긴 사업 기간 때문에 접근하기 까다롭다는 평가를 함께 받습니다.\n\n정비사업은 도시 및 주거환경정비법에 따라 엄격한 절차를 밟아야 하며, 단계마다 수많은 규제를 충족해야 사업이 진척됩니다. 이에 따라 사업 진행 방식과 적용받는 법령의 세부 조건을 명확히 파악하는 과정이 선행되어야 합니다.\n\n특히 재건축과 재개발은 겉보기에 유사해 보여도 사업 목적과 대상 지역의 성격에서 큰 차이를 보입니다. 사업 유형에 따라 필요한 초기 자금 규모는 물론 조합원 자격 요건과 마주하는 위험 요소 역시 완전히 다릅니다. 성공적인 투자를 위해서는 두 사업의 근본적인 차이점을 짚고 차별화된 접근법을 세워야 합니다."
-      },
-      "publishers": [
-        {
-          "name": "매일경제",
-          "title": "“비슷한 투자? 완전 달라요” … 재건축·재개발 꼭 확인해야 할 것은",
-          "url": "https://www.mk.co.kr/news/realestate/12227174"
-        }
-      ],
-      "keywords": [
-        "재건축",
-        "재개발",
-        "정비사업",
-        "도시및주거환경정비법",
-        "부동산투자"
-      ],
-      "image_url": "https://pimg.mk.co.kr/news/cms/202612/06/news-p.v1.20261206.761b85355ae8470494ab0d1e8d9a072b_R.jpg"
-    },
-    {
-      "id": "news-20261207-012",
-      "headline": "인공지능 확산에 美 노동시장 양극화 심화…신입 줄고 고연차 베테랑 몸값 급등",
-      "category": "글로벌",
-      "categories": [
-        "경제",
-        "글로벌",
-        "IT/과학"
-      ],
-      "summary": {
-        "overview": "인공지능 기술의 급격한 확산으로 미국 노동시장에서 신입 구직난과 고연차 인력 선호가 엇갈리는 양극화가 뚜렷해지고 있습니다. 구인·구직 사이트 인디드에 따르면 최근 1년간 시니어 직급 구인 공고는 18% 증가한 반면 신입 직급 공고는 소폭 줄었습니다. 일자리 증가세 둔화와 고용시장 침체 속에서도 고임금 숙련 인력을 찾는 수요는 오히려 늘어나는 추세입니다.\n\n기업들은 문서 작성이나 자료 분류 등 과거 신입 직원이 맡던 단순 실무를 인공지능에 넘기고 있습니다. 대신 인공지능 도입을 이끌고 작업 결과물의 오류를 판별할 수 있는 15년 이상 경력자나 기술 임원급 인재 채용에 막대한 보수를 쏟아붓고 있습니다. 실제로 실리콘밸리 스타트업과 주요 서비스 기업들은 인공지능을 주니어 분석가 수준으로 활용하며 신입 채용을 대폭 축소했습니다.\n\n이러한 현상이 길어지면 청년층의 경력 형성이 지연되고 차세대 숙련 인재를 길러내지 못해 장기적으로 경제 전반에 부담을 줄 수 있다는 우려가 나옵니다. 향후 이민 규제 강화로 숙련 인력 공급이 줄어들면 채용 기준이 다시 완화될 수 있다는 시각과 함께, 기술이 한층 더 고도화되면 고위직 자리마저 대체될 수 있다는 전망이 교차하고 있습니다."
-      },
-      "publishers": [
-        {
-          "name": "YTN",
-          "title": "\"미 AI 경제의 승자는 베테랑\"...고연차 구인공고 18% 급증",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fNWY5WHBGZDZkR1FoLVdLWWg5SldvYXQ3QThPRmJFT0VFdHdfWDNTOXIwMVdCdXVxTW9waUROVFZLMGR6d0gwUWpSZEcweTY1ZktnNW1DR1lQTXpENVE?oc=5"
+          "name": "KBS 뉴스",
+          "title": "코스피, 5200선 아래서 출발…삼전닉스 동반 하락",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQSWl6VHk3VXR6Si0tYzRrX1Z4bkFfbE1IRFZHdm9qc0JQdEUzY3Q3a2ctcEg3NlYtNzJBeExPancwYlpSa2k2RkI5REtVaXB1YTlMOXlwTVk5QnlkaUFDeS1RYXJ3Zw?oc=5"
         },
-        {
-          "name": "연합뉴스",
-          "title": "\"美 AI 경제의 승자는 '베테랑'\"…고연차 구인공고 18% 급증",
-          "url": "https://www.yna.co.kr/view/AKR20261207003500072"
-        }
-      ],
-      "keywords": [
-        "인공지능",
-        "노동시장",
-        "시니어채용",
-        "고용양극화",
-        "취업난"
-      ],
-      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207003500072_01_i_P2.jpg"
-    },
-    {
-      "id": "news-20261207-013",
-      "headline": "2028년 美 대선 앞두고 부상한 '경제 포퓰리즘'…공화당 노선 갈등·민주당 입법 박차",
-      "category": "글로벌",
-      "categories": [
-        "경제",
-        "글로벌"
-      ],
-      "summary": {
-        "overview": "미국 워싱턴 정가에서 정부가 시장과 기업 활동에 직접 개입해 서민 생계비 부담을 낮추려는 '경제적 포퓰리즘'이 핵심 의제로 떠올랐습니다. 중간선거 패배를 겪은 공화당과 차기 대선 승리를 노리는 민주당 모두 고물가에 지친 유권자 표심을 잡기 위해 앞다퉈 생활비 안정 카드를 꺼내 들고 있습니다.\n\n공화당 내부에서는 차기 대권 잠룡인 JD 밴스 부통령이 빈곤층 의료 보장과 신용카드 이자율 상한제 등을 언급하며 포퓰리즘 노선을 띄우자 정통 보수파가 강하게 반발하고 나섰습니다. 테드 크루즈와 랜드 폴 등 보수 진영 상원의원들은 작은 정부와 자유시장 원칙을 훼손하는 사회주의적 발상이라며 재정적자 확대를 경고했습니다.\n\n반면 민주당은 척 슈머 상원 원내대표를 중심으로 당내 중도 주류가 좌파 진영의 포퓰리즘 노선을 적극 수용하는 흐름입니다. 민주당 지도부는 메디케이드 저소득층 의료 지원 강화와 중산층 맞춤형 세법 개정을 새 의회의 핵심 입법 과제로 확정하고 본격적인 추진에 나섰습니다."
-      },
-      "publishers": [
-        {
-          "name": "YTN",
-          "title": "미 정가 화두는 '경제 포퓰리즘'...공화는 노선투쟁·민주는 박차",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PWExaT2JQbHhRbG9PQ0R5dEJmTWRna3lpM1dvbmpfZldiaDJCX2RvZlYzTnFoSDM1eFRPaDh4R3pnYTBLUmdrTWtiRWNlNWE2Q2lmU191MlQ1emFDdEE?oc=5"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "美정가 화두는 '경제 포퓰리즘'…공화는 노선투쟁·민주는 박차",
-          "url": "https://www.yna.co.kr/view/AKR20261207003300071"
-        }
-      ],
-      "keywords": [
-        "경제 포퓰리즘",
-        "미국 대선",
-        "JD 밴스",
-        "척 슈머",
-        "생활비 부담"
-      ],
-      "image_url": "https://img.yna.co.kr/photo/etc/gt/2026/11/14/PGT20261114231401009_P2.jpg"
-    },
-    {
-      "id": "news-20261207-014",
-      "headline": "이스라엘 야권 아이젠코트, '소수 정부' 구성 선언…네타냐후 19년 집권 종식 눈앞",
-      "category": "글로벌",
-      "categories": [
-        "글로벌"
-      ],
-      "summary": {
-        "overview": "이스라엘 야권 지도자인 가디 아이젠코트 야샤르당 대표가 새 정부 구성을 완료하고 이를 이츠하크 헤르조그 대통령에게 공식 보고했습니다. 이번 연정 타결로 19년 가까이 재임한 베냐민 네타냐후 총리와 극우 파트너 세력의 실각이 눈앞으로 다가왔습니다.\n\n아이젠코트 대표는 초정통파 유대교 정당과의 병역 징집 관련 협상이 최종 합의에 이르지 못하자, 47석의 자체 세력을 주축으로 한 소수 정부 출범을 결정했습니다. 새 정부는 이슬람계 정당 라암과 아랍계 연합 조인트리스트 등 19석 규모의 외곽 지원을 받아 국정을 운영할 계획입니다.\n\n크네세트(의회) 신임 표결은 절대과반이 아닌 단순 다수결로 진행되므로, 야권 내부에서 대규모 이탈표가 나오지 않는다면 통과가 확실시됩니다. 반면 네타냐후 총리가 이끄는 리쿠드당은 이번 소수 정부 구성을 국가 안보를 위협하는 행위라며 강하게 비판했습니다."
-      },
-      "publishers": [
-        {
-          "name": "연합뉴스",
-          "title": "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화(종합2보)",
-          "url": "https://www.yna.co.kr/view/AKR20261207003152079"
-        },
-        {
-          "name": "연합뉴스",
-          "title": "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화(종합)",
-          "url": "https://www.yna.co.kr/view/AKR20261207003151079"
-        }
-      ],
-      "keywords": [
-        "이스라엘",
-        "아이젠코트",
-        "네타냐후",
-        "소수정부",
-        "정권교체"
-      ],
-      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207003152079_01_i_P2.jpg"
-    },
-    {
-      "id": "news-20261207-015",
-      "headline": "미 법무부, 엔비디아 범죄 혐의 조사설 부인",
-      "category": "글로벌",
-      "categories": [
-        "글로벌",
-        "비즈니스",
-        "IT/과학"
-      ],
-      "summary": {
-        "overview": "미국 법무부가 엔비디아와 젠슨 황 최고경영자를 둘러싼 범죄 혐의 조사설에 대해 선을 그었습니다. 법무부는 엔비디아를 상대로 정식 소환장을 발부해 범죄 혐의를 수사 중이라는 일각의 관측을 부인하며 시장의 우려를 진화했습니다.\n\n엔비디아는 인공지능 칩 시장 지배력을 남용해 경쟁사를 배제하거나 고객사에 자사 제품만을 강요했다는 반독점 의혹을 받아왔습니다. 규제 당국의 조사가 본격적인 형사 처벌 수순으로 번질 수 있다는 관측이 나오면서 그동안 주가 변동성이 확대되기도 했습니다.\n\n이번 법무부의 입장 표명으로 최고경영자 사법 리스크에 대한 과도한 공포는 일단 진정 국면에 들어설 전망입니다. 다만 빅테크를 겨냥한 규제 당국의 반독점 감시 기조 자체는 이어지고 있어 시장의 긴장감이 완전히 해소되지는 않았다는 분석이 나옵니다."
-      },
-      "publishers": [
         {
           "name": "MBC 뉴스",
-          "title": "美법무, '젠슨황 리스크' 또 방어막‥\"범죄혐의 조사 아냐\"",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wQ1VLM29WQkdKM1ZCbFdaaHI2YWRKV2xsa05hSnltclBlVzdxc1Z4V3A0bmdRd1lwVVRsUTFUSUktdEF2VGx1dnhNUTZRVk4ybTdtWS1YTVJKZnZMbXBNWkdxQ1pwWFpTemE1RzlBTTJpR0RK0gF0QVVfeXFMT3dkTnVIMG9PQ2poOVBoOFVNcmRNTG9CbTdWWGdoaERMT1RKMWpNOFZWZjRiYnlkUUZmSUJfSGhZLXhiVUwyLUFlWXVwOHVPZDV4X1I5SXZ2aHdGazZJa2hyRlJkMjl0UzJRaU5JZFhHXzZUMzM?oc=5"
+          "title": "'뉴욕증시 반도체 급락' 영향에 코스피 2% 하락 출발",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJdUtqSVBCUVc4X3FZR3hKWVJDekJlVkxnc1NkM2N0dWVUNzJwSl9yM3I3Qkt3Zy1ZM2Z0SGVlLVp5UUVyQngwb0tacExISmhwMkdtbHdURXRuTjB4eURacXFFaGFpX0xFazIwRTdObS13YldX0gF0QVVfeXFMTWd5OWdOcUk2LURlTGQ5a2dTSFZwdlgwNmV3RlVzODhSVjItYkJvOFd1cGw1Sk5jMjhYeEVzaHlJRlJqS1NhYmNHQUxFY3NBVW5MdXY2aEpyaXk3bVN1R25mMDktUUsxVHNEWkRINHd3ZGFEZ20?oc=5"
+        },
+        {
+          "name": "매일경제",
+          "title": "엔비디아 급락에 삼전닉스도 ‘휘청’…코스피 장중 5100선 후퇴",
+          "url": "https://www.mk.co.kr/news/stock/12228518"
         }
       ],
       "keywords": [
-        "미국 법무부",
+        "코스피",
         "엔비디아",
-        "젠슨 황",
-        "반독점",
-        "사법 리스크"
+        "삼성전자",
+        "SK하이닉스",
+        "AI관련주"
       ],
-      "image_url": "https://picsum.photos/seed/news-20261207-015/600/400"
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/08/news-p.v1.20261208.5c70b00afc7c45fc89fb28a73059c045_R.png"
     },
     {
-      "id": "news-20261207-016",
-      "headline": "트럼프, 연준 기준금리 정책 정조준하며 대폭 인하 요구",
+      "id": "news-20261208-005",
+      "headline": "트럼프, 연방정부 셧다운 시 한국·일본·우크라이나 지원 중단 경고",
       "category": "글로벌",
+      "categories": [
+        "경제",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "도널드 트럼프 미국 대통령이 연방정부 셧다운(일시적 업무정지)이 현실화할 경우 한국과 일본, 우크라이나 등에 대한 지원 예산이 끊길 것이라고 경고했습니다. 트럼프 대통령은 워싱턴 DC에서 열린 행사에서 취재진을 만나 정부가 셧다운되면 동맹국을 포함한 해외 국가들에 전달될 지원금이 남아나지 않을 것이라고 말했습니다.\n\n다만 셧다운으로 인해 한국과 일본에 제공되던 정확히 어떤 지원 항목이 중단되는지에 대해서는 세부적인 내용을 밝히지 않았습니다. 앞서 트럼프 대통령은 소셜미디어를 통해 셧다운 발생 시 아시아와 유럽 등지에 주둔 중인 미군을 철수시킬 수도 있다는 입장을 표명한 바 있습니다.\n\n이번 발언은 오는 11일로 다가온 연방정부 예산안 시한을 앞두고, 동맹국에 미칠 파급효과를 강조하며 민주당과의 예산안 협상에서 우위를 점하려는 정치적 압박으로 해석됩니다."
+      },
+      "publishers": [
+        {
+          "name": "KBS 뉴스",
+          "title": "트럼프 “연방정부 셧다운 시 일본·한국에도 영향 줄 것”",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PblhYNjlqWlJnM094N3RrSFl0MVBBVzNVaVlFTE14b0lOYllmbzY2ZXFGOXB0U2pnblpjU1g4RjUtQmstd1d1bjEzWU5tVDJyTjlUczhYSWlxTThRVFdLS3NmeGpDdw?oc=5"
+        },
+        {
+          "name": "경향신문",
+          "title": "[속보]트럼프 “정부 셧다운되면 한국·일본·우크라에 지원할 돈 없을 것”",
+          "url": "https://www.khan.co.kr/article/202612081008001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world"
+        }
+      ],
+      "keywords": [
+        "트럼프",
+        "연방정부 셧다운",
+        "동맹국 지원",
+        "주한미군"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261208-005/600/400"
+    },
+    {
+      "id": "news-20261208-006",
+      "headline": "테슬라·스페이스X 4,600조 원 대형 합병 전격 백지화… 테슬라 주가 10% 폭락",
+      "category": "비즈니스",
       "categories": [
         "글로벌",
         "비즈니스",
         "경제"
       ],
       "summary": {
-        "overview": "도널드 트럼프 전 미국 대통령이 연방준비제도(Fed)의 기준금리 정책을 강하게 비판하며 큰 폭의 금리 인하를 촉구했습니다. 트럼프 전 대통령은 현재 미국의 차입 비용이 지나치게 높은 수준에 머물러 있는 원인을 연준의 정책 실패로 지목했습니다. 높은 금리 환경이 미국 내 생산 활동과 가계 부담을 가중시키고 있다는 점을 문제 삼았습니다.\n\n경기 둔화 우려를 덜기 위해서는 통화 당국이 머뭇거리지 말고 과감한 인하 결정을 내려야 한다고 강조했습니다. 연준의 늑장 대응이 시장 전반에 부정적인 압박을 가하고 있다는 주장도 덧붙였습니다. 이번 발언은 대선을 앞두고 통화정책 독립성과 경제 성장 해법을 둘러싼 공방에 다시 불을 붙이고 있습니다."
+        "overview": "테슬라와 스페이스X 간의 4,600조 원 규모 합병 추진이 불과 두 달 만에 전격 백지화되었습니다. 합병 무산 소식이 시장에 전해지면서 테슬라 주가는 10% 이상 폭락했습니다.\n\n이 여파로 테슬라 시가총액은 하룻밤 사이에 약 197조 원이 증발했습니다. 일론 머스크 최고경영자(CEO)가 직접 공개 지원 의사를 밝혔던 초대형 거래였던 만큼 시장이 받은 충격은 매우 컸습니다.\n\n스페이스X의 가치 역시 함께 하락세를 보이며 두 기업 모두 타격을 입었습니다. 투자자들은 합병 결렬의 구체적인 원인과 향후 재무적 파장에 촉각을 세우고 있습니다."
       },
       "publishers": [
         {
           "name": "MBC 뉴스",
-          "title": "트럼프 \"美금리 너무 높은 건 연준 잘못‥대폭 인하 필요\"",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxZk1BX0x5YjRHT0lKYWc5WGROWnprckZ5dnhFZ0luQnRvaC03bTFBU2doeGFERmFJX3dHcXhPMGwtWC1oNmMyNEF0cWJ1SWw2VDcta0hvVkpObmEyRDVncFpaWDJFOGtGT2s5ZU9zNW4zNHFD0gF0QVVfeXFMT3Q1SnBIM0tWU2VpaDRvbnNnbEJrR1J2YjBOSE5ySlJVTTN4c1VVX21ocmZYalNVZ2FROHBRY1lkUE5UWWM2ZnlOc1M3V1FBR3B6MkhYV19oLU1EbnM1QWdFeDZ6SFNWMVlaTEZqZVRoaDJnRWs?oc=5"
+          "title": "테슬라-스페이스X 합병 무산‥뉴욕증시 일제 하락",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1saXVaTUhxaDhBOEVzNjNMR2czMkZzajFSZ2pFU2NTWWhqY0hscmsxRHo0ZzNzTElWWnhldlVSY084RG1BbmV0U0ZxN0hDVEhPNmF3MzQwMTQzU05nUXdBemNFaFl2RUFMS2NONURsQmxpSkZUdUFjRWt30gF6QVVfeXFMT2hQTU5sS1Fwd2dMRy1LNmRKczFtTDZtSnRaUHhFYXQtbzVPRmN4U0ZYV0RhQlo4SGxsd1dqRzhkX3gzek1sR0M2Yk5GdnBMZEFHeEVRNzR1MmtMX0ZpZy1wRkZDRXYxcDE5cXBELV9QelJnSTF1SUZ6ZUE?oc=5"
+        },
+        {
+          "name": "매일경제",
+          "title": "테슬라 -10% 폭락, 스페이스X도 마이너스… 4,600조 합병 대체 왜 깨졌나?",
+          "url": "https://www.mk.co.kr/news/stock/12228540"
         },
         {
           "name": "연합인포맥스",
-          "title": "트럼프 \"연준, 금리 대폭 인하해야…인플레 아닌 디플레 있어\"",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKTDNqS0ZkbHY3SEVyamVlRzhfV1JOOFpPVTBMWGZ1LS0xQVk4SkE4RmZ4dy1tV000NGJ2S3p5M1pjQnR5Tm5lUHJZMklIUEJHS3lvR2xyeGU0QzJwRFFBbDRfQnpWcnNWemtUS0dmUWw?oc=5"
+          "title": "테슬라·스페이스X 합병 무산 후 투자자가 기대할 수 있는 것은",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EN2ctc1ExeEVyaWN1OGtFRnd6d0o2clFWZE51MHd3WUs3WlZtbUFmQktGZGdvT2s0bDVHcnlHSlVZTWtpUnlXd0luMVJFV1Joc0Y0WGd4SUtYa2JjVGRxU2ZlamJOOU1TYlNMV29fcmc?oc=5"
         }
       ],
       "keywords": [
-        "도널드 트럼프",
-        "연방준비제도",
-        "기준금리",
-        "금리 인하",
-        "통화정책"
+        "테슬라",
+        "스페이스X",
+        "합병 무산",
+        "일론 머스크",
+        "주가 폭락"
       ],
-      "image_url": "https://picsum.photos/seed/news-20261207-016/600/400"
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/08/news-m.v1.20261208.d6d3033358ac43d6a7a8139027e604f8_R.jpg"
     },
     {
-      "id": "news-20261207-017",
-      "headline": "나이지리아 무장 괴한 동시다발 총격으로 최소 80명 사망",
-      "category": "글로벌",
-      "categories": [
-        "글로벌"
-      ],
-      "summary": {
-        "overview": "나이지리아에서 무장 괴한들이 여러 지역에서 동시다발적으로 총격을 가해 최소 80명이 숨지는 참사가 일어났습니다.\n\n현지 보고에 따르면 무장 괴한들은 민간인 거주 지역을 기습해 무차별 총격을 가했습니다. 현장에서는 다수의 부상자도 발생해 추가 인명 피해가 우려되는 상황입니다.\n\n당국은 사건 현장에 치안 병력을 급파하고 무장 세력을 추적하고 있습니다. 아직 공격 배후를 자처한 단체는 나타나지 않았으며, 현지 수사 당국은 사건 경위와 구체적인 피해 규모를 조사하고 있습니다."
-      },
-      "publishers": [
-        {
-          "name": "YTN",
-          "title": "나이지리아서 무장 괴한 동시다발 총격...\"최소 80명 사망\"",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2Wk9iLTFmNExEX3k3N21BWXJyN2tTNUF6bDdSZzdHXzlPR0pzSFFndTdodTZwbHlMTUVBV1JEbnA3cWtpYXF5UzFQbUdKSlI5cU54Ym1PdGQtNUlMY3c?oc=5"
-        },
-        {
-          "name": "YTN",
-          "title": "나이지리아서 무장 괴한들 습격 참사...\"최소 80명 숨져\"",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05cXYzdjl0U0xsaGIyR2FxTHpZNm9tWEV3YzJKOWFrVjQ4dGRNV2hVaHpSNWZrUHpoRnV6MFJBRkF5M3FpeVVraWhkYTNJTXZ2T0dnTW5VY0NsTDEwYXc?oc=5"
-        }
-      ],
-      "keywords": [
-        "나이지리아",
-        "무장 괴한",
-        "총격 테러",
-        "사망자"
-      ],
-      "image_url": "https://picsum.photos/seed/news-20261207-017/600/400"
-    },
-    {
-      "id": "news-20261207-018",
-      "headline": "출산으로 겪는 고용·소득 불이익, 일자리 안정성에 따라 두 배 이상 격차",
-      "category": "경제",
-      "categories": [
-        "경제"
-      ],
-      "summary": {
-        "overview": "여성이 첫 자녀를 출산한 뒤 겪는 고용과 소득 감소 폭이 출산 전 일자리의 안정성에 따라 두 배 이상 차이 난다는 분석이 나왔습니다. 한국노동연구원 패널 워킹페이퍼에 실린 세계은행 김새일 연구원의 보고서에 따르면, 첫 자녀 출산 후 여성은 남성 대비 고용에서 53%, 노동소득에서 59%의 페널티를 받는 것으로 나타났습니다.\n\n이러한 불이익은 안정적인 직장에 종사했을수록 눈에 띄게 줄어들었습니다. 공공부문 여성의 고용 페널티는 28%에 그쳤으나 비공공부문은 62%에 달했고, 소득 페널티 역시 공공부문 37%, 비공공부문 71%로 큰 격차를 보였습니다. 사회보험 미가입 등 불안정한 일자리에 종사하던 여성은 출산 후 소득 페널티가 100%까지 치솟았으며, 300인 미만 사업장과 비노조원 집단에서도 감소 폭이 훨씬 컸습니다.\n\n반면 남성은 출산 전 일자리 조건과 관계없이 고용과 소득 경로에 유의미한 변화를 보이지 않았습니다. 연구진은 노동시장의 이중구조가 성별 격차를 넘어 가구 간 소득 불평등으로 번질 수 있다고 짚으며, 취약한 중소기업 일자리를 중심으로 육아휴직 대체인력 확보와 복직 지원 같은 정책을 집중해야 한다고 밝혔습니다."
-      },
-      "publishers": [
-        {
-          "name": "연합뉴스",
-          "title": "출산 불이익에도 노동시장 이중구조…일자리 따라 두배 격차",
-          "url": "https://www.yna.co.kr/view/AKR20261206031900530"
-        }
-      ],
-      "keywords": [
-        "출산 페널티",
-        "노동시장 이중구조",
-        "고용 격차",
-        "소득 불평등",
-        "한국노동연구원"
-      ],
-      "image_url": "https://img.yna.co.kr/photo/cms/2017/12/26/03/C0A8CA3D0000016091D78FA00000FB81_P2.jpeg"
-    },
-    {
-      "id": "news-20261207-019",
-      "headline": "금감원, 고교 '금융과 경제생활' 담당 교사 대상 겨울방학 연수 진행",
-      "category": "경제",
-      "categories": [
-        "경제"
-      ],
-      "summary": {
-        "overview": "금융감독원이 일선 고등학교 교사를 지원하기 위해 겨울방학 금융과목 교사 연수 프로그램을 마련하고 오는 15일까지 참가 신청을 받습니다.\n\n이번 연수는 고등학교 선택 과목으로 새롭게 도입된 '금융과 경제생활'의 원활한 교육 현장 안착을 돕기 위해 기획됐습니다. 연수 일정은 내년 1월 13일부터 15일까지 사흘간 이어집니다.\n\n참여를 희망하는 교사는 금융감독원 e-금융교육센터 공식 누리집을 통해 온라인으로 접수할 수 있습니다. 최종 대상자 선정 결과는 이달 22일 발표될 예정입니다."
-      },
-      "publishers": [
-        {
-          "name": "연합뉴스",
-          "title": "[게시판] 금감원, 겨울방학 금융과목 교사 연수…15일까지 신청",
-          "url": "https://www.yna.co.kr/view/AKR20261206025300002"
-        }
-      ],
-      "keywords": [
-        "금융감독원",
-        "교사 연수",
-        "금융과 경제생활",
-        "금융교육",
-        "e-금융교육센터"
-      ],
-      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/06/AKR20261206025300002_01_i_P2.jpg"
-    },
-    {
-      "id": "news-20261207-020",
-      "headline": "서울신보·신한은행, 청년 외식창업 지원 협약…4년간 12억원 투입",
+      "id": "news-20261208-007",
+      "headline": "경주 보문관광단지 개발이익 공공기여율 10% 확정…민간 투자 활성화 기대",
       "category": "경제",
       "categories": [
         "경제",
         "비즈니스"
       ],
       "summary": {
-        "overview": "서울신용보증재단이 신한은행과 '서울시 프렙 아카데미 성공 창업자 육성을 위한 업무협약'을 체결했습니다. 서울시 프렙 아카데미는 외식업 창업을 준비하는 서울 청년에게 브랜딩과 상권 분석 이론부터 메뉴 개발 실습, 품평회까지 12주간 전 과정을 교육하는 프로그램입니다.\n\n이번 협약에 따라 신한은행은 내년부터 4년간 매년 3억원씩 총 12억원을 지원합니다. 이는 기존 지원 규모보다 50% 늘어난 수준으로, 신한은행은 교육기관 추천과 운영 노하우 공유도 함께 진행합니다.\n\n올해 10월 말 기준 프렙 아카데미 수료생 매장의 누적 생존율은 89.1%를 기록했습니다. 3년 이상 생존율 역시 81.8%로 나타나 서울시 외식업 평균치인 47.6%를 크게 웃돌았습니다.\n\n서울신보는 늘어난 재원을 바탕으로 실습 교육을 확대하고 메뉴 경쟁력 검증 과정을 한층 강화할 계획입니다. 내년 정규과정은 상·하반기 두 차례 운영하며 상반기 교육생은 2~3월 중 모집합니다."
+        "overview": "경북 경주 보문관광단지 투자기업들의 개발이익 환수를 위한 공공기여율이 토지가치 상승분의 10%로 확정되었습니다. 경주시는 경북문화관광공사 및 우양산업개발 등 9개 민간 사업자와 공공기여 협약을 맺고 이같이 합의했습니다.\n\n이번 조치는 관련 법령 개정으로 단지 내에 숙박·상업·휴양시설을 함께 지을 수 있는 '복합시설지구'가 신설되면서 시작되었습니다. 부지 활용도와 사업성이 높아짐에 따라 예상되는 토지가치 상승분의 일부를 지역사회에 환수해야 한다는 의견이 제기되었습니다.\n\n경주시는 주민설명회와 다각도의 협의를 거쳐 공공기여율을 10%로 최종 결정했습니다. 구체적인 공공기여 방식과 세부 이행 방안은 향후 추가 협의를 통해 구체화할 예정입니다. 경주시는 이번 합의를 통해 민간 투자가 한층 활성화되고 관광단지의 전반적인 경쟁력이 강화될 것으로 예상합니다."
       },
       "publishers": [
         {
           "name": "연합뉴스",
-          "title": "서울신보-신한은행, 청년 외식창업가 육성협약…4년간 12억 지원",
-          "url": "https://www.yna.co.kr/view/AKR20261206029600004"
+          "title": "경주 보문단지 개발이익 환수 합의…공공기여율 10%로 확정",
+          "url": "https://www.yna.co.kr/view/AKR20261208092800053"
         }
       ],
       "keywords": [
-        "서울신용보증재단",
-        "신한은행",
-        "프렙 아카데미",
-        "외식 창업",
-        "생존율"
+        "보문관광단지",
+        "공공기여율",
+        "개발이익 환수",
+        "경주시",
+        "복합시설지구"
       ],
-      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/06/AKR20261206029600004_02_i_P2.jpg"
+      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208092800053_01_i_P2.jpg"
+    },
+    {
+      "id": "news-20261208-008",
+      "headline": "일동제약, 총괄영업부문장 김석태 등 주요 보직 임원 인사 단행",
+      "category": "비즈니스",
+      "categories": [
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "일동제약이 영업 및 마케팅 부문의 주요 보직 임원 인사를 단행했습니다.\n\n이번 인사에서는 총괄영업부문장에 김석태 부문장이 새로 선임되었습니다. 영업 조직의 세부 역량을 정비하기 위해 병원영업 부문의 리더십도 개편했습니다. 병원영업1본부장에는 여성진 본부장이, 병원영업2본부장에는 김성진 본부장이 각각 임명되었습니다.\n\n마케팅 조직을 끌어갈 마케팅본부장에는 이광수 본부장이 발탁되었습니다. 일동제약은 영업과 마케팅 핵심 부문의 책임자를 새롭게 배치하여 조직의 현장 대응력과 실행력을 제고할 계획입니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "[인사] 일동제약",
+          "url": "https://www.yna.co.kr/view/AKR20261208090700017"
+        }
+      ],
+      "keywords": [
+        "일동제약",
+        "인사",
+        "김석태",
+        "병원영업본부장",
+        "마케팅본부장"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261208-008/600/400"
+    },
+    {
+      "id": "news-20261208-009",
+      "headline": "전국 지식산업센터 3분기 거래량·거래금액 30% 급감…서울은 44% 하락",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "IT/과학",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "전국 지식산업센터 매매시장의 침체 흐름이 더욱 거세지고 있습니다. 올해 3분기 전국 지식산업센터의 거래량과 거래금액이 전 분기 대비 모두 30% 이상 크게 줄었습니다. 이로써 지식산업센터 매매 시장은 3개 분기 연속 하락세를 나타내며 한파를 이어갔습니다.\n\n특히 서울 지역의 거래 위축이 두드러졌습니다. 서울의 3분기 거래량은 전 분기보다 44.1% 급감하며 전국 평균을 웃도는 낙폭을 기록했습니다. 거래 금액 역시 30% 넘게 줄어들며 시장 전반의 거래 절벽 현상이 심화했습니다.\n\n고금리 장기화와 경기 침체 우려로 투자 심리가 얼어붙은 점이 주요 원인으로 분석됩니다. 여기에 기존 공급 물량까지 누적되면서 당분간 지식산업센터 시장의 침체기 탈출은 쉽지 않을 전망입니다."
+      },
+      "publishers": [
+        {
+          "name": "매일경제",
+          "title": "지식산업센터, 3분기 거래량 34.8% 감소...서울은 44.1%↓",
+          "url": "https://www.mk.co.kr/news/realestate/12228687"
+        }
+      ],
+      "keywords": [
+        "지식산업센터",
+        "거래량 감소",
+        "부동산 침체",
+        "서울 부동산"
+      ],
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/08/news-p.v1.20261208.36446e37a0ef4c74933178a8bec0cb3f_R.jpg"
+    },
+    {
+      "id": "news-20261208-010",
+      "headline": "10월 경상수지 503억 6천만 달러 흑자…월간 기준 역대 2위 기록",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "지난 10월 한국의 경상수지가 503억 6천만 달러 흑자를 나타내며 월간 기준 역대 2위 성적을 거뒀습니다.\n\n이번 흑자 규모는 과거 최대치에 근접한 수준으로, 대외 건전성을 지탱하는 긍정적인 지표로 평가할 수 있습니다.\n\n세계 경제의 변동성 속에서도 견조한 흑자 기조를 이어가며 대외 충격 흡수력을 증명하고 있습니다.\n\n향후 이 같은 흑자 흐름이 안정적으로 이어질지 주요 수출입 수치 및 대외 경제 동향을 지속적으로 관찰할 필요가 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "MBC 뉴스",
+          "title": "10월 경상흑자 503억 6천만 달러‥월간 역대 2위",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2NFhCTlJnZnFNbVdLQURTdHZBVFlJMHlpbk1ubEN2YkNad0l3cGZTdmxNMjBDZktsOE1WLXFfaHBfM1VTWEpzNW8yZTl3X3NrR1djOUpPQlBSa0hmVGYxUHA1MmV2WThISDU3TVJBM19TZi1F0gF0QVVfeXFMTy1LUnplLUxUV05aR1NlVXVTOVBNQ0E2WlpRbHZySlZmaHpEZ1FBSXFMSUd5dVYzbi10dm1CQkNiTWt1MXpLRGk0cU9lWW8xbUlWd3dyNGJUel9IVWdNY1Mxd1owQll5aG9ub2RSUkJCRUpFMDc?oc=5"
+        },
+        {
+          "name": "KBS 뉴스",
+          "title": "10월 경상수지 503.6억 달러 흑자…역대 2위",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQdmNZckhJZEI5OVpSR2JuUzNTdERIZWFrOXZ4ZUJTbkFZdHdtWHpOam5ydmk3T0VqQUhIRjM4dFJ2SGV6MEtMTmxZeTRUNVExT1lnaEN1SWppMDlQNVVoWTRrUWNrQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        "경상수지",
+        "경상흑자",
+        "10월 경상수지",
+        "한국경제",
+        "역대 2위"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261208-010/600/400"
+    },
+    {
+      "id": "news-20261208-011",
+      "headline": "엄청난 양을 먹어도 선명한 식스팩? 연출과 편집으로 밝혀진 먹방의 실체",
+      "category": "글로벌",
+      "categories": [
+        "경제",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "해외 온라인 동영상 플랫폼에서 엄청난 양의 음식을 먹으면서도 탄탄한 식스팩 몸매를 유지해 호응을 얻었던 먹방 크리에이터의 실체가 밝혀졌습니다.\n\n방송에서는 음식을 끊임없이 삼키는 듯 보였으나, 실제로는 카메라 편집 기법을 사용해 음식을 씹은 뒤 뱉어내는 방식으로 영상을 조작한 것으로 드러났습니다.\n\n대식가이면서도 완벽한 체형을 유지한다는 점을 앞세워 수많은 구독자와 조회수를 확보했지만, 결국 연출된 거짓으로 확인되었습니다.\n\n소식을 접한 시청자들은 구독자를 속인 기만행위에 강한 실망과 비판의 목소리를 내고 있습니다.\n\n이번 사건을 계기로 SNS 미디어 플랫폼 내 자극적인 연출 방식과 콘텐츠의 윤리성에 대한 경각심이 더욱 커지고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "MBC 뉴스",
+          "title": "[이 시각 세계] 아무리 먹어도 식스팩?‥들통난 먹방의 실체",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5mejZhdE9CN0tuZXVvYWtGUnZUSW9OeFlMWTJmVzhKU3JHZjN1dDlldDhrWDBfSC1nVlRMc1RFZVoydkNrb3pCcXExSGR1bXdhSlk4dXAyOThKQl9lSTZKZUJibzVrajhQanVXTnRBV3psYmU1cTBheU5B0gF6QVVfeXFMTk83bV8tZV9CcmpfTVJTdEVJaTN0NzNWTThtd1IyNGE0ZU03dVdfU2pvUGJZcGotVDAyVkl5V1J2dXJpd21SNjBMNmlTMzJkR2h2ellDXzBCcUw4MkFDUmVqQlZybnZrcDUwYlFaZWgwUjVUSUpaYlpKY3c?oc=5"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "[이 시각 세계] \"손만 안 떼면 내 차\"‥사흘째 끝나지 않는 대결",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pNXdQVWVTazBfVFk3RGphcUdYdmQ0Ul9oSHZuUlB0RnJ0ejFlOG1zTVZWM2FZcktaM2lsMjB3eDNTajBpaU1uV0xsVFZNdGw5RUxRMkRkNVB0eXFhZHVvZU1QRjZrQVRnYThxd19KZndscGtlc0lEMFFR0gF6QVVfeXFMTWh5NUh4Znh0S1Z1Qk1CWVk2SU9rUlBDS2MzTU1VcnJBX2NTR1I0TExaQTFzSDI4cFQ0TWJmYzA4RnNaZ1lZZ2s1U25TRG10ekU4Mjdla0lLei1SYjVDMjZyS2tiN2xzWllGbTNjdjhFVHpqXzdKV2c0ZVE?oc=5"
+        }
+      ],
+      "keywords": [
+        "먹방",
+        "조작 논란",
+        "글로벌 이슈",
+        "SNS 크리에이터",
+        "영상 편집"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261208-011/600/400"
+    },
+    {
+      "id": "news-20261208-012",
+      "headline": "12월 8일 화요일 주요 경제 일정 캘린더",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "12월 8일 화요일에 예정된 주요 국내외 경제 일정 안내입니다.\n\n당일 발표되는 주요 경제 지표와 금융 시장 주요 이벤트 정보를 종합하여 전달합니다."
+      },
+      "publishers": [
+        {
+          "name": "YTN",
+          "title": "■12월 8일 화 경제 캘린더",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QUnhnM0tFTTFBT1dNWEJOZTQyWUJ5b1JOeFMzZzJGaS1hQUkxRGhibWFMZUh3c3ROYldPNm1HQWJOeWkwdFNCeUxoN0Z4eUJUSDlVNmFWZDU3Wk9sV0E?oc=5"
+        }
+      ],
+      "keywords": [
+        "경제캘린더",
+        "주요일정",
+        "경제지표"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261208-012/600/400"
+    },
+    {
+      "id": "news-20261208-013",
+      "headline": "다카이치 일본 총리, 포브스 '세계에서 가장 영향력 있는 여성' 1위 선정",
+      "category": "글로벌",
+      "categories": [
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "다카이치 사나에 일본 총리가 미국 경제 전문지 포브스가 선정한 '세계에서 가장 영향력 있는 여성' 1위에 올랐습니다. 포브스는 다카이치 총리가 일본 최초의 여성 총리로서 역사적인 기록을 남겼으며, 지난 2월 치러진 중의원 총선에서 자민당의 대승을 이끌었다고 설명했습니다.\n\n외교·안보 분야에서의 강경한 태도 역시 주요 평가 요인으로 언급됐습니다. 다카이치 총리는 지난해 국회에서 대만 유사시 개입 가능성을 시사했고, 이에 반발한 중국의 발언 철회 요구를 거부하며 양국 간 강 대 강 대립을 이어가고 있습니다.\n\n한편 지난해 1위였던 우르줄라 폰데어라이엔 유럽연합(EU) 집행위원장은 올해 2위를 기록했습니다. 3위에는 조르자 멜로니 이탈리아 총리가 이름을 올렸습니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "다카이치, 포브스 선정 '가장 영향력 있는 여성' 1위",
+          "url": "https://www.yna.co.kr/view/AKR20261208085900073"
+        },
+        {
+          "name": "경향신문",
+          "title": "포브스 ‘영향력 있는 여성 100인’ 한성숙 총리 57위···93위·94위에도 한국인",
+          "url": "https://www.khan.co.kr/article/202612080931001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world"
+        }
+      ],
+      "keywords": [
+        "다카이치 사나에",
+        "포브스",
+        "영향력 있는 여성",
+        "일본 총리",
+        "자민당"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/cms/2026/11/07/12/PCM20261107000012990_P2.jpg"
+    },
+    {
+      "id": "news-20261208-014",
+      "headline": "뉴욕 지하철서 중국계 이민자 폭행·사망케 한 10대 청소년들에 살인 혐의 적용",
+      "category": "글로벌",
+      "categories": [
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "미국 뉴욕 브루클린 지하철에서 중국계 이민자를 폭행해 숨지게 한 10대 청소년들에게 살인 혐의가 적용됐습니다.\n\n뉴욕 브루클린 검찰은 피해자인 42세 요리사 지에 차이 량이 병원 치료 중 숨짐에 따라 기존 살인미수에서 살인으로 혐의를 변경해 13세와 17세 소년 두 명을 기소했다고 밝혔습니다. 함께 가담한 15세 소녀에게는 집단폭행 혐의를 적용했으며, 검찰은 현재 증오 범죄 혐의 적용은 추진하지 않는 상황입니다.\n\n17세 소년은 성인 법정에 서게 되어 유죄 확정 시 최대 종신형에 처할 수 있지만, 13세 소년은 가정법원에서 재판을 받게 됩니다. 피해자는 4년 전 미국으로 이민해 일하던 중 퇴근길 지하철에서 무차별 폭행을 당했습니다. 사건 영상이 공개된 후 뉴욕에서는 1만여 명의 시민이 모여 철저한 진상 규명과 재발 방지 대책을 촉구하며 아시아인 대상 범죄를 규탄했습니다."
+      },
+      "publishers": [
+        {
+          "name": "경향신문",
+          "title": "뉴욕 지하철서 중국계 이민자 사망 이르게 한 10대 살인 혐의 적용",
+          "url": "https://www.khan.co.kr/article/202612081140001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world"
+        },
+        {
+          "name": "KBS 뉴스",
+          "title": "‘뉴욕 지하철 중국계 폭행’ 10대 2명 살인 혐의 기소",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yM1lLYW9UTDlhczQzc1AtcmNXU3pKU3FLaHZxMHVTVHhsZmFfai1NRnNRUEEta19IZ0ZfLUhTRGdQLUJ2N1BpNXA4ZHpqWXYtTWdmcGxIam9sc2wwbDR1THFiWU84QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        "뉴욕 지하철",
+        "중국계 이민자",
+        "10대 살인 혐의",
+        "아시아인 혐오 규탄",
+        "브루클린 검찰"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261208-014/600/400"
+    },
+    {
+      "id": "news-20261208-015",
+      "headline": "산업부, 연말연초 원유 수요 85%·나프타 100% 확보…국내 기름값 안정 관리",
+      "category": "비즈니스",
+      "categories": [
+        "글로벌",
+        "비즈니스",
+        "경제"
+      ],
+      "summary": {
+        "overview": "산업통상자원부가 중동 상황 장기화에 대응해 올해 12월부터 내년 1월까지 필요한 원유 도입 물량의 85%를 이미 확보했다고 밝혔습니다. 석유화학 산업의 핵심 원료인 나프타는 예상 수요의 100% 이상을 수급 조달하며 국내 산업계의 원자재 불안을 차단했습니다.\n\n최근 국제유가는 글로벌 공급 과잉 전망과 산유국 간 가격 경쟁으로 하락 흐름을 보였으나, 호르무즈 해협 일대의 유조선 피격 사건 등 지정학적 리스크가 이어져 하락 폭이 일정 부분 제한되었습니다. 브렌트유와 서부텍사스원유 모두 직전 거래일 대비 2% 가까이 하락하며 각 배럴당 89.89달러, 81.59달러선에 거래됐습니다.\n\n국내 기름값은 정부의 석유 최고가격제 시행 조치에 힘입어 비교적 안정적인 선을 유지하는 상황입니다. 전국 주유소 평균 휘발유 가격은 리터당 1,852원, 경유는 1,840원 수준을 기록 중입니다. 이는 전쟁 이전과 비교해 상승한 수치이지만, 휘발유와 경유 가격이 급등한 미국 등 타 국가들과 비교하면 가격 변동성을 비교적 안정적으로 관리하고 있는 편입니다."
+      },
+      "publishers": [
+        {
+          "name": "KBS 뉴스",
+          "title": "산업부 “연말연초 원유 수요 대비 85% 확보…나프타는 100%”",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sb3Bka2ZYNFZVblQxV1kyVVBReFZXRG1oWXlZYXA2Y0wxUmsyWnJPQlU0UUlHaERnbk1DN0Y5d3BNZjNma2VpWXpjQVBYQTNTYzExN1BWb25INzg?oc=5"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "산업부 \"연말연초 원유 수요 대비 85% 확보…나프타는 100%\"",
+          "url": "https://www.yna.co.kr/view/AKR20261208066000003"
+        }
+      ],
+      "keywords": [
+        "산업통상자원부",
+        "원유 수급",
+        "나프타",
+        "국제유가",
+        "석유 최고가격제"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120209930001300_P2.jpg"
+    },
+    {
+      "id": "news-20261208-016",
+      "headline": "재건축 초과이익 환수제 폐지 국민청원 5만 명 동의…국회 상임위 회부",
+      "category": "경제",
+      "categories": [
+        "IT/과학",
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "재건축 초과이익 환수제(재초환) 폐지를 요구하는 국회 국민동의청원이 5만 명 이상의 동의를 얻으며 국회 소관 상임위원회 회부 요건을 충족했습니다.\n\n지난해에 이어 올해도 동일한 청원이 상임위 회부 기준을 달성하면서 재건축 부담금을 둘러싼 조합원들의 반발이 다시 한번 드러났습니다.\n\n청원 측은 과도한 재건축 부담금이 주택 공급을 위축시키고 주민들에게 부당한 재정적 부담을 지운다며 제도 전면 폐지를 촉구하고 있습니다.\n\n국회 소관 상임위는 회부된 청원을 바탕으로 관련 법률 개정 및 제도 개편 여부를 본격적으로 심사할 예정입니다."
+      },
+      "publishers": [
+        {
+          "name": "매일경제",
+          "title": "“재건축 부담금 폐지하라”…재초환 폐지 청원 5만명 동의",
+          "url": "https://www.mk.co.kr/news/realestate/12228604"
+        },
+        {
+          "name": "매일경제",
+          "title": "7조원 여의도 재건축 ‘4파전’ 재편…시공사 정해졌지만 재초환·세금에 관망세",
+          "url": "https://www.mk.co.kr/news/realestate/12228598"
+        }
+      ],
+      "keywords": [
+        "재건축 초과이익 환수제",
+        "재초환 폐지",
+        "국민동의청원",
+        "재건축 부담금",
+        "국회 상임위"
+      ],
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/08/news-p.v1.20261203.7d8eb57053a244bb9eb408760599cf43_R.png"
+    },
+    {
+      "id": "news-20261208-017",
+      "headline": "국고채 금리 일제히 하락…3년물 연 3.659% 기록",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "서울 채권시장에서 국고채 금리가 일제히 내림세를 보였습니다. 8일 오전 3년 만기 국고채 금리는 전 거래일보다 4.5bp 내린 연 3.659%를 기록했습니다.\n\n단기물부터 장기물까지 전 구간에 걸쳐 금리 하락이 이어졌습니다. 5년물 금리는 전 거래일 대비 6.1bp 내린 연 3.717%에 거래됐으며, 10년물 금리도 5.2bp 하락한 연 3.826%를 나타냈습니다. 2년물 금리는 3.6bp 떨어진 연 3.707%를 기록했습니다.\n\n초장기물 시장 역시 약세 흐름을 나타냈습니다. 20년물 금리는 3.3bp 내린 연 3.977%를 기록했고, 30년물과 50년물 금리는 각각 2.4bp씩 내리며 연 3.960%, 연 3.939%로 집계됐습니다.\n\n국고채뿐만 아니라 다른 주요 채권 금리도 함께 내렸습니다. 통안증권 2년물 금리는 3.6bp 하락한 연 3.734%를 나타냈으며, 무보증 3년 회사채(AA-등급) 금리도 3.8bp 내린 연 4.341%로 하락 거래됐습니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "국고채 금리 일제히 하락…3년물 장중 연 3.659%",
+          "url": "https://www.yna.co.kr/view/AKR20261208093300008"
+        }
+      ],
+      "keywords": [
+        "국고채",
+        "채권시장",
+        "금리하락",
+        "3년물",
+        "통안증권"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/cms/2024/02/29/08/PCM20240229000008990_P2.jpg"
+    },
+    {
+      "id": "news-20261208-018",
+      "headline": "여성기업 346만 개 역대 최대 달성…1인 기업 편중 속 기술 업종 성장 약진",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "국내 여성기업 수가 346만 개에 육박하며 역대 최대 규모를 달성했습니다. 여성기업 종사자 수 역시 전년 대비 1.9% 늘어나, 감소세를 보인 남성기업과 대조적인 성장 흐름을 나타냈습니다. 여성 중소기업의 매출액 증가율도 남성 중소기업을 앞지르며 양적 성장을 이어갔습니다.\n\n외형 성장 뒤에는 소규모 1인 기업에 편중된 구조적 한계가 드러났습니다. 여성 중소기업의 82.8%가 1인 기업에 해당하며, 최근 늘어난 여성 중소기업 증가분 전체가 1인 기업 증대에서 비롯되었습니다. 고용 인원이 없는 소규모 사업체가 늘어남에 따라 여성 중소기업의 기업당 매출액은 남성 중소기업의 36% 수준에 머물렀습니다.\n\n양적 팽창 속에서도 질적 체질 개선을 보여주는 긍정적 변화가 포착되었습니다. 업력 7년을 초과한 장기 생존 기업과 법인 형태 여성기업의 증가세가 남성기업을 상회했습니다. 정보통신 및 전문·과학·기술 서비스업 등 기술기반 업종을 중심으로 여성기업 수가 빠르게 늘어나며 산업구조 다변화의 가능성을 열어가고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "여성기업 346만개 역대 최대…여성 中企 증가분은 모두 1인 기업",
+          "url": "https://www.yna.co.kr/view/AKR20261208089000030"
+        }
+      ],
+      "keywords": [
+        "여성기업",
+        "1인 기업",
+        "소상공인",
+        "기술기반업종",
+        "중소기업"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/cms/2019/09/16/40/PCM20190916000140990_P2.jpg"
+    },
+    {
+      "id": "news-20261208-019",
+      "headline": "화성시, 내년 상반기 반도체 산업 육성 중장기 종합계획 수립",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "IT/과학"
+      ],
+      "summary": {
+        "overview": "화성시가 지역 반도체 산업 생태계를 강화하기 위해 내년 상반기 완성을 목표로 중장기 종합계획 수립에 나섭니다. 시는 올해 2월부터 현대경제연구원에 관련 용역을 의뢰했으며, 시 자문기구인 반도체산업발전협의회를 개최해 전문가들의 의견을 청취했습니다.\n\n이번 자문회의에서 공개된 보고서에는 관내 소재·부품·장비 기업을 지원하기 위한 테스트베드 센터 구축과 공동 연구과제 발굴 방안이 포함되었습니다. 또한 대학 및 연구기관과 협력해 실무형 인재를 양성하는 플랫폼을 구축하고, 앵커기업의 투자를 이끌어내기 위한 단계별 실행안을 마련했습니다.\n\n반도체산업발전협의회는 화성시의 재정 여건을 고려해 중점 육성 분야를 명확히 정하고 세부 계획을 현실화할 필요가 있다고 제언했습니다. 더불어 유사 지원사업의 통합과 예산의 적정성 검토도 함께 요청했습니다. 화성시는 이번 자문 내용을 적극 반영해 내년 상반기 중 최종 계획을 확정할 예정입니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "화성시, 내년 상반기 반도체 육성 종합계획 수립…자문회의 개최",
+          "url": "https://www.yna.co.kr/view/AKR20261208080500061"
+        }
+      ],
+      "keywords": [
+        "화성시",
+        "반도체",
+        "소부장",
+        "테스트베드",
+        "반도체산업발전협의회"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/cms/2026/05/18/34/PCM20260518000034061_P2.jpg"
+    },
+    {
+      "id": "news-20261208-020",
+      "headline": "NH농협은행, 고객 대상 'NH올원뱅크 연말 감사제' 이벤트 진행",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "NH농협은행이 한 해를 마무리하며 이용 고객을 위한 '올원 연말 감사제' 이벤트를 개최합니다. 이번 행사는 이달 31일까지 모바일 플랫폼인 NH올원뱅크 앱에서 진행합니다.\n\nNH올원뱅크를 이용하는 고객이라면 누구나 자유롭게 참여할 수 있습니다. 단순 경품 응모뿐만 아니라 한 해 동안 노력한 자신에게 따뜻한 격려 메시지를 남기는 댓글 참여 이벤트도 함께 마련했습니다.\n\n농협은행은 추첨을 진행해 총 2,026명의 고객에게 풍성한 경품을 증정합니다. 당첨자에게는 반클리프 펜던트, 골드바 3돈, 닌텐도 스위치2를 비롯해 올원뱅크 10주년 기념 기프트 박스와 다양한 모바일 쿠폰을 전달할 예정입니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "[게시판] 농협은행, NH올원뱅크 '올원 연말 감사제'",
+          "url": "https://www.yna.co.kr/view/AKR20261208088200002"
+        }
+      ],
+      "keywords": [
+        "NH농협은행",
+        "NH올원뱅크",
+        "연말 감사제",
+        "경품 이벤트",
+        "댓글 이벤트"
+      ],
+      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208088200002_01_i_P2.jpg"
     }
   ]
 }
