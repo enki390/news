@@ -1,0 +1,664 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T15:39:34.348118+09:00",
+  "total_count": 20,
+  "news_items": [
+    {
+      "id": "news-20261211-001",
+      "headline": "코스피 개장 직후 4% 안팎 급락…매도 사이드카 발동",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "국내 주식시장이 개장 직후 큰 폭으로 요동치고 있습니다. 코스피 지수가 개장과 동시에 4% 안팎으로 급락하며 거래를 시작했습니다.\n\n증시 폭락세가 가파라지자 프로그램 매매 호가의 효력을 일시 정지하는 매도 사이드카가 발동되었습니다. 개장 초반부터 투자 심리가 급격히 위축되면서 시장 전반에 매도세가 쏠리는 분위기입니다. 금융당국과 시장 관계자들은 급락 원인을 면밀히 분석하며 증시 추이를 예의주시하고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "MBC 뉴스",
+          "title": "[속보] 코스피, 4% 안팎 급락 출발‥매도 사이드카 발동",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0d0tfT3pHUUl3dDVzLXZIazF0VEFXWm9yU0hOUXBUc0VKTGdfRnRCWERQQ1IxSjNkVkJadWpzU2pGY05Db2h6VUtHOGE5VmQwVVVLcXRfMGlKUzBNZE5ZcV9FOTVFUU45N0gzZ255Ym1tRVdO0gF0QVVfeXFMTWVkQlE0RWowRnFZNmtmdzktbjcxUVZqRXpzWThVX0N0Sm1kaVRKaGV5ekJmZkVPWlJxdXd6b0pQcXhXSURtclZOWFZrNVVCUXNUaHI0TF84MTlPLWxheGZpeS1oVWQyaGRpMUxRTmdJV0o2RnY?oc=5"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "미국발 '긴축 공포'에 코스피 급락‥매도 사이드카",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45UkdsZ0lIeUxQZzhHbldQLWItY09pV1ZKNklmcVRwRzFYRDZxTTQtbEVMbVNUd2RLckh4RGpTNW1uMWREVWtlcjdycnl2MkxpYlM3UC1QY3QtbGJxY2htSEotWXk3WXRWRTZoSDhvdzhVU0hoX1JmStIBeEFVX3lxTE4wd1lEdzR6X0JCY3JVd2dweFc0bkNoREVJbjdEWXA5R3JkcW1wczZtcVY2LWJjZWplOFgyR3RsTHVhdk83VmJwQWZUNWlURGNmd3NxX1ZRX09Yb0MzaDBweDBndWVtbDk3aDJmNzhUR0k4dDYtQUlKQQ?oc=5"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "뉴욕증시, AI 자금 불안에 긴축 우려까지…3% 안팎 급락(종합)",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZcVJkZFMyeGVOTW5HYVA2ek9SaFA5dW0xUmxhR09BSjhvLUJXcHM3WXNrdUtVeHBPRFRXQllSS2ZFSzE0WUlhMVdxS0RrTnUzWFFZOWUzTlh4aUXSAWBBVV95cUxPOTkweVhRMlgybnVmblNDd3ZXdHB0dGFFSWNJbEd0MTFjdVRqZ3JLcktmVXVXczRqT1J2N0g3R05sb1VDWnVuU04tbGRNXzZWekR3Z0NSYTl0RnIzcEV6WnQ?oc=5"
+        },
+        {
+          "name": "한겨레",
+          "title": "코스피, 개장 7분 만에 매도 사이드카…‘미 AI 자금난’ 우려에 5100대",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aVUFsZXRRdVgxNXFqUWs2SlZ1WHliVzV3aDJYamhGeGVxaXZyNWVxYTgwVVlEWV9idkNoM3dlQ05HUGtrS1k1a1FXYTVzNE96Z3UyVkFZS290UDNSRmxYaTN1aUM4UDBEUTdUdWFyNEVfUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        "코스피",
+        "매도 사이드카",
+        "증시 급락",
+        "주식시장",
+        "사이드카"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261211-001/600/400"
+    },
+    {
+      "id": "news-20261211-002",
+      "headline": "울산 울주군·자활센터, 자활사업 평가회 개최…우수 성과 공유와 맞춤형 지원 확대",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "글로벌",
+        "IT/과학",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "울산 울주군과 울산울주지역자활센터가 한 해 동안 추진해 온 자활사업 성과를 공유하고 참여자들의 자립 의지를 다지는 평가회를 열었습니다.\n\n울산울주지역자활센터는 올해 보건복지부 간이 성과평가에서 우수자활센터로 선정되는 성과를 거두었습니다. 이와 함께 맞춤형 자활지원체계 1차 시범사업을 추진하고 창업도전형 사업단인 '오레시피 굴화점'을 새롭게 열며 주민 자립 기반을 강화했습니다.\n\n행사에서는 자활사업에 성실히 참여해 사업 활성화에 기여한 주민들에게 울주군수 표창패와 군의회 의장 표창패, 삼일사회복지재단 이사장 공로상 등을 전달하며 노고를 격려했습니다.\n\n울주군은 자활기금을 활용해 명절 지원과 전문 자격증 취득비 지원 등 참여자들의 경제적 자립과 역량 강화를 돕는 맞춤형 지원책을 지속해서 확대해 나갈 계획입니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "올해 울주 자활사업 '결실'…우수센터 선정에 창업도전 사업단도",
+          "url": "https://www.yna.co.kr/view/AKR20261211119200057"
+        },
+        {
+          "name": "경향신문",
+          "title": "미 타임지 선정 ‘올해의 인물’은 아모데이 앤스로픽 CEO···“AI 시대 예언자”",
+          "url": "https://www.khan.co.kr/article/202612110926001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world"
+        },
+        {
+          "name": "매일경제",
+          "title": "대우건설, 이온과 모듈러 데이터센터 사업 맞손…AI 인프라 시장 공략",
+          "url": "https://www.mk.co.kr/news/realestate/12231893"
+        }
+      ],
+      "keywords": [
+        "울주군",
+        "울산울주지역자활센터",
+        "자활사업",
+        "우수자활센터",
+        "자립지원"
+      ],
+      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211119200057_01_i_P2.jpg"
+    },
+    {
+      "id": "news-20261211-003",
+      "headline": "알뜰폰 개인정보 유출 사태에 과기정통부 21개사 긴급 보안점검 실시",
+      "category": "IT/과학",
+      "categories": [
+        "경제",
+        "글로벌",
+        "IT/과학"
+      ],
+      "summary": {
+        "overview": "최근 알뜰폰 사업자에서 개인정보 유출과 같은 보안 침해 사고가 연이어 발생하고 있습니다. 이에 과학기술정보통신부는 알뜰폰 업계 전반의 보안 관리 수준을 점검하고 사고 재발을 막기 위한 대응책 마련에 나섰습니다.\n\n과기정통부는 주요 알뜰폰 사업자 21개사를 긴급 소집해 각 기업의 침해사고 현황과 보안 취약점을 종합적으로 확인했습니다. 현장 점검을 실시해 시스템 관리 체계의 사각지대를 면밀히 파악할 예정입니다.\n\n정부는 연내 모의해킹을 비롯한 민관 합동점검을 추진해 실질적인 보안 대응 역량을 끌어올릴 계획입니다. 이번 점검 결과를 토대로 알뜰폰 사업자의 보안 가이드라인을 강화해 이용자 피해를 예방하고자 합니다."
+      },
+      "publishers": [
+        {
+          "name": "매일경제",
+          "title": "알뜰폰 개인정보 유출 잇따르자…과기정통부, 긴급 보안점검 나서",
+          "url": "https://www.mk.co.kr/news/it/12231996"
+        },
+        {
+          "name": "KBS 뉴스",
+          "title": "싱가포르 창이공항 “승객 170만 명 여권 정보 유출”…조사 착수",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CVVBfZWprTEVEeEs2dkN6cjJja1F4RFlEcmFZdEY3RHpjQTRtWnlqU1Z6dS16eXJueGxCZ3dmeVROZDlFZTVXSGREZFJoSnkyZloxdnNDRDZvMjg?oc=5"
+        },
+        {
+          "name": "YTN",
+          "title": "싱가포르 창이공항 \"승객 170만 명 여권 정보 유출\"...조사 착수",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OZWR1bUl5aGljMTM4RlNhTUpsNXpPY1JMQ0UyNEhPX1RxR2FhSTdMcmZMTEJpVzMyNGEtV3FjRU9sTnVpT0MyNjlTNmlQRFBMTDVadGFpb1dUY0hCMGc?oc=5"
+        }
+      ],
+      "keywords": [
+        "알뜰폰",
+        "개인정보 유출",
+        "과학기술정보통신부",
+        "보안점검",
+        "모의해킹"
+      ],
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/11/news-p.v1.20260825.7ce92178f97d42f58d4bd820c3f9cf95_R.png"
+    },
+    {
+      "id": "news-20261211-004",
+      "headline": "트럼프, 케빈 워시 연준 의장 지명자 향해 \"용기 없다\"며 공개 비판",
+      "category": "글로벌",
+      "categories": [
+        "경제",
+        "글로벌",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "도널드 트럼프 미국 대통령이 차기 연방준비제도(Fed·연준) 의장 후보인 케빈 워시를 향해 공개적인 불만을 드러냈습니다.\n\n트럼프 대통령은 워시가 과감한 통화정책 결단을 내리지 못하고 있다며 실망감을 표하고 그의 소극적인 태도를 강하게 비판했습니다.\n\n이번 발언은 금리 인하 등 연준의 기준금리 결정 과정에서 더 공격적인 완화책을 요구해 온 트럼프의 입장이 반영된 것으로 보입니다.\n\n대통령의 연준 인사 비판이 이어지면서 중앙은행의 독립성을 둘러싼 미국 정가의 공방도 한층 격화할 것으로 보입니다."
+      },
+      "publishers": [
+        {
+          "name": "MBC 뉴스",
+          "title": "트럼프 \"실망감‥용기 안낸다\" 케빈 워시 연준 의장 비판",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ocjRJTlhBS3NCV2stcEJiN1VEZlBJXzV3M1lnc1lQSmZHUWU5clNMQVZzTmN6cW1lZnVJRVRnTVFtUURSZXBOaFBPZVNCQXl1Rko2VTlwbUlBOVNaOWxOQ2R2MnF0UVpHazVheHIydzBVZ1Uy0gF0QVVfeXFMT3ctSHJaVXBQYXVPWms0V3cwQjFoaGVISFZRR2ZqYmJmOXhfWC1qU285a0tRMkZZZ3QzQk4yQWdmeTltQk1vUmFLdGFhOHRmODZuU1BPdmJ2LXZCVThBMGkwNUNDQlhhT19aSHN3UFotUk83Wnc?oc=5"
+        },
+        {
+          "name": "KBS 뉴스",
+          "title": "트럼프, ‘기준금리 인상’ 연준 의장에 “실망했다”",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtdlVJd00tTnBGNlV4OE16WnY0N201RUdfU25vT1l0bVUzcm96dzEtVE0tNTRYS0Izc2dBWmVWZGNrZy11Zzk4ZGdBNmVvUno4TEpkZTVLR2JkWkE?oc=5"
+        }
+      ],
+      "keywords": [
+        "트럼프",
+        "케빈 워시",
+        "연준 의장",
+        "통화정책",
+        "금리 인하"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261211-004/600/400"
+    },
+    {
+      "id": "news-20261211-005",
+      "headline": "EU, 유럽 슈퍼마켓 냉장 설비 공격한 이란 해킹 조직 제재 추진",
+      "category": "글로벌",
+      "categories": [
+        "글로벌",
+        "IT/과학"
+      ],
+      "summary": {
+        "overview": "유럽연합(EU) 회원국들이 최근 유럽 전역의 슈퍼마켓 냉장 설비를 조준한 사이버 공격과 관련해 이란 해킹 조직에 대한 신규 제재안을 승인했습니다. 해당 제재안은 오는 14일 열리는 EU 외교이사회에서 공식 채택될 예정이며, 과거 사례에 비추어 볼 때 대상자에 대한 여행 금지와 자산 동결 조치가 포함될 가능성이 큽니다.\n\n프랑스 국가 컴퓨터침해사고대응팀(CERT-FR)은 지난달 보고서를 통해 자국 내 약 700개 슈퍼마켓을 겨냥한 사이버 공격의 배후로 이란 이슬람혁명수비대(IRGC) 산하 부대와 관련 인물들을 공식 지목했습니다. 'CyberAveng3rs'라는 이름으로 알려진 이들 조직은 식료품 유통망의 핵심인 냉장 시스템을 조준해 공작을 벌인 것으로 드러났습니다.\n\n올해 10월과 11월 사이 프랑스를 비롯해 벨기에, 룩셈부르크, 스웨덴, 네덜란드 등 유럽 각국에서 유사한 형태의 냉장 설비 공격 피해가 잇따랐습니다. 프랑스 정부는 추가 피해를 억제하고 대응 수위를 높이기 위해 EU 차원의 고강도 제재 조치를 이끌어냈습니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "EU, '슈퍼마켓 냉장고 사이버공격' 이란 해킹 조직 제재키로",
+          "url": "https://www.yna.co.kr/view/AKR20261211106900009"
+        },
+        {
+          "name": "KBS 뉴스",
+          "title": "EU, ‘슈퍼마켓 냉장고 사이버공격’ 이란 해킹 조직 제재안 승인",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfeEZmeU91SzkyVVlCQThYcVNSSERjMm5OYU9JbGRObEwwZHhGd2RkRl8xMm1oTVYtNXVVRWFqMHBzRVY4VEJuZXNXNkJPenQwLTc1VFhaclUybHJWd2lOcy1QekJ2Zw?oc=5"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "미국 사이버전 심장부 사이버사령부 해킹‥외국 적대세력 침입",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EU2d5Mk9PWEl2RWhEaF9KU0dzZjM2LVR1bFh2QUlMM2g3Uks4ZVhCcDhfV2FOQmxGRHZkTjRoZHhabmg1UkRCWUlicVUzTVMtY0h3ZGstVWNLbmtOV3hjcUw4bFF0cTgtU0xTSUU0Yno4WjZW0gF0QVVfeXFMUGs3RGhhZ0t2M1RmZ2N3NGpibUliVy0tWGVhSTFFOWlEMXdGYjNBUWpwUmVNeDYtYy13RVd0aGZPRzRnR2hhV09ueHFRTnVzRFY4ZkJRdzBwU1U2MlBoVEU0R3M0TjlpLVQtN2hEbnpFS256M2M?oc=5"
+        }
+      ],
+      "keywords": [
+        "유럽연합",
+        "사이버공격",
+        "이란 해킹조직",
+        "슈퍼마켓 냉장설비",
+        "EU 제재"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/reuters/2026/11/20/PRU20261120218601009_P2.jpg"
+    },
+    {
+      "id": "news-20261211-006",
+      "headline": "네타냐후 19년 집권 종식과 아이젠코트 취임… 서방은 환영, 중동은 기대와 경계 교차",
+      "category": "글로벌",
+      "categories": [
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "베냐민 네타냐후 이스라엘 전 총리의 19년 장기 집권이 막을 내리고 가디 아이젠코트 신임 총리가 제15대 총리로 공식 취임했습니다. 이번 정권 교체에 대해 서방 주요국과 중동 이해당사자들은 서로 다른 시각과 반응을 드러냈습니다.\n\n프랑스, 영국, 유럽연합(EU) 등 서방 진영은 일제히 환영의 뜻을 전했습니다. 이들은 새 정부 출범을 계기로 가자지구의 인도주의적 위기를 해결하고 양측 관계를 다각도로 재설정할 수 있기를 기대하고 있습니다.\n\n반면 중동권에서는 기대와 경계심이 복합적으로 나타났습니다. 팔레스타인자치정부는 '두 국가 해법'에 기반한 평화를 요구했으나 아이젠코트 신임 총리는 해당 구상에 부정적인 입장을 취해왔습니다. 하마스와 이란 역시 네타냐후 전 총리의 실각 자체는 반기면서도 이스라엘 정부의 근본적인 정책 기조는 크게 바뀌지 않을 것이라며 맞대결 의지를 밝혔습니다."
+      },
+      "publishers": [
+        {
+          "name": "경향신문",
+          "title": "네타냐후 실각에 각국 환영 메시지···영·프 “평화 기대” 이란 “‘가자의 도살자’ 망상으로 패배”",
+          "url": "https://www.khan.co.kr/article/202612111420001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "네타냐후 실각, 팔레스타인 \"협력 기대\" 하마스 \"저항\" 재확인",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02OWZRM1dRZlBvZnRrTTA4WGljODFxVEliZE9ncVlOTm83dlB6bEtZY1lwaU96MVYwcURnd09fNFpxYVk3dDRNcmtCX29EWVFZSjlodV9wYllVcUFuN1dqcjNIMXNPWkFZRUt2cFpueWlublYx0gF0QVVfeXFMTnlqd0U1YzNCbjYxYW1UTUZ0ZGNjZHhiMjE0eUQxYUdQeTQzSWlEcFYwU1NVcUUtZnNaV19CVlBqTFVCbGNpamhqc055ME9GUHNWdmRIMzdzVlVnRmp6LVBsVTI5ME9FR2hRQlJtNkxHaU9FX0E?oc=5"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "이스라엘 참모총장 출신 아이젠코트, 정권교체‥네타냐후 실각",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kUk9ldmFvZjNQa0tGbnpkdTFvS1FRM3Z4MUo2U1Z6dDVsNFdoaWUzTFJaQjBXdmMxdWpYd3pnVHVOMVlMckt1V0dhR2dOZDl4RWplYzdUWF8waTRkUzFCXzRzTXh0VGp5R3oxUkg2Sy1nRkxf0gF0QVVfeXFMT19OR3FxVHJzMldSVFhCZFRhYTNoaFlrdm5KLTJ4OERxNVhvcjlvdGRPVWNUYXRnRnNHVVlhcEhwUVdJZmw4MmtSbDJHQkE0TFczdGIwMzdlZjNaU29leFFKWlhYN3N1UWxVUkp6YXNHakxTOEg?oc=5"
+        }
+      ],
+      "keywords": [
+        "네타냐후",
+        "아이젠코트",
+        "이스라엘 정권교체",
+        "두 국가 해법",
+        "가자지구"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261211-006/600/400"
+    },
+    {
+      "id": "news-20261211-007",
+      "headline": "노벨평화상 수상 나비 필라이, 강대국의 ICC 공격 비판…\"정의 수호 연대 촉구\"",
+      "category": "글로벌",
+      "categories": [
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "올해 노벨평화상을 수상한 나비 필라이 전 국제형사재판소(ICC) 재판관이 오슬로 수상 연설에서 미국과 러시아 등 강대국의 ICC 압박 행태를 '수치스러운 일'이라며 강하게 비판했습니다. 필라이 재판관은 전 세계적으로 국제법과 법치주의가 무시받고 있으며, 분쟁 지역 내 전쟁범죄와 집단학살이 아무런 처벌 없이 자행되는 현실을 경고했습니다.\n\n특히 이스라엘 총리에 대한 체포영장 발부를 이유로 ICC에 제재 위협을 가하는 미 행정부 등의 행보를 짚으며, 강대국의 이해관계에 따라 국제 사법 기구의 활동이 방해받아서는 안 된다고 강조했습니다. 2차 세계대전 직후 국제사법체계 창설을 이끌었던 강대국들이 이제는 지도자들의 면책특권을 보호하는 데 치중하고 있다는 점도 지적했습니다.\n\n남아프리카공화국 인종차별 철폐 운동과 유엔 인권최고대표 등을 거치며 인권 투쟁에 헌신해 온 필라이 재판관은 ICC의 한계를 보완하고 힘을 실어줘야 한다고 제언했습니다. 이어 보편적 정의와 인권을 지켜내기 위해 세계 시민과 각국 정부가 집단적인 행동과 연대에 나서달라고 호소했습니다."
+      },
+      "publishers": [
+        {
+          "name": "경향신문",
+          "title": "‘노벨평화상’ 필라이 “강대국의 ICC 공격, 수치스러운 일”",
+          "url": "https://www.khan.co.kr/article/202612110955001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "[이 시각 세계] 노벨평화상 수상자 나비 필라이, 오슬로 시상식 참석",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VYnRsMG1vLUVWWG5waF8zUTNSSzVPNHNJV0JiT1djZmZ0MFA0eHdrMElXZW5hYVhWVmpTbnNqWml4WFFiQW55eXJlc05xaXRDODFVb1pRS1BOYzY0c2tGN3hqamZfRWI5R1BtTnBvakVfS3ZMZXlOSkdB0gF6QVVfeXFMTy16YTh3aXpFcXBjYWxNWVdKUG5uNnk2X2lWdE4zcC1vUjdqMmxUZDhwdUJ3N2NRNXdNZ3NHSndkajhXLXhybzY0Ny1JeGIwUll2WFRMYmstdEF0UDZFNTN5akVOR19DYWlvaHlnRzNsd3J1ZUd5eC1kX1E?oc=5"
+        },
+        {
+          "name": "YTN",
+          "title": "노벨평화상 필라이 \"미·러 ICC 공격, 수치스러워\"...트럼프엔 \"무책임\"",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHalM4QlotYWV5dnRLckhZenNoZjczRC1weC1xT2xwV21LVUQzM21OWFBnNFN1WUZNQ3JPUVE4Tk1pUERIM2kwRTRiZEVGNVpLLUN2Qms2bVpIYlJDcFE?oc=5"
+        }
+      ],
+      "keywords": [
+        "노벨평화상",
+        "나비 필라이",
+        "국제형사재판소",
+        "ICC",
+        "국제법"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261211-007/600/400"
+    },
+    {
+      "id": "news-20261211-008",
+      "headline": "카카오뱅크, 핀테크지원센터에 15억 원 전달…'핀넥트' 성과공유회 개최",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "글로벌",
+        "비즈니스",
+        "IT/과학"
+      ],
+      "summary": {
+        "overview": "카카오뱅크가 한국핀테크지원센터와 손잡고 인공지능(AI) 기반 핀테크 스타트업 육성에 힘을 싣습니다.\n\n카카오뱅크는 서울 마포구 'SVC 서울'에서 '2026년 핀넥트(FIN:NECT) 통합 성과공유회'를 열고, 지원 기업들과 함께 지난 4년간의 결실을 나눴습니다. 핀넥트는 혁신적인 AI 아이디어와 유망 스타트업을 발굴하기 위해 2023년부터 운영해 온 사회공헌 프로젝트입니다.\n\n'AI가 보는 금융, 핀테크가 닿는 일상'을 주제로 열린 이번 행사에서는 그동안 지원을 받은 기업들이 참여해 주요 사업 성과와 성장 사례를 소개했습니다.\n\n카카오뱅크는 혁신 스타트업이 지속적으로 성장할 수 있는 환경을 조성하기 위해 한국핀테크지원센터에 15억 원의 기금을 추가로 전달했습니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "카카오뱅크, 핀넥트 성과공유회…핀테크지원센터에 15억원 전달",
+          "url": "https://www.yna.co.kr/view/AKR20261211118200002"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "외교부·코이카, 국내 기업 국제 조달시장 진출 성과 공유",
+          "url": "https://www.yna.co.kr/view/AKR20261211103100371"
+        }
+      ],
+      "keywords": [
+        "카카오뱅크",
+        "한국핀테크지원센터",
+        "핀넥트",
+        "핀테크 스타트업",
+        "AI 금융"
+      ],
+      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211118200002_01_i_P2.jpg"
+    },
+    {
+      "id": "news-20261211-009",
+      "headline": "두산, 태국에 하이엔드 동박적층판 공장 착공…한국·중국·태국 잇는 3각 생산체계 구축",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스",
+        "IT/과학"
+      ],
+      "summary": {
+        "overview": "㈜두산이 태국 사뭇쁘라깐주 방보 지역 아라야 산업단지에서 하이엔드 동박적층판(CCL) 공장 기공식을 열고 글로벌 생산 거점 확대에 나섰습니다. 이번 태국 공장은 약 7만 3천 제곱미터 부지에 들어서며, 1,800억 원을 투입해 2028년 2분기부터 본격적인 양산에 돌입할 계획입니다. 주력 생산 품목인 하이엔드 CCL은 인쇄회로기판(PCB)의 핵심 소재로, 인공지능(AI) 가속기와 고성능 네트워크 장비의 고속 신호 손실을 줄여줍니다.\n\n최근 글로벌 빅테크 기업들의 AI 데이터센터 투자가 가속화되면서 CCL 발주 규모 역시 조 단위로 대형화되고 있습니다. 이미 두산의 국내 CCL 생산라인 가동률은 100%를 초과한 상태로, 신규 공장 확보를 통한 물량 대응이 시급한 상황이었습니다. 태국 공장이 완공되면 두산은 한국과 중국, 태국을 잇는 글로벌 3각 생산 체계를 완성하게 됩니다.\n\n두산은 오는 2028년까지 전북 김제와 중국 창수 공장 신·증설을 비롯해 국내외 CCL 사업에 총 9,700억 원을 투자할 예정입니다. 회사 측은 태국 생산거점을 통해 글로벌 고객사의 공급망 다변화 요구에 부응하고 신속한 제품 공급 체계를 갖출 방침입니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "두산, 태국 하이엔드 동박적층판 공장 첫삽…3각 생산체계 시동",
+          "url": "https://www.yna.co.kr/view/AKR20261211117400003"
+        }
+      ],
+      "keywords": [
+        "두산",
+        "동박적층판",
+        "CCL",
+        "태국공장",
+        "AI가속기"
+      ],
+      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211117400003_01_i_P2.jpg"
+    },
+    {
+      "id": "news-20261211-010",
+      "headline": "한국투자금융지주, 카디프생명 지분 100% 인수…생명보험업 진출",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "한국투자금융지주가 BNP파리바카디프생명보험을 인수하며 생명보험업에 본격 진출합니다. 금융지주는 11일 BNP파리바카디프 보유 지분 85%와 신한은행 보유 지분 15% 등 카디프생명 지분 100%를 인수하는 주식매매계약(SPA)을 체결했다고 발표했습니다. 대주주 변경 승인과 기업결합 신고 등 관련 절차를 거쳐 2027년 상반기 내 거래를 마칠 예정입니다.\n\n인수 마무리 이후에도 기존 카디프생명 고객의 보험 계약 조건과 서비스는 변동 없이 유지됩니다. 2002년 설립된 카디프생명은 저축성보험과 변액보험 분야를 중심으로 사업을 전개해 왔습니다.\n\n한국투자금융지주는 기존 한국투자증권, 한국투자신탁운용 등이 보유한 자산운용 및 투자 역량을 카디프생명에 접목할 계획입니다. 이를 통해 고객의 노후 준비와 장기 자산관리를 돕는 금융 솔루션을 강화하고 종합금융그룹으로서의 포트폴리오를 한층 완성도 있게 구축할 구상입니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "한국투자금융지주, 카디프생명 인수 계약…\"생명보험업 진출\"(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261211109651008"
+        },
+        {
+          "name": "매일경제",
+          "title": "한투금융, 카디프생명 인수 계약…숙원 ‘생명보험업’ 진출",
+          "url": "https://www.mk.co.kr/news/stock/12231956"
+        }
+      ],
+      "keywords": [
+        "한국투자금융지주",
+        "카디프생명",
+        "생명보험",
+        "지분인수",
+        "종합금융그룹"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/cms/2017/09/06/01/C0A8CAE20000015E563A030D00003F2A_P2.jpg"
+    },
+    {
+      "id": "news-20261211-011",
+      "headline": "한은 \"국내 AI 기업 지분·거래 순환 비율 15%…자금 순환 위험은 낮아\"",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스",
+        "IT/과학"
+      ],
+      "summary": {
+        "overview": "한국은행 분석 결과 국내 인공지능(AI) 기업 지분 투자 사례 중 15.0%가 투자와 제품·서비스 거래를 함께 이어가는 순환 관계에 해당하는 것으로 조사됐습니다. 이는 글로벌 AI 기업의 선행 연구 결과인 16.1%와 유사한 수치입니다.\n\n투자 유형별로는 투자한 기업이 상대 기업에서 핵심 부품이나 소재를 공급받는 형태가 57.1%로 과반을 차지했습니다. 반도체 및 장비 업체가 투입물을 안정적으로 확보하려는 목적이 주를 이룸에 따라 투자금이 다시 매출로 되돌아오는 자금 순환 위험은 상대적으로 낮은 수준으로 평가받았습니다.\n\n아울러 국내 AI 공급망에 참여한 상장사 중 반도체 등 하드웨어 기업이 시가총액의 88.3%를 차지해 특정 분야 집중도가 높았습니다. 연구진은 하드웨어 경쟁력을 유지하는 한편 벤처캐피털 연계 및 공공 구매 등을 활용해 의료·금융 등 AI 응용 분야의 성장 기반을 넓혀야 한다고 조언했습니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "한은 \"국내 AI 기업도 투자·거래 얽혀…자금 순환 위험 낮아\"",
+          "url": "https://www.yna.co.kr/view/AKR20261211068800002"
+        },
+        {
+          "name": "동아일보",
+          "title": "KTL, 우수 국내 기업에 판로 개척 지원…코리아테크 페스티벌 참가",
+          "url": "https://www.donga.com/news/Economy/article/all/20261211/135184425/1"
+        }
+      ],
+      "keywords": [
+        "한국은행",
+        "AI 공급망",
+        "순환 관계",
+        "하드웨어 집중",
+        "AI 응용 기업"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/cms/2026/09/10/20/PCM20260910000120003_P2.jpg"
+    },
+    {
+      "id": "news-20261211-012",
+      "headline": "북한 외무성, 한미 NCG 비핵화 목표 재확인에 반발…\"비핵화 요구는 위헌\"",
+      "category": "글로벌",
+      "categories": [
+        "경제",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "한미 양국이 최근 개최된 핵협의그룹(NCG) 회의에서 북한 비핵화를 공동 목표로 재확인하자 북한 지도부가 연이어 거세게 반발하고 있습니다.\n\n김여정 노동당 총무부장의 담화에 이어 북한 외무성도 공식 입장을 내고 한미의 비핵화 추진을 강하게 비판했습니다. 북한 외무성은 자신들의 비핵화를 주창하는 것 자체가 헌법에 위배되는 결정이며 적대 행위에 해당한다고 주장했습니다.\n\n북한은 헌법에 명시된 핵보유국 지위를 앞세워 한미의 비핵화 압박을 정면으로 거부하고 있습니다. 한미 양국의 대북 억제책에 맞서 북한의 비핵화 거부 입장이 더욱 강경해지는 양상입니다."
+      },
+      "publishers": [
+        {
+          "name": "매일경제",
+          "title": "[속보] 천대엽 대법원장 권한대행 오늘 오전 긴급 대법관회의 소집",
+          "url": "https://www.mk.co.kr/news/society/12232008"
+        },
+        {
+          "name": "매일경제",
+          "title": "[속보] 北외무성도 한미NCG회의에 반발…“비핵화는 위헌, 우리의 적”",
+          "url": "https://www.mk.co.kr/news/politics/12231575"
+        }
+      ],
+      "keywords": [
+        "북한 외무성",
+        "한미 NCG",
+        "비핵화",
+        "김여정",
+        "핵협의그룹"
+      ],
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/11/news-p.v1.20261211.0d428dd9318447838e317167beb5d8f2_R.jpg"
+    },
+    {
+      "id": "news-20261211-013",
+      "headline": "소프트센, 3분기 해외 매출 136억원 기록하며 국내 실적 부진 일부 방어",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "소프트센이 올해 3분기 해외 시장에서의 성과를 바탕으로 국내 사업 부진에 따른 전체 실적 하락 폭을 줄였습니다.\n\n실적 분석 결과에 따르면 소프트센의 3분기(7~9월) 연결 기준 해외 매출은 136억 원을 기록했습니다. 이는 전년 동기 대비 약 10% 증가한 수치로, 해외 부문의 성장세가 국내 실적 감소를 일정 부분 보완했습니다."
+      },
+      "publishers": [
+        {
+          "name": "매일경제",
+          "title": "소프트센, 3분기 해외 매출 136억원…전년 동기 대비 약 10% ↑",
+          "url": "https://www.mk.co.kr/news/stock/12231989"
+        }
+      ],
+      "keywords": [
+        "소프트센",
+        "3분기 실적",
+        "해외 매출",
+        "연결 실적"
+      ],
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/11/news-p.v1.20261211.7153660f9c6549a6b52dd37361262640_R.jpeg"
+    },
+    {
+      "id": "news-20261211-014",
+      "headline": "강금실 국정원장 후보자 \"취임 후 미 방문 추진…한미 정보협력으로 한반도 평화 도모\"",
+      "category": "글로벌",
+      "categories": [
+        "경제",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "강금실 국가정보원장 후보자가 취임 직후 미국 방문을 최우선 과제로 추진하겠다는 구상을 제시했습니다.\n\n강 후보자는 한미 간 정보협력이 한반도 평화를 유지하는 핵심 요소라고 강조하며, 양국 정보 당국 간 공조 체계를 더욱 긴밀히 다지겠다는 뜻을 밝혔습니다.\n\n이번 구상은 12·3 비상계엄 사태 이후 커진 안보 불확실성을 해소하고 핵심 동맹국과의 신뢰를 회복하려는 의도로 풀이됩니다.\n\n국정원 내부 쇄신 작업과 함께 국제 안보 네트워크를 재정비하여 한반도를 둘러싼 안보 위협에 신속히 대응해 나갈 방침입니다."
+      },
+      "publishers": [
+        {
+          "name": "KBS 뉴스",
+          "title": "강금실 “한반도 비핵화는 포기할 수 없는 목표”",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42MFZsaFpUOFgtY3lPc05BWXVwcVNXeW5YSXNWX2dxaXpfaHFLNFAxSXhlczNCaFptSmJnV2Fpa1dNMzJPaHR3Z21fNC10M1JLelFxQV84WWlLOGU3WXdBZUtTX3JVdw?oc=5"
+        },
+        {
+          "name": "매일경제",
+          "title": "강금실 “국정원장 되면 미국방문부터…한미 정보협력이 한반도 평화 키”",
+          "url": "https://www.mk.co.kr/news/politics/12231864"
+        }
+      ],
+      "keywords": [
+        "강금실",
+        "국가정보원장",
+        "한미 정보협력",
+        "미국 방문",
+        "한반도 평화"
+      ],
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/11/rcv.NEWSIS.NEWSIS.20261211.NISI20261211_0021564752_R.jpg"
+    },
+    {
+      "id": "news-20261211-015",
+      "headline": "윤석열 대통령, 체코 부총리 접견…'두코바니 원전' 후속 조치 논의",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "윤석열 대통령이 한국을 방문한 체코 부총리를 접견하고 두코바니 신규 원전 건설 사업의 후속 이행 방안을 논의했습니다.\n\n양국은 지난 우선협상대상자 선정 이후 원전 사업의 차질 없는 추진을 위해 다각도로 협력을 강화하기로 뜻을 모았습니다. 체코 측은 한국과의 두터운 신뢰를 바탕으로 최종 계약 체결을 성공적으로 마무리하고, 원전 분야를 넘어 첨단 산업과 경제 전반으로 협력 범위를 확장해 나가길 희망한다는 뜻을 전달했습니다.\n\n우리 정부는 이번 면담을 계기로 체코 원전 계약 수주 절차를 철저히 관리하고, 양국 간 전략적 파트너십을 더욱 공고히 해 나갈 방침입니다."
+      },
+      "publishers": [
+        {
+          "name": "MBC 뉴스",
+          "title": "이 대통령, 체코 부총리 접견‥'두코바니 원전' 이행 등 논의",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1UbTAxVXVDYzc4YUZxUDVmLTZLc2h1b0toM0ItUUYwc2lBaklha3NGWlpSTmpJTjFBX0E1TUlhbV9yaGxtZ2Q0RDNRWk1Bb0QtY24tQmwzUTdkZWNaUmp6M3FEYVFrdk92QmpsQ2VzRUY2R0k4UG0ta9IBeEFVX3lxTE5wOUNfQk1Tb2d3aWpqc1cyTTRDd2xqMnlha3F4ODVXNEFUR2kzUUhlYTVQWFdpWUgxUmxFanJDRk8yU1lYWWhjdnRielFTU1JtWndaQUM4LU9SR2JUS3RVbFE1Yi11Qksxc3BsUmVFdE5HTjZtNEl4Tw?oc=5"
+        },
+        {
+          "name": "연합인포맥스",
+          "title": "李대통령, 체코 부총리에 \"협력 관계 확대·심화\"…원전 넘어 첨단산업으로",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wUi1IUjgxV21LT3RyWXRWS2xfM2lfbVdUcWhMY0FuTFJ3cWduUHU4SFNiVWJSd2YycDNiUjJSSE5KY2laTnhRWGhJZUNCMHQtOFB4OU85Q0sxeHhNbHRLQURFV2pMazhmWmlMTmtLWHQ?oc=5"
+        }
+      ],
+      "keywords": [
+        "체코 원전",
+        "두코바니 원전",
+        "대통령 접견",
+        "체코 부총리",
+        "원전 수주"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261211-015/600/400"
+    },
+    {
+      "id": "news-20261211-016",
+      "headline": "중국·프랑스 외교장관 회담 개최…EU 무역 갈등과 우크라이나 사태 논의",
+      "category": "글로벌",
+      "categories": [
+        "경제",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "중국과 프랑스 외교장관이 회담을 열고 양국 간 주요 통상 현안과 국제 정세를 논의했습니다. 이번 회담에서는 최근 심화하는 중국과 유럽연합(EU) 간의 무역 갈등 해소 방안이 핵심 의제로 다뤄졌습니다.\n\n양국은 전기차 관세 부과 문제 등 통상 마찰을 완화하기 위해 대화와 협력을 이어가기로 뜻을 모았습니다. 아울러 장기화하고 있는 우크라이나 전쟁 등 글로벌 안보 위기 대응 방향에 대해서도 깊이 있는 의견을 교환했습니다.\n\n프랑스는 유럽의 대중국 무역 불균형 해소를 촉구하며 우크라이나 평화 정착을 위한 중국의 책임 있는 역할을 당부했습니다. 양측은 향후 고위급 대화 창구를 지속적으로 가동하며 갈등 관리와 현안 조율에 나설 방침입니다."
+      },
+      "publishers": [
+        {
+          "name": "MBC 뉴스",
+          "title": "中-프랑스 외교장관 회담‥中-유럽 무역갈등·우크라전 논의",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13ZW5pWHR4ZVd6QnRUcl9MbjFFRXBBUWxKNUlRZ0tUZFlHREZEalNoZ1NVRDh3Q3VHOEU2Skd6UHZjYl9aQTdDcENjbHd6RTVuZDYyVHRCSWttMS1VbUpBT3hyTnc4aWNZREJBaGZSR0Y1aHZQ0gF0QVVfeXFMUHh1Mm83RHVrMGhTSldPUnNTZlNkTEsyYnpaMXJfaGlwRnloWEE5djlzSkR0X0JvZTVPR0JfQXU0TVJIN2ZBSjhXVTBLQW82cU1hZkcxb3lsOUtLXzZqVXB3NG1UWnVPdDZwZU5sRURzd1pMMzc?oc=5"
+        }
+      ],
+      "keywords": [
+        "중국 프랑스 회담",
+        "중국 EU 무역갈등",
+        "우크라이나전",
+        "통상 마찰",
+        "외교장관 회담"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261211-016/600/400"
+    },
+    {
+      "id": "news-20261211-017",
+      "headline": "대한항공-아시아나 통합 D-7…조원태 회장, 23조 원 규모 메가캐리어 도약 선언",
+      "category": "비즈니스",
+      "categories": [
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "조원태 한진그룹 회장이 대한항공과 아시아나항공의 통합 공식 출범을 일주일 앞두고 김포-부산 노선 기내에서 기자간담회를 개최했습니다. 2020년 11월 아시아나항공 인수를 결의한 후 약 6년 동안 진행된 인수 합병 과정을 돌이켜보며 초대형 항공사로서의 미래 청사진을 제시했습니다.\n\n이번 통합을 통해 대한항공은 항공기 230여 대와 연 매출 23조 원 규모를 갖춘 글로벌 메가캐리어로 탈바꿈합니다. 간담회에 함께한 우기홍 부회장 등 주요 경영진도 세계 유수 항공사들과 경쟁할 수 있는 체력을 갖추겠다는 포부를 공유했습니다.\n\n조 회장은 외부 지분 공세 움직임과 관련해 현 경영진의 항공업 정통성과 실적을 앞세워 정면 돌파 의지를 밝혔습니다. 오랜 시간 쌓아온 노하우와 준비된 역량을 바탕으로 대한민국을 대표하는 항공사로 자리매김하겠다는 의지를 드러냈습니다."
+      },
+      "publishers": [
+        {
+          "name": "MBC 뉴스",
+          "title": "조원태, 호반과 한진칼 지분 경쟁에 \"실적 보면 누가 준비됐는지 알 것\"",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55QjVHN1psdGt4S0d2WTFBc09Sc3VNdDdGNmItRHhxQnNBQVowU3Ntc0lxYl9RRTBoOEJGV2tyWE5mX04wdUljZzN5Y1BtYzZhMS00VmZ4aHE3TTR4SVNfOVFYTzNPelViYS1SNTc3ZC12LTlO0gF0QVVfeXFMTWNrM2x4dDdwZGowOU0wZ045YnloR0liWHVKOXd4MFZwSUExSWFiOGswUGlQY2RxS2lRckxVcWZqcmdpQkFGa1ByZ1lQc3JneWwzenlnd0RYQ3Q0cE5LcTlWb0I4M3pOLTZiRENLTEwxMFIwcU0?oc=5"
+        },
+        {
+          "name": "동아일보",
+          "title": "통합 D-7 대한항공…조원태 회장, ‘하늘길 확장은 준비된 사람 몫’ 항공업 뿌리 강조",
+          "url": "https://www.donga.com/news/Economy/article/all/20261211/135184373/1"
+        }
+      ],
+      "keywords": [
+        "대한항공",
+        "조원태",
+        "아시아나항공",
+        "통합항공사",
+        "메가캐리어"
+      ],
+      "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135184292.1.jpg"
+    },
+    {
+      "id": "news-20261211-018",
+      "headline": "대통령 지지율 35%로 역대 최저 기록... 한준호 '부적합' 평가 54%",
+      "category": "경제",
+      "categories": [
+        "경제"
+      ],
+      "summary": {
+        "overview": "한국갤럽 여론조사 결과 대통령 국정 수행 지지율이 35%를 기록하며 역대 최저치를 나타냈습니다. 국정 운영에 대한 민심의 냉담한 시선이 수치로 확인되었습니다.\n\n함께 진행된 인물 평가에서는 한준호 후보자에 대한 '부적합' 응답이 54%에 달해 과반을 넘어섰습니다. 적합 평가를 크게 상회하는 부정적 여론이 확인되면서 인선의 당위성을 둘러싼 논란이 이어질 것으로 보입니다.\n\n이번 조사 결과는 국정 동력 확보와 향후 인선 과정 전반에 상당한 부담을 줄 것으로 예상됩니다."
+      },
+      "publishers": [
+        {
+          "name": "YTN",
+          "title": "대통령 지지율 35% 역대 최저...한준호 '부적합' 54% [갤럽]",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83azBwa0hXQTh4RmhQTWpOZUVHNS1iNkg0b0JJRWxsN2RaVng1S3d2bDllQ3IwVG5NWWlWNndlQUJCT3NOY09JZHdxa1lESXlIQjJEZnhZeGxHVnhSUnc?oc=5"
+        },
+        {
+          "name": "YTN",
+          "title": "대통령 지지율 35% 역대 최저...한준호 '부적합' 54% [갤럽]",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvTzBFclRDVXFyWDNMd2J3a2lLeGx1OE1YSnd6U3g5M1BrTDJ4cWREdlJrYXByUFQ2YTlEd1ZTV3JiZFZnTVVRcDJXX0RZSnMtZnBjb3RQSlU4TDZJUEc1NEVSdlpmZWZXbVhWY1hIaw?oc=5"
+        }
+      ],
+      "keywords": [
+        "대통령 지지율",
+        "한국갤럽",
+        "여론조사",
+        "한준호",
+        "부적합"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261211-018/600/400"
+    },
+    {
+      "id": "news-20261211-019",
+      "headline": "한국 증권시장서 외국인 자금 10개월 연속 순유출",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "한국 증권시장에서 외국인 투자자들의 자금 순유출 흐름이 10개월 연속 이어지고 있습니다. 주식과 채권을 비롯한 국내 금융시장에서 외국인 매도세가 지속되면서 시장 부담이 가중되는 상황입니다.\n\n글로벌 금리 기조와 환율 변동성 등 대외 경제 여건의 불확실성이 지속적인 자금 이탈을 부추기는 주요 원인으로 꼽힙니다. 외국인 자금 유출 장기화에 따라 국내 증시의 기초체력 관리와 하방 압력 대응이 시급한 과제로 떠올랐습니다."
+      },
+      "publishers": [
+        {
+          "name": "YTN",
+          "title": "한국 증권시장에서 외국인 10개월째 순유출",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44YUdabTBxWDhvWE1yZWpSTWNIVnkyRUpPT3N1LXlJZUhYb0EzV3JRak5ON0dqcGhoN2luN0NmOFhzX1pDYmVQcTBxMFljZVNVbG84SG9Nc3ZRUmUxV3c?oc=5"
+        }
+      ],
+      "keywords": [
+        "한국 증권시장",
+        "외국인 순유출",
+        "자금이탈",
+        "증시 변동성"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261211-019/600/400"
+    },
+    {
+      "id": "news-20261211-020",
+      "headline": "국회, 강금실 국정원장 후보자 인사청문회 진행",
+      "category": "글로벌",
+      "categories": [
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "국회가 강금실 국가정보원장 후보자를 대상으로 인사청문회를 개최했습니다.\n\n이번 인사청문회에서는 후보자의 도덕성과 자질, 안보관을 둘러싼 여야의 집중 검증이 이루어집니다. 국정원 개혁과 주요 안보 현안에 대한 후보자의 정책 구상도 주요 검증 대상입니다.\n\n청문회 진행 과정에서 여야 의원들은 후보자의 과거 이력과 조직 관리 역량을 면밀히 짚어보고 있습니다. 청문회 경과는 향후 국정원장 임명 결정에 직접적인 기준으로 작용합니다."
+      },
+      "publishers": [
+        {
+          "name": "KBS 뉴스",
+          "title": "[LIVE] 국회, 강금실 국정원장 후보자 인사청문회 개최",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92UDVvNHRabkYwX2pMeFl4XzA5MTR0bzlVUFB5ZVFpbnNZVVpvZHpmMWppNXpwNjBDbEFSamNtMUJBQ0d4blphdXhoXzAyN0NHTmtJdUFvZjJNNU0?oc=5"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "강금실·강유정 청문회‥\"미국과도 교류\"·\"스쿨존 위반 송구\"",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wR0dNSHlBN3AtV3I1QThraE1keWtOc053WGduVHN6SEZ0ajVTQnNfdkxQVVo4cWpZaUY5d3RrN2l0UDVUdTY3TGRGbTEzSllrSE5LTnhPREJvOHVyUGRkT29DRlFRanFubTFzc3N2WGRRVjI5enViRdIBeEFVX3lxTE5yN0JPV19wNXJmREtQcTNpZllxZzJhVHpWUjdIRDI4bVE0UFdMem1pNGJ4Z3JXRVpHRU9XX0E2WUNmUXVvZWNuOXZLaVF1elRsY3RERTZYSHdjQXRSNDJQeUJLOGc5anZwNnl4SFREd2hGcXlYaldhTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        "강금실",
+        "국정원장",
+        "인사청문회",
+        "국회"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261211-020/600/400"
+    }
+  ]
+}
