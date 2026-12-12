@@ -1,0 +1,680 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T15:36:35.161278+09:00",
+  "total_count": 20,
+  "news_items": [
+    {
+      "id": "news-20261212-001",
+      "headline": "풀무원 고객 개인정보 유출…공동현관 비밀번호까지 노출돼 2차 피해 우려",
+      "category": "비즈니스",
+      "categories": [
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "종합식품기업 풀무원에서 고객의 개인정보가 외부에 유출되는 사고가 일어났습니다. 유출된 정보에는 이용자의 이름과 전화번호, 배송 주소 등 기본 인적 사항이 대거 포함된 것으로 확인되었습니다.\n\n특히 새벽 배송 등을 위해 등록했던 공동현관 출입 비밀번호까지 함께 노출되면서 물리적 보안 위협에 대한 우려가 커졌습니다. 주택 출입 정보의 유출은 단순한 정보 노출을 넘어 무단 침입이나 주거 범죄 등 2차 피해로 이어질 가능성이 높습니다.\n\n풀무원 측은 개인정보 유출 사실을 인지하고 정확한 경위와 피해 규모를 조사하고 있습니다. 추가 피해를 막기 위해 해당 서비스를 이용했던 고객들은 공동현관 비밀번호를 신속히 변경하는 등 대책 마련이 필요한 상황입니다."
+      },
+      "publishers": [
+        {
+          "name": "매일경제",
+          "title": "공동현관 비밀번호까지 털렸다…풀무원, 개인정보 유출 사고",
+          "url": "https://www.mk.co.kr/news/business/12232632"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "풀무원도 고객 개인정보 유출‥공동 현관 비밀번호까지 털려",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CUnNoRTFVRGxHaURJNWYxTmR1TzQ3RlFfZXhpV09GWVVBQUQzekIzUGtsVmN1Y3hRLWdnYXRNMExBci1wM2Z4Vy1td0FlY0VKVUNsZ2dKb3c3UlJ6Sld3d0FjVFBfaC16MVU0S3QybWF1TkVzSVHSAXZBVV95cUxPclUtZjlBY0RRRUo3UUt4QW1iQWdTLTdBUE1FUUJJbjd6S09sMEdKaXZQbll2VElsYTl5dURkaDdUaXpNMFBpLWpfZDBjYmp4ZmFlQldyQ2JvaUd3RDZkZjl4UHVEODV2enZjV1VqdTdsM2p1Q0dR?oc=5"
+        },
+        {
+          "name": "YTN",
+          "title": "풀무원도 고객 개인정보 유출...공동현관 비밀번호까지",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vYkZsWDFFMDhwNTlIcm1NejB4ZHpRT0M1cXlrVllKY0kydktuNjNCV1Z4ZzViMG5wSng2YzZCejF5WjctSFBiMUpXS2ZpaWgzZGNpeHctWVAyaEE2VlE?oc=5"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261212033451030"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "풀무원도 고객 개인정보 유출…공동현관 비밀번호까지",
+          "url": "https://www.yna.co.kr/view/AKR20261212033400030"
+        },
+        {
+          "name": "KBS 뉴스",
+          "title": "풀무원 고객 57만 명 개인정보 유출…공동현관 비밀번호 5,800명 털려",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94WDdyUEFRTTNtaUw2VTRpbHBBRFFDWnBVY3lKbHBmYjNuNzdsTno3QTZTdklNUWp1aDJxR1JieXdWYVRVMWh1V2NaaVJpNnlpOXJ4bWlaWkViT0E?oc=5"
+        }
+      ],
+      "keywords": [
+        "풀무원",
+        "개인정보 유출",
+        "공동현관 비밀번호",
+        "2차 피해"
+      ],
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/12/news-p.v1.20261212.85a98614e0f143aa8853b02c81a4b1bd_R.png"
+    },
+    {
+      "id": "news-20261212-002",
+      "headline": "이재용 삼성 회장 장녀 이원주, 미국 구글 본사 데이터 사이언티스트로 입사",
+      "category": "비즈니스",
+      "categories": [
+        "경제",
+        "글로벌",
+        "비즈니스",
+        "IT/과학"
+      ],
+      "summary": {
+        "overview": "이재용 삼성전자 회장의 장녀 이원주 씨가 미국 실리콘밸리에 위치한 구글 본사에 데이터 사이언티스트로 입사해 근무를 시작했습니다.\n\n2004년생인 이 씨는 서울용산국제학교와 미국 초트 로즈메리 홀을 거쳐 시카고대학교에서 데이터 사이언스를 전공했습니다. 대학 재학 중에는 글로벌 반도체 기업 퀄컴과 비영리단체 글로벌 시카고 시몬스센터 등에서 인턴으로 근무하며 다수의 데이터 관련 프로젝트를 수행했습니다.\n\n지난 6월 시카고대 졸업식에 이재용 회장이 직접 참석해 화제를 모으기도 한 이 씨는 첫 직장으로 테크 기업을 선택하며 글로벌 IT 분야에서 본격적인 경력을 쌓아갈 예정입니다."
+      },
+      "publishers": [
+        {
+          "name": "YTN",
+          "title": "이재용 장녀 이원주, 구글 입사...실리콘밸리서 근무",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWdkszTHJPOC1OVk9JTkJ6R1BETk81NklyeE5ZSktWaG1yMlgzRDRXZVdoUjNPNmJybXFRMEN2eXpSSDM0ZkFqNnpCeUY3TmxyQ3ZwU3R3VU1uWXYwYmc?oc=5"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "이재용 장녀 이원주, 구글 입사‥미국 실리콘밸리서 근무",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92MXZQUXpzV1Q4eHRXd3V1dVhjM1AwMFhkeWRJcVJsMnF6YUx3OHByc2JmQXdxb1hhN0RRUS1yUzJGSF9hbmFXN3NabE5kU3RCMzBZejlpR3AycGlvdU9tUXJRU1NtOC1pdmdPYktSRjZoT3JkdEHSAXZBVV95cUxNUE4xSndvUFdwTlBVRUdUeDJIRGtqNnU0UzVNaDdZVzA4ejNIb2VWWkpqdTlRY3I3dElWZk1oc2t6Zy12MTZvWHFpa0l5Qjltd0pWV3JoeTdxc0Z1VW1sb1ZtNGxEd3VibmttcEZlN1hBS1I3N0hR?oc=5"
+        },
+        {
+          "name": "동아일보",
+          "title": "이재용 장녀 이원주, 첫 직장은 구글…데이터 사이언티스트로 입사",
+          "url": "https://www.donga.com/news/Economy/article/all/20261212/135188040/1"
+        },
+        {
+          "name": "동아일보",
+          "title": "이재용 회장 장녀 이원주 씨, 구글  본사 입사",
+          "url": "https://www.donga.com/news/Economy/article/all/20261212/135187992/1"
+        }
+      ],
+      "keywords": [
+        "이원주",
+        "이재용",
+        "구글",
+        "데이터 사이언티스트",
+        "시카고대"
+      ],
+      "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/12/135188051.1.jpg"
+    },
+    {
+      "id": "news-20261212-003",
+      "headline": "국민의힘과 더불어민주당, 대법원장 탄핵과 계엄령 사태 두고 외신 반응 대립",
+      "category": "글로벌",
+      "categories": [
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "국민의힘과 더불어민주당이 외신의 보도와 국제사회의 시각을 두고 날 선 공방을 벌였습니다. 여당인 국민의힘은 야당의 대법원장 탄핵 추진을 두고 국제사회마저 우려를 표명하고 있다며 비판의 목소리를 높였습니다. 사법부 독립 훼손이 대외 신인도에 악영향을 미칠 수 있다는 점을 강조했습니다.\n\n반면 더불어민주당은 주요 외신들이 주목하는 본질은 윤석열 대통령의 비상계엄 선포 사태라고 반박했습니다. 민주당은 해외 언론이 대한민국 민주주의를 위협한 계엄 선포를 집중 조명하고 있다며 정권의 책임을 물었습니다. 여야가 각자 유리한 외신 반응을 앞세워 명분 싸움을 이어가면서 정국 냉각이 길어지고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "KBS 뉴스",
+          "title": "국힘 “대법원장 탄핵, 국제사회도 우려”…민주 “외신은 ‘윤석열 계엄’ 지적”",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAySXNLUlVrWVZmMFBzeTF1QlNvYjIxbEJ2NlVzaUgyaTY3REhRdkFJeDdEdEJGQWRDUzJBTW5yQzFyNC1SSU1jOWFEbGNuQ0IzQkJCMmIwN2tLVkE?oc=5"
+        },
+        {
+          "name": "KBS 뉴스",
+          "title": "대구과학고 총학생회, 고교 단위 첫 대법원장 탄핵 관련 시국선언",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsNE9Hczg3ODZpV2dTVjhRODJqTHMwc1VlQUE1ZWZKYmNRQk9ydDNrVnpncjQxaHF6VUs5emd0ZDVPQXphd0JENUFoTkpORVR2VEpXeUlfeEFqRms?oc=5"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "국힘 \"탄핵으로 나라 위상 추락\"‥민주 \"계엄이나 사과해\"",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lSjhGTVFKbHVERnFGSnU2QWhWVktXa1NST04yamJJOUdGRW12Z0JsVmo3ZFluRjE5YkhoWjc1eWdSZ2M5cm9VeEtfemM5QlJlVjM5c1Q1c1BMYUFwWEZpbWhtb3FVdGl5Z3VxbXRBS0dUUjFuT3FGR0V30gF6QVVfeXFMTi13dmlWeU1EbjVOV3FaQVA4STNiUEZHcDRBSjBKSG94THBmcmpqYURoeXVzRTdGWjJTV3VOMmhveUZQcGZBT0I0ZGlsb2d4ZUtuMTNhZ3M0T1Z4RWI4bjhxRUxkTDBScU9BNkRLYXpZenIyakJqZXJPMHc?oc=5"
+        },
+        {
+          "name": "YTN",
+          "title": "국민의힘 \"대법원장 탄핵으로 국제위상 추락...유엔도 우려 표명\"",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JUlVJSEJCWnpXb2hqcXRUM0MxaGZpU1dVSHJnZUxpUm92WVFwRjFPQ2xrSVYxWnZrM2tHNzB2eU1SUHVib3FTUV9nNExHZnR3azlpbzlTR2VvcDd5M0VnMTZrTC1BaHBLWllabTE0WnpQTXgtRVE?oc=5"
+        }
+      ],
+      "keywords": [
+        "국민의힘",
+        "더불어민주당",
+        "대법원장 탄핵",
+        "계엄령",
+        "외신 반응"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261212-003/600/400"
+    },
+    {
+      "id": "news-20261212-004",
+      "headline": "오랑우탄 인형 의지하던 日 아기원숭이 '펀치', 감염증 의심으로 세상 떠나",
+      "category": "글로벌",
+      "categories": [
+        "경제",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "어미에게 버려진 후 오랑우탄 인형을 의지하며 전 세계인의 관심을 받았던 일본원숭이 '펀치'가 세상을 떠났습니다.\n\n일본 지바현 이치카와시 동물원은 작년 7월 태어난 수컷 일본원숭이 펀치가 지난 11일 오후 원내에서 숨졌다고 발표했습니다. 펀치는 태어난 직후 어미에게 버려져 사육사들의 손에서 자랐으며, 원숭이 무리에 섞이지 못할 때 사육사가 건넨 오랑우탄 봉제 인형을 꼭 끌어안은 모습이 알려지면서 소셜미디어에서 큰 반응을 얻었습니다.\n\n동물원 측에 따르면 펀치는 지난 8일까지 건강하게 지냈으나 9일부터 식욕이 떨어지는 증상을 보였습니다. 배설물 검사 결과 기생충성 감염증인 발란티듐증 의심 진단을 받고 동물병원에서 치료를 이어갔으나 결국 숨을 거두었습니다. 동물원은 정확한 사인을 조사하는 한편 원내에 헌화대를 설치해 방문객들이 펀치를 추모할 수 있도록 했습니다."
+      },
+      "publishers": [
+        {
+          "name": "KBS 뉴스",
+          "title": "‘오랑우탄 인형 엄마’ 의지하던 일본 아기원숭이 ‘펀치’ 숨져",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83cEozR2pzU29la1RnS2FDcTlPRHhtY0JoR2NOQ0J1N0dKMnpTcER1OUVrVGZQWVNwaEt4bFAweFFjdG1pcVhJVktIZ3NLQWxWQjMwMmd2aFBPRE5RZHFfVWRiaV9uUQ?oc=5"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "'오랑우탄 인형 엄마' 의지하던 日아기원숭이 '펀치' 하늘나라로",
+          "url": "https://www.yna.co.kr/view/AKR20261212034300073"
+        }
+      ],
+      "keywords": [
+        "일본원숭이 펀치",
+        "이치카와시 동물원",
+        "오랑우탄 인형",
+        "발란티듐증"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/etc/af/2026/12/11/PAF20261211231701009_P2.jpg"
+    },
+    {
+      "id": "news-20261212-005",
+      "headline": "기술주 매수세 유입에 뉴욕 증시 혼조세 마감",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "뉴욕 증시가 기술주 중심의 매수세 유입 속에 혼조세로 거래를 마쳤습니다.\n\n주요 기술 기업을 향한 매수 대응이 지수를 지지했으나, 전반적인 장세는 지수별로 엇갈리는 흐름을 나타냈습니다.\n\n투자자들은 기술주의 움직임과 지표 변동을 신중하게 살피며 장에 대응하고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "YTN",
+          "title": "뉴욕 증시, 기술주 중심 매수 유입되며 혼조 마감",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IbXpPeFFVUjBoSFNua1MxX3dfNmZSUV82WkRScmdNMXlHaXczdGVycW95M2JheGZ5ZjJBZDJGWndmRzdqQ1l0SWVkNWN1cTVYcTJKVmtaOS16UzJwSFE?oc=5"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "뉴욕증시, 기술주 반발 매수 속 혼조‥나스닥 1.1%↑",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ncnpHX05SWDQ3R3NSWVRWQ0UxZHlpNHNUTTdzZmRwMloxRV9UTDY0a0JBNDRQWG5kMDlaRlJhRDVrcklRRVh6R0dFVjk1ekoza1A3eXlXcHZaaUpDaG8yVmprZHJydFdRYkpxa0ZGbFRwZG1sY2fSAXZBVV95cUxPNWRWVG9USWxSX0wyU0dIMzRPdWxIbzVMZTMzbTJobjhqeEF1WVowXzBCT1JfekNWa0VqbzBBVVlzMVZ2UU1reWluVVRPZHdBZHhPUHd0dGxEVEQzUG5EekdqVnVaMktHM3BRaGVZMmlkMHo0ZjJ3?oc=5"
+        }
+      ],
+      "keywords": [
+        "뉴욕 증시",
+        "기술주",
+        "혼조 마감",
+        "매수 유입"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261212-005/600/400"
+    },
+    {
+      "id": "news-20261212-006",
+      "headline": "네타냐후 퇴진 소식에 국제유가 6% 안팎 급락…8월 이후 최저치 기록",
+      "category": "글로벌",
+      "categories": [
+        "글로벌",
+        "비즈니스",
+        "경제"
+      ],
+      "summary": {
+        "overview": "베냐민 네타냐후 이스라엘 총리의 퇴진 소식이 전해진 직후 국제유가가 6% 안팎 급락했습니다. 이번 하락으로 국제유가는 지난 8월 이후 가장 낮은 수준을 기록했습니다. 중동 지역의 지정학적 불안 요인이 해소될 수 있다는 기대감이 시장에 즉각 반영된 결과입니다.\n\n그동안 원유 공급망을 위협했던 중동 정세가 안정될 가능성이 커지면서 투자 심리도 빠르게 전환되고 있습니다. 시장 전문가들은 정권 교체에 따른 정세 변화가 향후 에너지 시장에 미칠 파장을 면밀히 주시하고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "KBS 뉴스",
+          "title": "네타냐후 퇴진 이후 국제유가 6% 안팎 급락…8월 이후 최저",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uU212enpvLWpFbHNFSmZFNGNZQnR6bjJzYkdwdk5DcHNoY1g2S01VNnNRWHJBeU5lQjVDZHplaF9qUTR4cGFoSmNHWnEweW9EeEcwY2s0OWp3Qm8?oc=5"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "네타냐후 퇴진에 국제유가 6% 안팎 급락‥8월 초 이후 최저",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UWllkUkdKR1RJS1hjUHlrX2xFY2FjNGZqWHFzdXJjbU9DaDdHZUlKQk9DUXZTc3MzZFpVVHd2SjNNR0F3bEJWWDloNWdDQnlxSXEyQXdMWFVhcGxDX25wWGZ3aUxBMS14cktGRFVMRG1nRFcxMFHSAXZBVV95cUxONDNrYXhldERpOGZaQkJXeENHSW1VVXdEOG56cmJiZTh1eUxmczJwM0JuaExPUkljNGhxNkhfMjctbjM4d0xsWWFmSUZUd245dnVjSFpoZzMwYlJyQ3Fad1p5bHVaaktFR3JOT1JNcy1lX2RaLVNn?oc=5"
+        },
+        {
+          "name": "연합인포맥스",
+          "title": "[뉴욕유가] 네타냐후 실각에 WTI 5.8% 급락…4개월來 최저",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Ya0lieXBCMlVrYlgyTTFUNVRHenJNNG9PY3R5TTZ6M1BhSHVGQ29FUXplQklqRS1Jb0NGYW0wQTJzQWwtSFRNWmJ1T3RSemYtVmRSS3NtNGJHMHlVZGVLa3hIMnMwcVpBcllXb2NsMlY?oc=5"
+        }
+      ],
+      "keywords": [
+        "네타냐후",
+        "국제유가",
+        "유가급락",
+        "중동정세",
+        "원유시장"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261212-006/600/400"
+    },
+    {
+      "id": "news-20261212-007",
+      "headline": "트럼프 행정부, 한국의 중국산 부품 우회 수출 지적하며 표적 관세 추진 예고",
+      "category": "글로벌",
+      "categories": [
+        "글로벌",
+        "경제"
+      ],
+      "summary": {
+        "overview": "미국 트럼프 행정부가 한국을 거쳐 미국으로 들어오는 중국산 부품의 우회 수출 문제를 공식 제기했습니다. 한국이 중국산 부품을 들여와 원산지를 바꾸는 방식으로 대중국 관세를 회피하고 있다는 시각입니다.\n\n이러한 우회 경로를 차단하기 위해 한국산 제품을 대상으로 한 표적 관세 부과 필요성이 제기되었습니다. 대중국 고율 관세 정책의 실효성을 높이려는 조치로 풀이됩니다.\n\n이번 발언으로 한미 통상 마찰 가능성이 대두되었으며, 원산지 검증 및 관세 장벽이 한층 강화될 전망입니다. 국내 제조업계와 수출 기업들은 공급망 관리와 통상 리스크 대응책 마련을 서두르고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "YTN",
+          "title": "트럼프 행정부 \"한국이 중국산 부품 세탁...표적 관세 필요\"",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5SXdTejFDX19kQmJ2Zm5jNlRMMzlJMWoxZF9haGg4WUtJSDFNeFdnQ3dfSURweDFwN3plLXJNVW85aVFLWVU3LU4zcEtuNkt2cm1UT01xVFdqV3N6bFE?oc=5"
+        },
+        {
+          "name": "YTN",
+          "title": "트럼프 행정부 \"한국이 중국산 부품 세탁...표적 관세 필요\"",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xX0JNTUtrN2pvcmx5QV81Qmk2ZmZtNzdvUVdOR091V21zZmFXTkhKZXowSWJOcXVZd25nZlBFazh1N0wxWEFLQjdBdDkwSjE5U3dTSXJyLVNiS0tPRHc?oc=5"
+        },
+        {
+          "name": "YTN",
+          "title": "트럼프 행정부 \"한국이 중국산 부품 세탁...표적 관세 필요\"",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RS09MamQ5bl9zc3M2T2pIUjY1SWdTNlVXS2xadjc4VlV4TE5CZ0RrNDVkdER6TXFOc3B5SkdjOWdMeDM2eFJNR0JpN1hhaFRzX0FlZ3FZWlJ5dmJPUmc?oc=5"
+        }
+      ],
+      "keywords": [
+        "트럼프 행정부",
+        "표적 관세",
+        "중국산 부품",
+        "우회 수출",
+        "원산지 세탁"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261212-007/600/400"
+    },
+    {
+      "id": "news-20261212-008",
+      "headline": "전북대, '서울대 10개 만들기' 추가 선정 요구하며 범도민 서명운동 돌입",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "전북대학교가 '서울대 10개 만들기 사업' 탈락 이후 사업 추가 선정을 이끌어내기 위해 범도민 서명운동을 전개합니다. 전북대 총동창회와 교수회, 총학생회는 오는 14일 교내에서 결의대회를 열고 본격적인 서명 작업에 착수합니다.\n\n전북대는 이번 사업이 단순한 대학 지원을 넘어 지역의 미래 성장동력 확보와 균형발전에 직결된 사안이라고 강조했습니다. 앞서 전북대는 새만금 9조 원 투자와 연계한 AI 데이터센터, 그린수소, 로봇 등 미래산업 인재 양성안을 마련하고 139개 기관과 협약을 맺으며 사업 준비를 이어왔습니다.\n\n사업 미선정 여파로 대학 자체의 혁신과 실행력을 강화하는 한편, 지역 정치권과 도민의 공동 대응을 촉구하고 나섰습니다. 아울러 정치권의 책임 있는 역할을 요구하며 지역사회의 적극적인 동참을 호소하고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "전북대, '서울대 10개 만들기' 추가 선정 촉구 서명운동 나선다",
+          "url": "https://www.yna.co.kr/view/AKR20261212036100055"
+        }
+      ],
+      "keywords": [
+        "전북대학교",
+        "서울대 10개 만들기",
+        "범도민 서명운동",
+        "지역 균형발전",
+        "미래산업 인재양성"
+      ],
+      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212036100055_01_i_P2.jpg"
+    },
+    {
+      "id": "news-20261212-009",
+      "headline": "BNK금융그룹, 자회사 5곳 차기 대표이사 최종 후보 발표…외부 전문가 전면 배치",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "BNK금융지주 자회사 CEO 후보추천위원회가 BNK투자증권과 BNK자산운용, BNK벤처투자, BNK저축은행, BNK신용정보 등 5개 자회사의 차기 대표이사 최종 후보를 선임했습니다. 이번 인사에서는 외부 전문가를 적극 영입해 경영 혁신과 전문성을 높이는 데 주력했습니다.\n\nBNK투자증권 대표이사 후보에는 김기형 한양증권 IB 총괄 사장이, BNK자산운용에는 김홍곤 전 KB자산운용 전무가 각각 추천됐습니다. BNK벤처투자는 IBK벤처투자 초대 대표를 지낸 조효승 후보를 발탁했으며, BNK저축은행은 부산은행과 해양 IB 그룹을 거친 노해동 여신 전문가를 신임 대표 후보로 선정했습니다. 신태수 현 BNK신용정보 대표는 안정적인 조직 운영을 위해 연임을 결정했습니다.\n\n최종 후보자들은 이달 하순 각 자회사의 이사회와 주주총회를 거쳐 대표이사로 공식 선임될 예정입니다. 후보 검증 대상이 많은 BNK경남은행은 오는 18일 최종 후보자를 확정합니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "BNK금융그룹, 자회사 5곳 대표이사 최종 후보 선정",
+          "url": "https://www.yna.co.kr/view/AKR20261212030700051"
+        }
+      ],
+      "keywords": [
+        "BNK금융지주",
+        "대표이사 후보",
+        "자회사 CEO",
+        "경영 인재 영입",
+        "임원 인사"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/cms/2026/07/14/55/PCM20260714000155051_P2.jpg"
+    },
+    {
+      "id": "news-20261212-010",
+      "headline": "미 연준 월러 이사 \"트럼프의 금리 인하 요구 이메일 읽고 바로 삭제\"",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "미국 연방준비제도의 크리스토퍼 월러 이사가 기준금리 인하를 요구하는 도널드 트럼프 대통령의 이메일을 받은 뒤 곧바로 무시하고 삭제했다고 밝혔다.\n\n월러 이사는 해당 메시지가 백악관이 기존에 밝혔던 주장과 같은 내용이었기에 연준 위원들의 금리 결정에 어떠한 실질적인 영향도 주지 않았다고 설명했다.\n\n연준은 12월 연방공개시장위원회 정례회의에서 만장일치로 기준금리를 0.25%포인트 인상해 4.00∼4.25%로 올렸다.\n\n당초 0.5%포인트 빅스텝 인상을 고려했던 월러 이사는 연준 점도표를 통해 내년 2~3차례 추가 금리 인상 가능성이라는 명확한 매파적 신호를 보낸 점을 감안해 이번 인상안을 지지했다고 언급했다.\n\n그는 식품과 에너지를 제외한 근원 물가 상승률이 연 3% 수준으로 여전히 높다고 진단하며, 향후 인플레이션 하락세가 입증되어야 금리 인하 논의가 가능할 것이라고 덧붙였다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "'빅스텝 언급' 美연준 월러 \"트럼프 이메일 읽고 바로 삭제\"",
+          "url": "https://www.yna.co.kr/view/AKR20261212019100009"
+        },
+        {
+          "name": "연합뉴스TV",
+          "title": "’빅스텝 거론’ 美연준 월러 “트럼프 이메일 읽고 바로 지워“",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByT3g2a0I1TURqc3Y3ZHpTakx1aF9vckFrZ0k1b2tVaEdqdWJTbWFLekMxVkZoY0RIcHhhcXIyM01fSWQwVEJjUjNDenBTOFFiNmRmY1I3X19FMmNsRWs4MmwwMDFjLVU?oc=5"
+        }
+      ],
+      "keywords": [
+        "크리스토퍼 월러",
+        "미국 연방준비제도",
+        "기준금리 인상",
+        "도널드 트럼프",
+        "점도표"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/reuters/2026/11/18/PRU20261118009601009_P2.jpg"
+    },
+    {
+      "id": "news-20261212-011",
+      "headline": "러시아의 우크라이나 자포리자 버스 공격으로 59명 사상…키이우에서도 폭발 사고 발생",
+      "category": "글로벌",
+      "categories": [
+        "경제",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "러시아가 우크라이나 남동부 자포리자시의 노선버스 2대를 연이어 공격해 60명에 달하는 사상자가 발생했습니다. 현지 시각으로 잇따른 피격으로 인해 민간인 피해가 대규모로 늘어난 상황입니다.\n\n수도 키이우에서도 차량이 폭발하면서 4명이 사망하는 등 우크라이나 주요 지역에서 인명 피해가 계속되고 있습니다. 전선과 민간 거점을 가리지 않는 공격이 이어지며 현지 긴장이 크게 높아지고 있습니다.\n\n이러한 가운데 도널드 트럼프 전 미국 대통령의 중재로 최대 9일간의 교전 중단을 논의하고 있다는 소식도 함께 전해졌습니다. 휴전 방안을 둘러싼 물밑 논의가 진행되는 와중에도 현장의 치열한 교전은 이어지고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "매일경제",
+          "title": "러, 우크라 버스 피격에 59명 사상…키이우선 차량 폭발로 4명 사망",
+          "url": "https://www.mk.co.kr/news/world/12232652"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "'우크라 영웅' 훈장 받은 장성, 키이우 한복판 차량 폭발로 사망",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1WEJsWUtyRjhHX2QwV0JSRXFQbEZMOUZpaDRTRWV4dFFhdWVDR0lOZlJvYzlNUG56eGdsR1dlcTJIZ0htajE0Y2EwYUt4NW1ZOVUzWENFeVlBV3JGMnp2OERuMVhMUjBKNFRmOEl2M3RkNTZUZmfSAXZBVV95cUxNc0thR3ZMU2JwdG5TQ0RTcXdsNXU1VEZyQ2w2RU1EdGo4cmZxOXVNQl9VYUUtZzJwX1ZKN2NIcGVjVGVRSk0wSnVCcFYtekdjNHdfVERKNTJZRS03QWlLOEg3MjRPRGNabFBFUEY2T0ZUdzJRUExR?oc=5"
+        }
+      ],
+      "keywords": [
+        "러시아",
+        "우크라이나",
+        "자포리자",
+        "버스 피격",
+        "교전 중단"
+      ],
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/12/news-p.v1.20261212.5a83b3383b80433d80a3d22641ac846e_R.jpeg"
+    },
+    {
+      "id": "news-20261212-012",
+      "headline": "트럼프, 소유 골프장서 G20 개최 추진…여당 내에서도 사익 추구 비판 거세",
+      "category": "글로벌",
+      "categories": [
+        "경제",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "도널드 트럼프 미국 대통령이 자신이 소유한 골프 리조트에서 주요 20개국(G20) 정상회의를 개최하겠다고 밝히면서 사익 추구 논란이 재점화되었습니다. 대통령 직위를 이용해 개인 사업체에 국가적 행사의 수익과 홍보 효과를 몰아주려 한다는 비판이 잇따르고 있습니다.\n\n야당인 민주당뿐만 아니라 여당인 공화당 내부에서도 부정적인 기류가 강하게 형성되는 모양새입니다. 공직 수행 과정에서 개인적 금전 이익을 도모하는 것은 부적절하다는 지적이 이어지고 있습니다.\n\n이에 대해 백악관은 이번 행사를 통해 어떠한 금전적 이익도 얻지 않는다고 해명했으나, 전 세계 정상이 모이는 대형 행사인 만큼 직간접적인 홍보 효과와 특혜 논란은 쉽게 가라앉지 않고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "매일경제",
+          "title": "“행사 수익 모두 그의 주머니로”…본인 골프장서 G20 연다는 트럼프, 공화당도 비판",
+          "url": "https://www.mk.co.kr/news/society/12232630"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "빌게이츠 \"엔디비아에 '이래라저래라 안 돼\"‥트럼프 비판",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KMmFFLXJ2SnZvTFk2Rk5MQzJFTG9BSEVnR3NXZDBrbjhyckJGTXlnM1JpUmtOZkdUTS1QY0hJN2Utb3ViNlJaQk9oaFRPMDUtYVhiVmMtVkFIaHJnWlBsY2Vnd0tTX1l0LXVaZ091cExWZnN6cXfSAXZBVV95cUxPMGc5SEFGUkVQQ0ZET0pic0FudWVLUXJIWG1YOWhFQVpqeWFaczNreHk0UzhOWHFybHNoWjM1dDduSUdfUWNUVmlVSHplRGdRZDRKZXF0SmtWSzZiMk1JWThMODFvNlJSTW5QbXNXdUZpVlU1NTB3?oc=5"
+        }
+      ],
+      "keywords": [
+        "트럼프",
+        "G20 정상회의",
+        "사익 추구 논란",
+        "골프 리조트",
+        "백악관"
+      ],
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/12/news-p.v1.20261212.90ab6d3036044251b9e7b078f8b84247_R.png"
+    },
+    {
+      "id": "news-20261212-013",
+      "headline": "김정은 북한 국무위원장, 올해 첫 지방공장 준공식 참석…지역경제 자립 강조",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "김정은 북한 국무위원장이 올해 들어 처음으로 열린 지방공장 준공식 현장을 찾았습니다. 현장에서 김 위원장은 지방공장 가동이 지역경제를 스스로 발전시키는 강한 동력이 될 것이라고 표명했습니다.\n\n이번 행사는 지방 산업을 육성해 지역 경제를 활성화하려는 북한의 지속적인 정책 흐름을 반영합니다. 북한은 수도 중심의 생산 구조에서 벗어나 각 지방의 기초 생산 기반을 다지는 정책을 시행하고 있습니다.\n\n지방공장 건설을 통해 기초 생필품의 자급자족 비율을 높이고 지역 주민들의 민심을 다독이하려는 취지로 풀이됩니다. 북한은 앞으로도 각 지방 특성에 맞춘 공장 건설과 생산 정상화 조치를 계속 이어갈 예정입니다."
+      },
+      "publishers": [
+        {
+          "name": "KBS 뉴스",
+          "title": "김정은, 올해 첫 지방공장 준공식…“지역경제 자립발전 추동”",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzSjZOLXItVUhsbWh6V1dhY1BwOVFUTGE5TjRUcERIWXdlYkJla2tTcnA4VEJ1UWFFYVZSM01OUzMxM0Q4Z3ppcDJJRHNXSENJbDJCYTFCeVFHRkE?oc=5"
+        },
+        {
+          "name": "YTN",
+          "title": "김정은 올해 첫 지방공장 준공식 참석...자립발전 강조",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSWkRMWFNPYURxSWxpRk1hTF9ZbjNvZnlxR0lNb29fRUVBQzlCb3owNUFEeHctSllBOUlpUV9nQ3ZUcU52a0hlcm11a1RDS1J6N1VrbGNBcExuQzFpUUE?oc=5"
+        }
+      ],
+      "keywords": [
+        "김정은",
+        "지방공장",
+        "지역경제",
+        "자립발전",
+        "북한"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261212-013/600/400"
+    },
+    {
+      "id": "news-20261212-014",
+      "headline": "미국 주식 23시간 거래 도입 첫 주, 야간 거래 대금 53조 원 돌파… 거래량 1위는 '속슬'",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "미국 증시의 하루 거래 시간이 23시간으로 대폭 늘어난 첫 일주일 동안 야간 시장에서만 53조 원에 달하는 거래가 이뤄졌습니다.\n\n국내외 투자자들의 시차 부담이 대폭 줄어들면서 야간 거래 시장으로 유동성이 빠르게 유입된 것으로 나타났습니다.\n\n이번 거래 기간 중 가장 많은 투자금이 몰리며 거래량 1위를 기록한 종목은 미국 반도체 지수를 3배로 추종하는 레버리지 ETF '속슬(SOXL)'이 차지했습니다."
+      },
+      "publishers": [
+        {
+          "name": "MBC 뉴스",
+          "title": "美 '23시간 거래' 첫 주, 야간에만 53조 원‥'속슬' 1위",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JTmcxb0RVMUJycl94ckJxbGExVXhVdXZGSmFFN1lwWXFaazdCNVplWmpwUnlrOHBEYmtZS21vNzZNUy1xM04yTnlCeFBLckEwelJTS1A1b0tKamxsM3p0b2lXWnA5blREaG44WHRMbkUwTUh6ZHfSAXZBVV95cUxQNU1BbmdHaWt1THBUdHlodDc4TGJMbldNV0ZSWGNoREk5T19CMkQ0eExnQ0lqUXRPR2NzdWJ1d0h3a2ExaGJLUl9fQTJFd2dmVHdvZ3hnYkhwUU45VlhCYUNobDBoWS1lTE5iUEtVTDNmX1VRUzZB?oc=5"
+        }
+      ],
+      "keywords": [
+        "미국 주식",
+        "23시간 거래",
+        "야간 거래",
+        "속슬",
+        "SOXL"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261212-014/600/400"
+    },
+    {
+      "id": "news-20261212-015",
+      "headline": "사우디와 후티 반군 충돌 격화로 빈살만 왕세자 G20 정상회의 참석 취소",
+      "category": "글로벌",
+      "categories": [
+        "경제",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "사우디아라비아와 예멘 후티 반군 간의 군사적 충돌이 격화되면서 무함마드 빈살만 사우디 왕세자가 주요 20개국(G20) 정상회의 참석을 전격 취소했습니다.\n\n중동 지역의 안보 불안이 고조됨에 따라 현지 안보 상황을 직접 관리하고 국정 운영에 집중하기 위한 조치로 풀이됩니다.\n\n이번 결정으로 G20 정상회의 현장에서 추진되던 사우디와의 주요 정상급 외교 일정에 차질이 생겼으며, 중동 정세와 국제 에너지 시장의 불확실성도 한층 커졌습니다."
+      },
+      "publishers": [
+        {
+          "name": "MBC 뉴스",
+          "title": "사우디·후티 충돌 격화‥빈살만, G20 참석 취소",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hbGUyYUFrdE9IdDRqTDFldEZlZVNEbVhNSzNqVGpPSzM5SFJRdUJhaTdJbXBTTlRNVWxZVmp4QklDdDRmSjg5bEFQNkZDeXJvVk1TWGtMS1FfOHNLRGNpMlFnSGZPVzVabUZJRVBTUDV3X1pyMjk5WnNVSdIBe0FVX3lxTE5yX2l2eUx1bnN5X1ZHQy1KTW9STjVkaURsUHp4c19aRG5JZDRRQV9vT2UwNWg2UTRkeEt5TDZpV19paG82ZGZndEhDSHdRZC1Sb2dNTmc2eGlYSDB2dlllMWZQSVRaQ2p3MnVlR0NRNk5POXpWNVJLS2JXQQ?oc=5"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "사우디·후티 충돌 격화‥빈살만, G20 참석 취소",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kRmlOWmUzYWplYkFhRUNMTmtmcnNURFFBOGdtQzVfZmVYUHc0M3pWQmFTOHdkbmlpMld3X0k5Z0pwNEV0YmxxWmN5Yk9KWHE2aTRjVmdIZzZhYmlvWUZzSE1ELWVPbVFQYlFnZ3Q4SkE2RW9CMkHSAXZBVV95cUxQaEt6QVZFdFA5QjRjWk8wSFBFYzl1cVQ4UFBzMkRneHZEalBhVTFpZE9WalNfcnhWaDZLOGpkQ2wtNjlmNnNraDlOc3pqazA2M1g2aEMzeWxqNk1aSEZOaW82cmJ6M3M3ek1kWVpielQzWVlJcTd3?oc=5"
+        }
+      ],
+      "keywords": [
+        "빈살만",
+        "사우디아라비아",
+        "후티 반군",
+        "G20",
+        "중동 정세"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261212-015/600/400"
+    },
+    {
+      "id": "news-20261212-016",
+      "headline": "미국 연방정부 셧다운 위기 모면…상원, 임시예산안 막판 통과",
+      "category": "글로벌",
+      "categories": [
+        "글로벌",
+        "경제"
+      ],
+      "summary": {
+        "overview": "미국 연방의회가 내년도 예산안 처리 시한을 불과 몇 시간 앞두고 임시예산안(CR)을 막판 가결하며 연방정부 셧다운(일시적 업무정지) 위기를 벗어났습니다. 미 상원은 본회의 표결에서 찬성 82표, 반대 14표로 법안을 통과시켰으며, 서명을 앞둔 도널드 트럼프 대통령도 서명 의사를 밝혔습니다. 이번 임시예산안은 대다수 연방기관 예산을 내년 3월 19일까지 현 수준으로 유지하고, 군사시설 및 재향군인 지원 등 일부 예산은 2027회계연도까지 보장하는 내용을 담았습니다.\n\n표결 과정에서는 서머타임 상시화 법안 처리 보장을 요구한 공화당 내부 반대로 일시적 지연이 발생했으나, 트럼프 대통령이 셧다운 방지에 우선 집중할 것을 촉구하면서 처리 절차가 진행됐습니다. 당초 공화당 지도부는 국방수권법이 포함된 패키지 예산안을 추진했으나 이란전 자금 제한을 둘러싼 민주당과의 이견을 좁히지 못해 임시예산안 처리로 방향을 틀었습니다. 가까스로 위기는 넘겼으나 내년 3월 시한을 앞두고 정부 지출을 둘러싼 여야 대립이 다시 격화할 가능성이 큽니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "美 정부 셧다운 위기 모면…임시 예산안 막판 통과(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261212028351009"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "美셧다운 막을 임시 예산안 상원 통과‥트럼프 서명만 남아",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZX3V4S1Z4a1VTenktM3RGa3BOUFJXektxblZPUFlwVUZxc3ktWGlGNlJENWJKbEx5d2Vnc1lzQU8xZmQ1ZlRxQ1psaG8zYUN0ck9ZbTlSWkY1dnlqTGhUZ0wwaHRtRFg0MjIzMmpyd0t6bXotQUHSAXZBVV95cUxOQXpYbzY4VUdqM2xUclo0dUZvOVR2OFAtdEFlcnJFZXpHaXl5NV9rSndmbVhYeTZ3N2hHZDUzckVJVERBaGpDLUpvTFZ0WEJiUjNiRnlxbEYyQW5oaEptX3JONWZSU2FpcV8wVDVIRmRyMEhaNmlR?oc=5"
+        }
+      ],
+      "keywords": [
+        "미국 셧다운",
+        "임시예산안",
+        "미 상원",
+        "트럼프 대통령",
+        "연방정부 예산"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/ap/2026/12/12/PAP20261212070501009_P2.jpg"
+    },
+    {
+      "id": "news-20261212-017",
+      "headline": "중국 연구진 \"세계 희토류 매장량 90% 차지\" 주장…미국 추정치 크게 상회",
+      "category": "글로벌",
+      "categories": [
+        "글로벌",
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "중국 지질과학원 등 연구진이 중국의 희토류 매장량이 전 세계의 90%를 차지한다는 연구 결과를 국제학술지에 게재했습니다. 이는 중국의 희토류 매장량을 전 세계의 52% 수준으로 보았던 미국 지질조사국(USGS)의 추정치를 대폭 상회하는 수치입니다. 다만 연구진은 90%라는 수치를 산출한 구체적인 근거를 논문에 명시하지는 않았습니다.\n\n학계와 산업 전문가들은 단순한 매장량 자체보다 분리·정제 기술과 가공 공급망 통제력에 주목해야 한다고 지적합니다. 현재 중국은 전 세계 희토류 가공·분리의 90%, 희토류 기반 자석 생산의 94%를 차지하며 채굴 이후의 후속 공정 시장을 압도하고 있습니다.\n\n미국은 이러한 중국의 시장 지배력에 맞서 자국 희토류 생산업체에 대한 10년 장기 최저가격 보장제를 실시하고 해외 광물 자원 개발을 추진하는 등 독자적인 공급망을 구축하고 있습니다. 양국 간 공급망 디커플링이 본격화함에 따라 향후 희토류 주도권 다툼은 정제 기술 우위 확보와 고부가가치 소재 생산 역량에 따라 결정될 전망입니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "中연구진 \"中희토류 매장량 전 세계 90%\"…美추정치 웃돌아",
+          "url": "https://www.yna.co.kr/view/AKR20261212030600083"
+        },
+        {
+          "name": "YTN",
+          "title": "중국 연구진 \"중국 희토류 매장량 전 세계 90%\"...미 추정치 웃돌아",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DTFp2S01uX1o5T2huNGtrQXEyU1lHRWtPWVoxaGlmT3l2VllZN2lvNmt5ZE95bFJfUV9xYUZmcUk0SEZzWXhub3B2Q1VBZ09ETEFLMjA1QjhVNnNFbUE?oc=5"
+        }
+      ],
+      "keywords": [
+        "희토류",
+        "매장량",
+        "공급망 디커플링",
+        "희토류 가공",
+        "미중 갈등"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/ap/2025/11/05/PAP20251105004101009_P2.jpg"
+    },
+    {
+      "id": "news-20261212-018",
+      "headline": "서울 아파트값 하락 전환은 일시적 조정… “상승 사이클 진행 중”",
+      "category": "경제",
+      "categories": [
+        "글로벌",
+        "비즈니스",
+        "경제"
+      ],
+      "summary": {
+        "overview": "최근 서울 아파트 가격이 95주 만에 하락세로 돌아섰지만, 이를 본격적인 대세 하락으로 보기는 어렵다는 분석이 나왔습니다. 부동산 전문가들은 이번 하락을 계절적 요인에 따른 일시적 조정으로 진단하고 있습니다.\n\n일반적인 대세 하락기에는 대출 비중이 높은 외곽 지역부터 가격이 떨어지지만, 현재는 강남 3구와 마용성 등 핵심 입지의 가격이 내리며 전체 평균을 끌어내리는 양상을 보입니다. 반면 중저가 아파트가 밀집한 노원·도봉·강북구와 금천·관악·구로구 등 외곽 지역은 여전히 오름세를 유지하고 있으며 일부 지역에서는 신고가 거래도 이어지고 있습니다.\n\n이번 지표 하락은 강남권의 큰 폭 하락이 착시를 일으킨 것으로, 통계적으로도 하락 지역보다 상승 지역이 훨씬 많은 상태입니다. 이에 따라 시장에서는 아파트값 상승 사이클이 아직 마무리에 도달하지 않았다는 시각이 힘을 얻고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "KBS 뉴스",
+          "title": "주유소 기름값 30주 연속 하락…서울 휘발윳값 1,896.2원",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rOWdaR3NWeXVLdS1XMU1wUjh3dUZSQ3dKUURCTmVLaWlDNFk3MTdNM3Z4dl96enR5RUowVWd1blliYWZISEpTdzRmUkhOaVhFcm11N2RBQ1JfUlE?oc=5"
+        },
+        {
+          "name": "동아일보",
+          "title": "“서울 아파트값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도달”",
+          "url": "https://www.donga.com/news/Economy/article/all/20261212/135187887/1"
+        }
+      ],
+      "keywords": [
+        "서울 아파트값",
+        "부동산 시장",
+        "아파트 가격 조정",
+        "강남 3구",
+        "부동산 전망"
+      ],
+      "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/12/135187885.1.jpg"
+    },
+    {
+      "id": "news-20261212-019",
+      "headline": "그룹 투모로우바이투게더, 유니세프 80주년 유엔 연설서 아동·청소년 마음 건강 지원 촉구",
+      "category": "글로벌",
+      "categories": [
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "그룹 투모로우바이투게더(TXT)가 유니세프 창립 80주년을 기념해 유엔 총회 연단에 올랐습니다.\n\n멤버들은 연설을 통해 전 세계 아동과 청소년들이 겪는 정서적 고충을 짚어내고 마음 건강 문제에 대한 국제사회의 적극적인 관심과 지원을 요청했습니다.\n\n이들은 미래 세대가 심리적 불안감을 극복하고 건강하게 성장하려면 사회 전반의 온기 어린 연대와 실효성 있는 지원 체계가 필수적이라고 설명했습니다.\n\n글로벌 아티스트로서의 영향력을 바탕으로 청소년들의 마음 건강 증진을 위해 목소리를 낸 이번 연설은 국제사회에 깊은 울림을 전했습니다."
+      },
+      "publishers": [
+        {
+          "name": "KBS 뉴스",
+          "title": "그룹 ‘TXT’, 유니세프 80주년 유엔 연설…“아동·청소년 마음 건강 지원 촉구”",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wNkMwZjNzYzJLQ1VWUkplaVUyb09QY0ZFLVpjV1Bxdm5xbEVQLWw2dTdaZXZpZl9ZT0xESjJVcjltVFRzMEJ5TFczb1dLQVVhN1UzX2V3ZXBRYk0?oc=5"
+        },
+        {
+          "name": "YTN",
+          "title": "K팝 그룹 '투모로우 바이 투게더', 유엔 연설...\"세상 바꾸는 아이들에 이제 어른들이 답해야\"",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPSzlQNk52Z0F4TFpsb2ZLRXQ0akVmLVZYbjR6Mm14c1lqcWR3LUJuMU5TYmpwalUyS3VMVktXSkF5amZRdnZ4UFZobFd0WG5SeXJNS2tncnY3bkdBRmc?oc=5"
+        }
+      ],
+      "keywords": [
+        "투모로우바이투게더",
+        "유니세프",
+        "유엔 연설",
+        "마음 건강",
+        "아동 청소년 지원"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261212-019/600/400"
+    },
+    {
+      "id": "news-20261212-020",
+      "headline": "디지털자산기본법 제도화 앞두고 핀테크·은행·증권사 가상자산 시장 진출 채비",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스",
+        "IT/과학"
+      ],
+      "summary": {
+        "overview": "디지털자산기본법 제도화를 앞두고 가상자산 시장 진출을 목표로 한 핀테크 기업과 전통 금융회사들의 움직임이 구체화하고 있습니다.\n\n최근 금융정보분석원(FIU)에 가상자산사업자(VASP) 신규 신고서를 제출한 오픈에셋과 KG파이낸셜은 금융감독원 심사를 받으며 각각 스테이블코인 기반 플랫폼과 결제·정산 서비스 출시를 준비하고 있습니다.\n\n다른 예비 핀테크 업체들도 스테이블코인 결제와 가상자산 보관·관리업 진출을 염두에 두고 정보보호관리체계(ISMS) 예비인증 절차를 밟으며 물밑 준비에 나섰습니다.\n\n시중은행과 증권사 역시 제도화 이후 빠르게 시장에 진입하기 위해 스테이블코인 결제·송금 및 가상자산 보관·중개 업무 범위를 검토하고 전산망 연동 등 내부 인프라 구축 작업을 진행 중입니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "[코인프리즘] 가상자산 시장에 눈 돌리는 핀테크·은행·증권사",
+          "url": "https://www.yna.co.kr/view/AKR20261211175700002"
+        }
+      ],
+      "keywords": [
+        "디지털자산기본법",
+        "가상자산사업자",
+        "스테이블코인",
+        "핀테크",
+        "가상자산"
+      ],
+      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211175700002_01_i_P2.jpg"
+    }
+  ]
+}
