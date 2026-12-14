@@ -1,0 +1,638 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T13:32:07.476123+09:00",
+  "total_count": 20,
+  "news_items": [
+    {
+      "id": "news-20261214-001",
+      "headline": "중국, 독 정상회담 직후 ASML 협력사 수출통제 해제…반도체 공급망 숨통",
+      "category": "글로벌",
+      "categories": [
+        "경제",
+        "글로벌",
+        "IT/과학"
+      ],
+      "summary": {
+        "overview": "중국 상무부가 독일과의 정상회담 직후 세계적 반도체 장비기업 ASML의 협력사인 독일 '신들하우저 머티리얼즈'를 수출통제 대상에서 즉시 제외했습니다. 앞서 유럽연합(EU)이 대러시아 제재 명단에 중국 기업들을 올리자, 중국은 맞대응 조치로 신들하우저를 포함한 유럽 기업 14곳의 이중용도 물품 수출을 통제한 바 있습니다.\n\n신들하우저는 반도체 정밀 제조와 첨단 코팅을 전담하는 기업으로 중국산 희토류와 핵심 광물에 크게 의존해 왔습니다. 중국의 제재가 계속 유지될 경우 수개월 안에 폐업할 수 있다는 우려가 나오면서 global 반도체 공급망의 불확실성이 커진 상황이었습니다.\n\n시진핑 중국 국가주석은 프리드리히 메르츠 독일 총리와의 정상회담에서 경제·무역 마찰을 대화로 해결하자는 메시지를 던졌고, 이후 신들하우저 측의 제재 해제 신청을 받아들여 전격 조치를 단행했습니다. 다만 방산기업 라인메탈 등 다른 독일 제재 대상 기업에 대해서는 기존 통제를 계속 유지하고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "KBS 뉴스",
+          "title": "중국 시진핑-독일 메르츠 회담…“중국·EU 무역 대화로 해결”",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IX05zRGdqWlJCNVFDMWJxQmVvU0FLRDRCdjlHemxxZ0xOSzdobDI5by1hR3ZkRlBWSVE0TlJFR0FUS1c3UkY2SWZTd2lZVEMwM0VHUFdXaVZ1R0U?oc=5"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "중국 시진핑, EU에 \"경쟁보다 협력‥무역 마찰 대화로 해결해야\"",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15VzY1R2poYzQxN1dvNEw4YmdSbmhSazNmbXl6SjQ1Ul9IbU1UQzBqU2paT1ZLMkhLcm81aUJMVmRpZnZVMnZVU3c1dl94WE52eUtuSm85ZHczZUZ4WGJWeUotMFhYZEt0WmZKU0tmNHdlYkZydnfSAXZBVV95cUxNRUtKSTU5d3o1NDhRRVpKRE9mdDdvSy1hMDhWT21NYXE0endxR1dtcG55VGp3S0VraGJTc01qX1Q0cVBzYS1PODBTeTRGcnM4Y05qbllGek91MVhXcE90M1pmQU9qaHg0VVdGV2pISlRjOGgzdXZB?oc=5"
+        },
+        {
+          "name": "YTN",
+          "title": "시진핑 \"중국은 유럽 직면한 문제의 원인 아닌 동반자\"",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SSHhCdU5CbkZOazZWeVBwLWpiUHFYRHBYRml4MVJiWmk3VTdUeXgzTlNUVmFnQjQ5UnZkRXZBbjZGYVVTMk9QZFhXNHhvV0p4WV9wQlFjREJRMlpURkE?oc=5"
+        },
+        {
+          "name": "연합뉴스",
+          "title": "中, 정상회담 직후 'ASML 협력' 독일기업 수출통제 대상서 제외",
+          "url": "https://www.yna.co.kr/view/AKR20261214086500089"
+        },
+        {
+          "name": "경향신문",
+          "title": "G20서 시진핑·카니·셰인바움 만나는 룰라…트럼프와는 회담 일정 없어",
+          "url": "https://www.khan.co.kr/article/202612141250001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world"
+        },
+        {
+          "name": "경향신문",
+          "title": "시진핑·메르츠 미국에서 회담…무역·우크라이나전 논의할듯",
+          "url": "https://www.khan.co.kr/article/202612140954001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world"
+        },
+        {
+          "name": "KBS 뉴스",
+          "title": "중국 간쑤성 5.8 지진에 최소 39명 숨져…시진핑, 전력구조 지시",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BdWxFaU9DX2duMElPWExQQVpIZUdKYkFLMGcteHJpWVZ6am1vNmxILUVhQ1hSZXptWnFqSWNRcGVncUFkeWRVc1JOWFViYklQUmFVeThPSzlPZkE1bjlxRE5yUFFTQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        "중국",
+        "ASML",
+        "독일",
+        "수출통제",
+        "반도체 공급망"
+      ],
+      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214086500089_01_i_P2.jpg"
+    },
+    {
+      "id": "news-20261214-002",
+      "headline": "11월 서울 아파트 매매시장, 6억~9억 원대 거래 비중 25.7% 차지",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "IT/과학",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "지난달 서울 아파트 매매시장에서 6억 원 이상 9억 원 이하 구간의 거래가 전체의 4분의 1 수준인 25.7%를 기록했습니다. 부동산 플랫폼 직방이 국토교통부 아파트 매매 실거래가 데이터를 분석한 결과, 실수요자들을 중심으로 해당 가격대의 매수세가 뚜렷하게 나타났습니다.\n\n최근 대출 규제 강화와 금리 부담이 지속되면서 자금 조달이 비교적 용이한 중저가 아파트 단지로 거래가 쏠리는 현상이 심화되었습니다. 상대적으로 가격 접근성이 높은 중저가 구간이 전체 거래량을 뒷받침하고 있습니다.\n\n반면 고가 아파트 거래는 선별적으로 이루어지면서 전체적인 거래 비중이 다소 줄어드는 양상을 보였습니다. 당분간 시장에서는 실수요 중심의 중저가 아파트 거래가 주된 흐름을 형성할 것으로 보입니다."
+      },
+      "publishers": [
+        {
+          "name": "매일경제",
+          "title": "11월 서울 아파트, 6억~9억 원 거래 비중 25.7%",
+          "url": "https://www.mk.co.kr/news/realestate/12233531"
+        },
+        {
+          "name": "매일경제",
+          "title": "11월 서울 아파트 거래 4건 중 1건은 ‘6억~9억원’…1년 새 20.8% 급등",
+          "url": "https://www.mk.co.kr/news/realestate/12233374"
+        }
+      ],
+      "keywords": [
+        "서울 아파트",
+        "부동산 실거래가",
+        "직방",
+        "중저가 아파트",
+        "매매 시장"
+      ],
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/14/news-p.v1.20261214.dbee3782d8c84e26be60535b457c27a7_R.png"
+    },
+    {
+      "id": "news-20261214-003",
+      "headline": "김민석 \"'국민배당' 등 명칭 상관없어…국민 소득 증대 위한 특단 대책 필요\"",
+      "category": "경제",
+      "categories": [
+        "경제"
+      ],
+      "summary": {
+        "overview": "더불어민주당 김민석 의원이 국민 소득을 올리기 위한 정부와 정치권의 전향적인 대책 마련을 촉구했습니다. 김 의원은 '국민배당'을 비롯해 정책의 명칭이 무엇이든 본질은 가계 소득 증대에 있다며 정책의 이름보다 실질적인 소득 개선 효과가 더 중요하다고 강조했습니다.\n\n고물가와 경기 침체로 서민 경제의 어려움이 지속되는 상황에서 국민이 직접 체감할 수 있는 소득 지원 방안을 적극 모색해야 한다는 취지입니다. 정치적 프레임이나 명칭 논쟁에서 벗어나 실질적인 민생 안정을 목표로 삼아야 한다고 보았습니다.\n\n김 의원은 앞으로 국회 차원에서 국민 소득을 늘릴 수 있는 구체적인 정책 과제를 발굴하고 관련 입법과 예산 논의를 본격 추진해 나갈 계획입니다."
+      },
+      "publishers": [
+        {
+          "name": "KBS 뉴스",
+          "title": "김민석 “‘국민배당’ 등 명칭 상관 없어…소득 증대 위한 특단의 대책 필요”",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ySFBsbzQ0d21BaV9jeTVRRlVwR0RwdUhwWGtEckxDdU5KQl85UjI0cHBSbkdqQnptR2VJdEkyVWp0em1ZdjNyQ2F3TTl0Q1p4VF83ODk1TXpzNlk?oc=5"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "김민석, '국민 배당' 재차 언급..\"소득증대 특단 대책 필요\"",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FWHJvSkN1S3VUenNtMmM5STRITGVDZU9JZlI4ODR5MFVSeG82Z3Vhd1F0WEVtQWEycG15bndWVUp3cllsbXdqYlA4aG1rY1cxd1BYVUk2Rkllb04zVFpwcDJxTjFWNG5heDcwbGdDVkFOOWdfYnVrN2Zn0gF6QVVfeXFMTlpVTW83RDhMZkpjQVhZaVRYdXZEcHVyTnZRbjFTS1M1RTFiYXByNnE0eWpEMWRRSl9XeDNvNnl6cVQ2RGNjRkxhcE1TYW9FM2xtMV9RRlhfMmtzaGNFSGJSRVNYRENhYmVoMzl2c1ZQa2dwTnBHZGhnMmc?oc=5"
+        },
+        {
+          "name": "YTN",
+          "title": "김민석 \"초과 세수 활용 경제 선순환 대책 필요\"...'국민 배당' 다시 언급",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40U2hBQU1nal9EOG1paXoxOWRPdnBnTEFaeVhrR01zS1BqUWJnV0h0MEZSTnFGMEVVQlFQMFBXYWxPbEtxZmxPY0tVYkFHLXVzREhjUk5OSDJocGJINVE?oc=5"
+        }
+      ],
+      "keywords": [
+        "김민석",
+        "국민배당",
+        "소득증대",
+        "서민경제",
+        "민생대책"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261214-003/600/400"
+    },
+    {
+      "id": "news-20261214-004",
+      "headline": "지식재산처, AI 활용 '위조상품 확인 서비스' 시범 운영…온라인 가품 피해 구제 나선다",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스",
+        "IT/과학"
+      ],
+      "summary": {
+        "overview": "지식재산처가 온라인 위조상품 유통으로 인한 소비자 피해를 막기 위해 인공지능(AI)을 활용한 '위조상품 확인 서비스' 시범 운영에 들어갑니다. 이번 서비스는 지식재산처와 한국지식재산보호원, 한국소비자원이 협력해 소비자, 상표권자, 온라인 플랫폼을 직접 연결합니다.\n\n시범 운영에는 아모레퍼시픽, LG생활건강, CJ올리브영 등 17개 기업의 73개 브랜드가 참가를 확정했으며, 우선 35개 브랜드의 위조상품 여부를 확인할 수 있습니다. 정부는 시범 운영 결과를 바탕으로 내년 3월 정식 서비스를 시작하고, 화장품과 건강기능식품은 물론 엔터테인먼트 굿즈와 전자제품 등 소비자 수요가 많은 품목으로 지원 범위를 늘릴 방침입니다.\n\n최근 3년간 접수된 가품 관련 소비자 피해 4천523건 가운데 약 88%가 온라인 거래에서 발생할 만큼 피해가 심각한 상황입니다. 지식재산처는 민관 협업을 통해 위조상품 유통 차단과 실질적인 소비자 피해 구제를 아우르는 대응 체계를 다져나갈 계획입니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "지재처, AI 활용한 위조상품 확인 서비스 시범운영",
+          "url": "https://www.yna.co.kr/view/AKR20261214087100063"
+        }
+      ],
+      "keywords": [
+        "지식재산처",
+        "위조상품 확인 서비스",
+        "AI 가품 단속",
+        "온라인 위조상품",
+        "소비자 피해구제"
+      ],
+      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214087100063_01_i_P2.jpg"
+    },
+    {
+      "id": "news-20261214-005",
+      "headline": "하숙업·보육시설 운영업, 건당 10만원 이상 현금거래 시 현금영수증 의무발급",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "내년부터 하숙업과 놀이방, 직장 보육시설 등 보육시설 운영업이 현금영수증 의무발행 업종에 새로 포함됩니다. 이에 따라 부가가치세를 포함해 건당 10만 원 이상 현금을 받으면 소비자의 요청이 없어도 현금영수증을 발급해야 합니다. 계좌이체로 대금을 수령한 경우도 발행 대상에 해당합니다. 다만 영유아보육법에 따라 설치 및 인가받은 어린이집 등은 이번 의무 발급 대상에서 제외됩니다.\n\n신규 지정 업종을 영리 목적으로 운영하는 개인사업자는 내년 3월 2일까지 현금영수증 가맹점 가입을 마쳐야 합니다. 현금영수증을 발급하지 않거나 거부하면 가산세와 과태료가 부과될 수 있습니다. 소비자가 위반 거래일로부터 5년 이내에 미발급 사실을 신고해 확인되면 미발급 금액의 20%를 포상금으로 받게 되며, 정부는 연간 포상금 한도를 기존 100만 원에서 상향 조정할 예정입니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "하숙비·놀이방 이용료도 10만원 이상이면 현금영수증 의무발급",
+          "url": "https://www.yna.co.kr/view/AKR20261214048000002"
+        }
+      ],
+      "keywords": [
+        "현금영수증",
+        "의무발행업종",
+        "국세청",
+        "하숙업",
+        "보육시설"
+      ],
+      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214048000002_01_i_P2.jpg"
+    },
+    {
+      "id": "news-20261214-006",
+      "headline": "노동자 5명 숨진 HD현대중공업, 안전·보건 위반 798건 적발… 493건 사법 처리",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "올해 4월부터 8월까지 노동자 5명이 사망한 HD현대중공업 울산 및 군산 조선소에서 800건에 달하는 안전·보건 규칙 위반 사항이 적발됐습니다. 고용노동부는 지난 8월부터 특별감독을 실시한 결과 총 798건의 위반을 확인하고, 이 중 대형 사고 위험이 큰 493건은 사법 처리 절차에 착수했으며 305건에 대해서는 총 5억 8,100만 원의 과태료를 부과했습니다.\n\n주요 적발 사례에는 추락 위험 방지 미흡, 화재 및 폭발 방치, 위험기계 관리 소홀 등이 다수 포함됐습니다. 선체 작업용 곤돌라의 프레임 미고정, 크레인 과부하 방지 장치 미설치, 기준보다 낮은 작업대 난간 등 기본적인 안전조치가 제대로 이뤄지지 않은 것으로 조사됐습니다. 이와 함께 무자격 노동자의 고압 전기 작업 투입과 유해 물질 노출 노동자에 대한 건강진단 미실시 등 관리 부실도 함께 확인됐습니다.\n\n고용노동부는 현장 노동자들의 의견을 반영해 휴게시설 확충과 외국인 노동자 안전 교육 강화 등의 개선을 권고했습니다. 김영훈 고용노동부 장관은 대표 조선 기업에서 기본적인 안전 수칙조차 지켜지지 않은 점을 지적하며, 최근 수주 증가와 조직 변동 상황에 맞춰 경영진이 현장 안전보건 관리체계를 직접 전면 재점검하라고 촉구했습니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "노동자 5명 숨진 HD현대중, 안전·보건 규칙 위반 798건 적발",
+          "url": "https://www.yna.co.kr/view/AKR20261214045000530"
+        }
+      ],
+      "keywords": [
+        "HD현대중공업",
+        "고용노동부",
+        "안전보건위반",
+        "특별감독",
+        "산업재해"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/yna/YH/2026/04/14/PYH2026041409090005700_P2.jpg"
+    },
+    {
+      "id": "news-20261214-007",
+      "headline": "국내 저비용항공사 종합만족도 3.62점…불만·피해 원인 1위는 '운항 지연'",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "한국소비자원이 최근 1년 이내 국내 저비용항공사(LCC)를 이용한 소비자 1,800명을 대상으로 조사한 결과, 종합만족도가 5점 만점 기준 평균 3.62점으로 집계되었습니다. 조사 대상인 시장점유율 상위 5개사 가운데 에어부산이 3.67점으로 가장 높은 점수를 얻었고 진에어, 제주항공, 트리니티항공, 이스타항공이 뒤를이었으나 업체 간 차이는 오차범위 내에 머물렀습니다.\n\n부문별로는 직원의 전문성과 예약 및 탑승절차에 대한 만족도가 높게 나타난 반면, 항공기 내부 시설 등 물리적 환경과 기내 식음료 부문은 상대적으로 낮은 평가를 받았습니다. 소비자들은 LCC를 선택하는 가장 큰 이유로 대형 항공사 대비 저렴한 요금을 꼽았으며, 대형 항공사보다 20~30% 저렴한 가격대를 적정 수준으로 인식하고 있었습니다.\n\n한편 서비스 이용 중 불만이나 피해를 경험했다고 응답한 비율은 11.2%로 나타났습니다. 불만 유형 중에서는 운항 지연이 64.2%로 가장 많은 비중을 차지했으며, 이는 전년 조사보다 11.5%포인트 늘어난 수치입니다. 한국소비자원은 조사 결과를 토대로 5개 항공사에 기내 쾌적성 개선과 운항 지연 발생 시 소비자 안내 강화를 권고했습니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "\"저비용항공사 종합만족도 3.62점…불만·피해 64%는 운항 지연\"",
+          "url": "https://www.yna.co.kr/view/AKR20261211134800030"
+        },
+        {
+          "name": "동아일보",
+          "title": "저비용항공사 이용객 10명 중 1명 불만·피해 경험…운항 지연 불만 늘어",
+          "url": "https://www.donga.com/news/Economy/article/all/20261214/135194578/1"
+        }
+      ],
+      "keywords": [
+        "저비용항공사",
+        "한국소비자원",
+        "소비자만족도",
+        "운항지연",
+        "에어부산"
+      ],
+      "image_url": "https://img.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211134800030_01_i_P2.jpg"
+    },
+    {
+      "id": "news-20261214-008",
+      "headline": "부산 해운대 '클럽디 오아시스', 연말연시 맞아 특별 할인 행사 개최",
+      "category": "비즈니스",
+      "categories": [
+        "경제",
+        "IT/과학",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "부산 해운대에 위치한 프리미엄 스파 및 워터파크 '클럽디 오아시스(CLUBD OASIS)'가 연말연시를 맞아 특별 할인 행사를 선보입니다. 이번 행사는 오는 24일부터 다음 달 3일까지 진행되며, 겨울철 휴양을 계획하는 방문객들에게 다채로운 혜택을 제공합니다.\n\n클럽디 오아시스는 부산 최초로 국민보양온천 지정을 받은 도심형 휴양 시설로, 해운대 해변을 조망하며 온천과 워터파크를 동시에 즐길 수 있는 공간입니다. 연말 연휴를 맞아 가족 단위 관광객과 연인들이 부담 없이 방문할 수 있도록 이용권 할인 프로모션을 마련했습니다.\n\n행사 기간 동안 방문객들은 따뜻한 보양온천 스파부터 다양한 테마의 워터파크 시설까지 합리적인 가격으로 이용할 수 있습니다. 한해를 마무리하고 새해를 맞이하는 시점에 맞춰 도심 속에서 편안한 휴식을 즐기려는 소비자들의 발길이 이어질 전망입니다."
+      },
+      "publishers": [
+        {
+          "name": "매일경제",
+          "title": "부산 핫플 ‘클럽디 오아시스’, 연말 할인 행사 진행",
+          "url": "https://www.mk.co.kr/news/realestate/12233530"
+        }
+      ],
+      "keywords": [
+        "클럽디오아시스",
+        "해운대",
+        "국민보양온천",
+        "연말할인",
+        "스파워터파크"
+      ],
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/14/news-p.v1.20261214.e1f4d24157a042fe8de25dcc057a2c13_R.jpg"
+    },
+    {
+      "id": "news-20261214-009",
+      "headline": "GS건설·한진, 아파트 현관까지 찾아가는 '로봇 택배 배송' 주거 서비스 개발",
+      "category": "비즈니스",
+      "categories": [
+        "경제",
+        "IT/과학",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "GS건설이 종합물류기업 한진과 손잡고 로봇배송 기술을 접목한 미래형 주거 서비스 개발에 착수했습니다. 양사는 내년 상반기 시범 단지를 선정해 로봇을 활용한 택배 배송 실증 사업을 추진합니다.\n\n이번 협력은 아파트 현관 앞까지 택배를 안전하게 전달하는 물류 시스템 구축을 목표로 합니다. 특히 공동주택 설계 초기 단계부터 로봇의 이동 동선과 전용 인프라를 정밀하게 반영해 입주민의 편의성을 극대화할 계획입니다.\n\n건설과 물류 산업의 첨단 기술 융합을 통해 차별화된 스마트 주거 환경을 선보이고 새로운 서비스 기준을 정립할 방침입니다."
+      },
+      "publishers": [
+        {
+          "name": "매일경제",
+          "title": "현관앞까지 로봇 택배배송...GS건설, 한진과 주거서비스 혁신",
+          "url": "https://www.mk.co.kr/news/realestate/12233529"
+        }
+      ],
+      "keywords": [
+        "GS건설",
+        "한진",
+        "로봇배송",
+        "주거서비스",
+        "스마트물류"
+      ],
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/14/news-p.v1.20261214.1b165fc6ce234dff98a87a1e444b7e3a_R.png"
+    },
+    {
+      "id": "news-20261214-010",
+      "headline": "매일경제·통일문화연구원, 탈북민 청소년 위한 '청소년 나눔 아카데미' 5기 졸업식 개최",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "글로벌",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "매일경제신문과 통일문화연구원이 서울 강서구에 위치한 탈북민 청소년 대안학교 여명학교에서 '청소년 나눔 아카데미' 제5기 졸업식을 진행했습니다.\n\n이번 아카데미는 탈북민 청소년들이 우리 사회에 안정적으로 정착하고 자립할 수 있도록 돕기 위해 기획되었습니다.\n\n교육 과정은 실생활에 즉시 적용할 수 있는 생활밀착형 경제 지식과 금융 기초를 습득하는 데 초점을 맞추었습니다.\n\n참가 학생들은 합리적인 소비 습관을 형성하고 기초적인 금융 개념을 배우며 사회 진출을 위한 경제적 역량을 길렀습니다.\n\n주최 측은 향후에도 탈북 청소년들이 올바른 경제 주체로 자리 잡을 수 있도록 실질적인 지원 프로그램을 이어갈 방침입니다."
+      },
+      "publishers": [
+        {
+          "name": "매일경제",
+          "title": "매경·통일문화연구원 ‘청소년 나눔 아카데미’ 5기 졸업식 개최",
+          "url": "https://www.mk.co.kr/news/politics/12233511"
+        }
+      ],
+      "keywords": [
+        "매일경제",
+        "통일문화연구원",
+        "청소년 나눔 아카데미",
+        "탈북민 청소년",
+        "경제교육"
+      ],
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/14/news-p.v1.20261214.c1161ad733834167af5f4b6b3bb02850_R.png"
+    },
+    {
+      "id": "news-20261214-011",
+      "headline": "이 대통령 \"북핵 고도화 중단 협상 가치 있어…트럼프·김정은 회동 필요성 인식\"",
+      "category": "글로벌",
+      "categories": [
+        "경제",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "이 대통령이 북한의 핵 고도화를 중단시키는 조건의 협상이 충분한 가치를 지닌다는 입장을 내놓았습니다. 비핵화로 가는 과정에서 우선 북한의 핵 능력 강화를 멈추게 하는 단계적 접근이 현실적 대안이 될 수 있음을 보여줍니다.\n\n이어 이 대통령은 도널드 트럼프 미국 대통령 당선인과 김정은 북한 국무위원장이 서로 만날 필요성을 인식하고 있다고 언급했습니다. 과거 북미 정상회담을 추진했던 동력이 다시 작동할 수 있다는 관측이 나오는 이유입니다.\n\n북미 간 대화 재개 분위기가 형성되면서 한반도를 둘러싼 외교적 셈법도 더욱 분주해지고 있습니다. 정부는 미·북 정상 간 접점 모색 과정을 주시하는 한편, 한미 공조를 바탕으로 한반도 정세 안정과 평화 정착을 위한 전략적 대응책을 준비하고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "KBS 뉴스",
+          "title": "이 대통령 “‘북핵 고도화 중단’ 협상할 가치…트럼프·김정은 서로 만날 필요성 느껴”",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84djhfbmF1dWNvSWtWWFZ0WkxsbHJsRDFLdTRtREtHUkRhUS1kQk9fdEpVZVdzU1ZvalVlTXNsNFdnUFFkM0t0MS00MkNUM3N0VzE1cFVjbk5aV0NNLS1zV3B0aXJrUQ?oc=5"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "트럼프 \"이재명 대통령 만날 것‥우리는 좋은 관계\"",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jWUVsZE9oZ0l0aF9lRUdZTnVvd2h4aTdCWHd5ZE9FZGJZa01venV2Rlp3UUI1azh3dGstRnBuWmpLQWFpYmlLeWRTSHd5aHJKR2FaYkdOMWQ3RnB4Um1jMWxfSFpZZnljZUtrb0hnVjhFaXBndEHSAXZBVV95cUxPcTBfSE8zb1JDeDdBc2JPS3A0YUVBVmM1OXdiQkNTMFJmZnZsTHpfYkhyejNhNERBWlAxVHNxZFc2VWFMNmN0N1ZBMWZ4SGdCRjhxQlhoc3gxeV9wZU9UaHJxVGIzcnRhMFpqT0FXTlh5SHZpbG1B?oc=5"
+        }
+      ],
+      "keywords": [
+        "북핵 고도화",
+        "트럼프",
+        "김정은",
+        "북미 협상",
+        "한반도 정세"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261214-011/600/400"
+    },
+    {
+      "id": "news-20261214-012",
+      "headline": "푸틴, 트럼프 제안으로 G20 화상 참석...젤렌스키 \"러시아 침략 잊지 말아야\"",
+      "category": "글로벌",
+      "categories": [
+        "경제",
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "블라디미르 푸틴 러시아 대통령이 도널드 트럼프 전 미국 대통령의 제안에 따라 주요 20개국(G20) 정상회의에 화상 방식으로 참석합니다. 크렘린궁 측은 이번 회의 참여가 트럼프 전 대통령과의 논의 및 권유를 통해 결정되었다고 밝혔습니다.\n\n이에 대해 볼로디미르 젤렌스키 우크라이나 대통령은 국제사회가 러시아의 침략 행위를 결코 용납하거나 잊어서는 안 된다고 목소리를 높였습니다. 젤렌스키 대통령은 가해국에 대한 명확한 책임 추궁 없이 외교적 무대가 제공되어서는 안 된다는 점을 강조하며 정상들의 경각심을 촉구했습니다. 이번 정상회의는 우크라이나 사태를 둘러싼 각국의 외교적 셈법이 맞물리며 팽팽한 긴장이 이어질 것으로 보입니다."
+      },
+      "publishers": [
+        {
+          "name": "YTN",
+          "title": "러시아 \"푸틴, 트럼프 제안으로 G20 정상회의에 화상으로 참석\"...젤렌스키 \"침략 잊지 말아야\"",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qMWV4NXp2Z1E5X3NndnBQd1E4UTNqc2QzdktrOERnQV9MZ3l2WHVjVVRzM2pKbG9wZVpfTFVpZFVkcy1VeHoxcF9RaXRLTWgwNjNlOTJxQ3hPWnpNR1E?oc=5"
+        }
+      ],
+      "keywords": [
+        "푸틴",
+        "트럼프",
+        "G20 정상회의",
+        "젤렌스키",
+        "우크라이나 침략"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261214-012/600/400"
+    },
+    {
+      "id": "news-20261214-013",
+      "headline": "코스피, 개장 직후 상승 흐름 지속하며 5,100선 회복",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "코스피 지수가 개장 직후 강한 상승 흐름을 보이며 5,100선을 회복했습니다.\n\n장 시작과 함께 오름세로 출발한 지수는 개장 이후 꾸준히 상승 폭을 유지하고 있습니다.\n\n매수세가 유입되면서 장 초반 주가 상승을 이끄는 흐름이 이어지는 양상입니다.\n\n시장은 개장 이후 나타난 이번 상승세가 장 마감까지 지속될 수 있을지 지켜보고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "YTN",
+          "title": "코스피, 5,100선 회복...개장 이후 상승세",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKaE96TFZOcXhJbC1oR0JKMzVtMERYNU4tcllfMzhLQkZybkR3cFFKMFhvdTFVeWxELXdHTHdTYm9xYWlxWkYzSGNuZ1VEQURLR3pOTzUxUDBmUGpSOWJaY3I4V3FnVExrR2NWaWxvUQ?oc=5"
+        },
+        {
+          "name": "YTN",
+          "title": "코스피, 반도체주 반등에 2%대 상승...5,100선 회복",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2N1hxTEtRQnF2dGhLQTVOTEZneFpPWTRIUkRpWTNLckNlVGI2R3pINjlKaU05Y0ZEY05PWnl6dWJ6dWNqWmhVbi01dVNIQWRKVWItbFBVVUlwdThvQkE?oc=5"
+        }
+      ],
+      "keywords": [
+        "코스피",
+        "5100선",
+        "증시",
+        "주가 상승"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261214-013/600/400"
+    },
+    {
+      "id": "news-20261214-014",
+      "headline": "공급 과잉 우려에 꺾인 국제유가…호르무즈 긴장에도 폭락 후 80달러선 안팎 유지",
+      "category": "글로벌",
+      "categories": [
+        "글로벌",
+        "경제"
+      ],
+      "summary": {
+        "overview": "호르무즈 해협의 지정학적 긴장에도 불구하고 공급 과잉 우려가 시장을 압도하면서 국제유가가 폭락 후 80달러선 안팎에서 숨고르기에 들어갔습니다. 브렌트유와 서부 텍사스산 원유(WTI)는 최근 6%가량 급락하며 저점을 기록한 뒤 하락 압력을 지속해서 받는 모습입니다.\n\n산유국 간의 시장 점유율 확보 경쟁도 격화하고 있습니다. 사우디아라비아의 가격 인하 조치에 이어 아랍에미리트 국영석유회사(ADNOC) 역시 내년 1월 공급분 프리미엄을 낮췄습니다. 국제에너지기구(IEA)는 내년 원유 시장의 공급 과잉 규모가 역대 두 번째 수준에 달할 것이라는 기존 전망을 유지했습니다.\n\n선물 시장의 미결제약정이 최저 수준으로 떨어져 유동성이 축소된 점도 유가 변동성을 키우는 요인입니다. 이란의 유조선 공격과 미국의 해상봉쇄 등 중동 지역의 군사적 위험은 여전하지만, 시장 전문가들은 지정학적 위기로 유가가 반등하더라도 공급 과잉 구조 탓에 오름세를 오래 유지하기 어려울 것으로 판단하고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "국제유가, 폭락 뒤 안정…공급과잉 우려가 호르무즈 눌러",
+          "url": "https://www.yna.co.kr/view/AKR20261214082900009"
+        },
+        {
+          "name": "YTN",
+          "title": "중 지도부, 미 AI 거품 붕괴 우려...자국 데이터센터 과잉투자도 경계",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hZGFGdnQyUm5NQ3o2X3VEbzFLWGRlMDU5S0k1dF8tVktyQ2UyR3EyNHA2dEkydlRTeXVpbnRZd09fTUpmdE5Ta3FMY1RwaFhmQXpKbnR5MWpiVE5mTlE?oc=5"
+        }
+      ],
+      "keywords": [
+        "국제유가",
+        "공급과잉",
+        "호르무즈해협",
+        "IEA",
+        "브렌트유"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/reuters/2026/12/10/PRU20261210171201009_P2.jpg"
+    },
+    {
+      "id": "news-20261214-015",
+      "headline": "중국, 미·러 육박하는 핵물질 확보 추산…고비사막 비밀 레이저 정제 시설 포착",
+      "category": "글로벌",
+      "categories": [
+        "글로벌",
+        "IT/과학"
+      ],
+      "summary": {
+        "overview": "중국이 미국, 러시아에 비견되는 수준의 핵무기를 제조할 수 있는 상당량의 핵물질을 확보했다는 분석이 나왔습니다.\n\n뉴욕타임스는 하버드대 연구진 보고서를 인용해 중국이 최대 2,100기의 핵탄두를 만들 수 있는 핵물질을 확보한 것으로 추산된다고 전했습니다. 이는 현재 약 600기로 추산되는 중국의 기존 핵무기 보유량을 3배 이상 뛰어넘는 규모입니다. 하버드대 연구진은 위성 사진과 정부 문서 분석을 통해 고비사막에 들어선 한 시설이 레이저 기반 플루토늄 정제 시설일 가능성을 제시했습니다.\n\n연구진은 해당 시설이 실제 가동될 경우 소형 핵폭탄 1,000기 분량에 해당하는 무기급 플루토늄을 최대 3톤까지 생산했을 수 있다고 파악했습니다. 다만 미국 핵 연구기관 전문가들은 레이저를 활용한 대규모 플루토늄 정제 기술이 상업적·산업적 규모로 성공한 전례가 없다며 신중한 반응을 보였습니다. 중국이 10여 년 전부터 민간용 핵물질 비축량을 국제원자력기구(IAEA)에 보고하지 않는 상황에서, 미·중 정상회담을 앞두고 핵감축 협상 논의에 전 세계의 시선이 집중되고 있습니다."
+      },
+      "publishers": [
+        {
+          "name": "경향신문",
+          "title": "NYT “중국, 미·러 수준의 핵 물질 확보···비밀 시설도 포착”",
+          "url": "https://www.khan.co.kr/article/202612140929001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "뉴욕타임스 \"중국, 핵탄두 최대 2천 100기 만들 핵물질 확보 추정\"",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13U2dyZzY0VmxCMk9FamIzRF9TOVh2am9QU3QwVmtxTmpVY09zOEd6Y0RZSDRXOVl0a1NfenNnZk56UHB2NDR4aC1SODJXdkRXUi0yODdPZDNFVElNWWktU1NIU3RLNGlMaEgzODVqSE54Tms5N0HSAXZBVV95cUxQSDFIZ3VYeXc0QWpMV3h1T094QkgtTlRzMzY0X0RXNEotRFBDQVVXZVdfWmRqRkZ1QllCZnI0TURNdmFyMmlaZXVUYXVfX1NRTEVtdjFYN1czbUZ1bUNSVzIyTFZYUTAwM3NxTGpoN09mek5mY3ZB?oc=5"
+        }
+      ],
+      "keywords": [
+        "중국 핵무기",
+        "핵물질",
+        "플루토늄 정제",
+        "고비사막",
+        "하버드대 보고서"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261214-015/600/400"
+    },
+    {
+      "id": "news-20261214-016",
+      "headline": "148년 만에 몰디브 덮친 사이클론…1명 사망·9만여 명 피해",
+      "category": "글로벌",
+      "categories": [
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "몰디브에 148년 만에 강력한 사이클론이 찾아와 대규모 피해를 남겼습니다.\n\n이번 재해로 현재까지 1명이 사망하고 9만여 명에 달하는 주민이 직간접적인 피해를 입은 것으로 집계되었습니다. 100년이 넘는 기간 동안 대형 사이클론의 직접적인 타격을 받지 않았던 지역인 만큼 현지의 충격과 피해 규모가 더욱 가중되었습니다.\n\n현지 정부와 구호 단체들은 즉각 비상 대응 체제에 돌입해 피해 수습과 구호물자 지원에 주력하고 있습니다. 기상이변으로 인한 재해 발생 우려가 커지면서 추가 피해를 막기 위한 대책 마련이 시급한 상황입니다."
+      },
+      "publishers": [
+        {
+          "name": "MBC 뉴스",
+          "title": "148년만에 몰디브 강타한 사이클론에 1명 사망·9만여 명 피해",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MbTZQcW9VWjd6Z0J5emhrcUJ5djJJSnM2bUJQSGVoaDRzNjVySHB3Sm9RNFNwZDF0N1JWNU1FbkIzc2c1QkRSVGhJNmVHbDR2RzNOS1UtbkJQa05sV0RUR1RoS2w1RDJCNGlEdW5IemJSVVVQdEHSAXZBVV95cUxORjEtdktLWHR1OFVBaFF2b0IwOXE0cUcxQkZHYTBuNFVER21MSUpuZ1pFbkZWcUpKNzNZb1pnMDZQVWhfYlpDNC1YVHhqUjJwRmhhcExtei1nUWE1aHMzVVdERmFNejJPUm40UTExRU0yYkFmYTNB?oc=5"
+        },
+        {
+          "name": "YTN",
+          "title": "148년 만에 사이클론 강타...몰디브, 1명 사망·9만여 명 피해",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RNWZIZ3BDVGFfZDA3WmRtMVB2ZVpTWnI5Vm56S0J4MVlVbmVqaVk5WlU5V1lWaHRfM0dmM3RpMGpJSHlYYndBbklRVTlmZFduNkZ5N1M5RjZKNzZ6eE9BYVY0TTFsVkc5aTJSX1czZlJ6VVBMZEE?oc=5"
+        }
+      ],
+      "keywords": [
+        "몰디브",
+        "사이클론",
+        "자연재해",
+        "인명피해",
+        "기상이변"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261214-016/600/400"
+    },
+    {
+      "id": "news-20261214-017",
+      "headline": "인도 탄광 폭발 사고 발생…최소 1명 사망·수십 명 매몰",
+      "category": "글로벌",
+      "categories": [
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "인도의 한 탄광에서 폭발 사고가 발생해 최소 1명이 숨지고 수십 명의 작업자가 붕괴된 탄광 내부에 매몰됐습니다.\n\n사고 직후 긴급 구조대가 현장에 투입되어 생존자 구출 작업에 나섰으나, 매몰 규모가 크고 현장 상황이 열악해 구조 활동에 어려움을 겪고 있습니다.\n\n현지 당국의 조사가 본격화되면 인명 피해 규모가 더욱 늘어날 가능성도 제기됩니다.\n\n인도에서는 규정 미준수와 노후화된 시설로 인한 탄광 안전사고가 지속적으로 발생해 노동 환경에 대한 지적이 이어져 왔습니다.\n\n관계 당국은 현장 수습을 마치는 대로 정확한 폭발 원인과 안전 관리 소홀 여부를 엄정히 조사할 방침입니다."
+      },
+      "publishers": [
+        {
+          "name": "MBC 뉴스",
+          "title": "인도서 또 탄광 폭발‥최소 1명 사망·수십 명 매몰",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsS2RRWmZ2WFZfUE50djdmQU9tZkJRcmVpY3kxalgzYnNUbU9ab2RMS3d2cXFKX3pXX2tvT1ZkcFRHWDJaM1RLd0phaDN5LVRJRldxMWg2cTZSdzJZNXBaQ2lVVzM3M3cwa1BwY0gyZ2dUSHYwdlHSAXZBVV95cUxQQXRfdENRN3dUN00yRWRibFBFdkExZm9peFhTWW92X2tMZVZDZHR2c0NrMXozamg0QnVHM0JjRlowM203TElvanViQ1VTS1ZUQ2lvOFVfeE9qNUo5Mi1nZVAzSDdwckNtRW5GcWJnN2RyQ3pfalFn?oc=5"
+        },
+        {
+          "name": "MBC 뉴스",
+          "title": "후티 \"사우디 공습에 어린이 6명 등 최소 9명 사망\"",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91TGQtX2p5eWRvY2JyUU9aVEc1Wkhod3Y0Y1JoczhhaHZkTUpMSTdNT3R2M05MOXBhZ19mXzRhWFREcDBJRXB1bElqc0lpZVlEQVBGaXN2a2tWZ0F3OUJSXzZsOW92QnBYWDg1Zm1STlFZdzZuRnfSAXZBVV95cUxObVJxamFBYmJwYmJfdGdVZFhxUFNFQzJGYWEtUWRqaFlzUHBsNFplbHlSazJmaHVBazRiM2JBeUJLNE5xZUozbGRXVW1DZ1ZqbXVhYVNBQUllZlcyMVVsem9aUkVsVVo0QThUTHlMdFM3dGFGWF9B?oc=5"
+        }
+      ],
+      "keywords": [
+        "인도",
+        "탄광 폭발",
+        "매몰 사고",
+        "인명 피해",
+        "구조 작업"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261214-017/600/400"
+    },
+    {
+      "id": "news-20261214-018",
+      "headline": "홍익표, 국제정세 불안 속 한반도 평화 구축 셈법 복잡화 지적",
+      "category": "글로벌",
+      "categories": [
+        "글로벌"
+      ],
+      "summary": {
+        "overview": "홍익표 더불어민주당 원내대표가 최근 급변하는 국제정세의 불안정성을 언급하며 한반도 평화를 둘러싼 외교적 셈법이 한층 복잡해졌다고 진단했습니다.\n\n세계 곳곳에서 발생하는 지정학적 갈등과 불확실성이 증가함에 따라 남북 관계 및 한반도 안보 환경에도 상당한 압박이 더해지고 있다는 설명입니다.\n\n이러한 국제적 격변기 속에서 한반도의 안정과 평화를 지키기 위해 어느 때보다 세밀하고 전략적인 외교 안보 정책이 요구됩니다."
+      },
+      "publishers": [
+        {
+          "name": "YTN",
+          "title": "홍익표 \"국제정세 불안...한반도 평화 위한 셈법 복잡해져\" [현장영상+]",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsdWtDV3ZvaVpHcUpzY2ZYMGNjZ3BTdFRRVkoxbU1kWjlmZUxMQjYwUzVmVllaSFcwOGExM0JYa0poR1dKNDRlVjZwMVlhWUJPWVJESzZ4ODdGRXdheVR3b0lNd3FhZzlwXzZwVlNHVE5GTTllUlE?oc=5"
+        },
+        {
+          "name": "YTN",
+          "title": "홍익표 \"변화된 현실 위 평화·공존의 길 새롭게 설계해야\"",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxcWZYYzZTNW82amI4bE11eUwtUjItRGNzVy1zWjY1UXQ1a2U5bnlmdXdZUVkwY2JXUmNQVW95STNqMm91Xy0zci1aNV9NZUlINzJ1bmpnd00waEdGdGc?oc=5"
+        }
+      ],
+      "keywords": [
+        "홍익표",
+        "국제정세",
+        "한반도 평화",
+        "외교안보",
+        "지정학적 리스크"
+      ],
+      "image_url": "https://picsum.photos/seed/news-20261214-018/600/400"
+    },
+    {
+      "id": "news-20261214-019",
+      "headline": "주식 초고수, 하루 만에 삼성전자·SK하이닉스 대형 반도체주 다시 담았다",
+      "category": "경제",
+      "categories": [
+        "비즈니스",
+        "경제"
+      ],
+      "summary": {
+        "overview": "주식 투자 수익률 상위 1% 투자자들이 14일 오전 삼성전자와 SK하이닉스 등 반도체 대형주를 대거 순매수했습니다. 전 거래일 급락장에서 두 종목을 가장 많이 덜어냈던 초고수들이 증시 반등 첫날 다시 매수로 돌아섰습니다.\n\n반면 전 거래일에 사들였던 에이피알, 심텍, 동국제약 등 중소형주와 대한항공은 순매도 상위로 내려앉았습니다. 중소형주를 정리하고 반도체 대표주로 갈아타는 자금 이동이 뚜렷하게 나타났습니다.\n\n이날 국내 증시는 인공지능(AI) 투자 불안에 따른 급락 이후 반발 매수세가 들어오며 반등했습니다. 중동 지역의 군사적 긴장 완화 기대감 속에 국제유가가 내리면서 위험자산 선호 심리가 살아난 점도 영향을 미쳤습니다."
+      },
+      "publishers": [
+        {
+          "name": "매일경제",
+          "title": "삼전닉스 하루 만에 매도에서 매수로…초고수, 상한가 엔키화이트햇도 담았다[주식 초고수는 지금]",
+          "url": "https://www.mk.co.kr/news/stock/12233444"
+        },
+        {
+          "name": "한겨레",
+          "title": "이 대통령 “한국 주식, 지금이 가장 싸게 살 수 있는 시점…역량 믿어 달라”",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvdVZVdldLaXBESDdCVWxQeGFfaWlJVGlnZkFjY2JSYWpHSnFTOGVSU1ExTU9GazBvejFIVTlxR3llakZYQkx5em5tMlRBTEE0WmUwOHVCeE41XzZ5ZWsyd0JURGVzZlNFN1RB?oc=5"
+        }
+      ],
+      "keywords": [
+        "삼성전자",
+        "SK하이닉스",
+        "주식 초고수",
+        "순매수",
+        "반도체주"
+      ],
+      "image_url": "https://pimg.mk.co.kr/news/cms/202612/14/news-p.v1.20261214.332ee11853094f7b9aa2df40040fe676_R.png"
+    },
+    {
+      "id": "news-20261214-020",
+      "headline": "하도급대금 1억5천만원 미지급한 마이스터건설, 공정위 시정명령 받아",
+      "category": "경제",
+      "categories": [
+        "경제",
+        "비즈니스"
+      ],
+      "summary": {
+        "overview": "공정거래위원회가 수급 사업자에게 하도급 대금 약 1억 5천만 원을 지급하지 않은 마이스터건설에 대해 시정명령 조치를 내렸습니다. 공정위는 하도급법 위반 행위를 적발하고 향후 재발 방지 명령과 함께 미지급 대금 지급 명령을 결정했다고 밝혔습니다.\n\n조사 결과 마이스터건설은 2023년 6월 '에코시티 메디치 테라스뷰 신축공사' 중 도장 공사를 위탁한 후, 현재까지 하도급 대금 1억 4천676여만 원을 지급하지 않은 것으로 나타났습니다. 이는 당초 미지급액에서 수급 사업자가 납부해야 하는 하자 보수 보증금을 제외한 금액입니다.\n\n마이스터건설 측은 최근 경영 악화로 인해 대금 지급이 어렵다고 해명했습니다. 하지만 공정위는 하도급법상 공사 완료 후 60일 이내에 대금을 지급해야 하며, 원사업자의 경영상 어려움이 미지급을 정당화할 수 없다고 강조했습니다. 공정위는 불공정 거래 관행 시정을 위해 지속해서 엄중히 대응할 방침입니다."
+      },
+      "publishers": [
+        {
+          "name": "연합뉴스",
+          "title": "하도급대금 1억5천만원 안 준 마이스터건설, 공정위 제재",
+          "url": "https://www.yna.co.kr/view/AKR20261214049700002"
+        }
+      ],
+      "keywords": [
+        "마이스터건설",
+        "공정거래위원회",
+        "하도급대금",
+        "시정명령",
+        "하도급법"
+      ],
+      "image_url": "https://img.yna.co.kr/photo/cms/2020/02/18/55/PCM20200218000055990_P2.jpg"
+    }
+  ]
+}
